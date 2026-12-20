@@ -1,0 +1,141 @@
+{
+  "agent-ai": [
+    "agent-context-engineering",
+    "ai-token-optimization",
+    "ai-agent-orchestration"
+  ],
+  "agent-engineering": [
+    "agent-harness-engineering",
+    "agentic-ai-security",
+    "agent-evaluation",
+    "mcp-engineering",
+    "genai-observability",
+    "rag-evaluation",
+    "agent-memory-architecture",
+    "a2a-agent-communication",
+    "agent-hooks-policy",
+    "rag-engineering",
+    "agentic-workflows",
+    "ai-supply-chain-security",
+    "llm-guardrails",
+    "llm-model-routing"
+  ],
+  "ai-engineering": [
+    "agent-context-engineering",
+    "ai-token-optimization",
+    "ai-agent-orchestration",
+    "agent-harness-engineering",
+    "agentic-ai-security",
+    "agent-evaluation",
+    "mcp-engineering",
+    "genai-observability",
+    "rag-evaluation",
+    "agent-memory-architecture",
+    "a2a-agent-communication",
+    "agent-hooks-policy",
+    "rag-engineering",
+    "agentic-workflows",
+    "ai-supply-chain-security",
+    "llm-guardrails",
+    "llm-model-routing"
+  ],
+  "architecture": [
+    "backend-architecture",
+    "system-design"
+  ],
+  "backend": [
+    "java-engineering",
+    "spring-boot-engineering",
+    "spring-data-jpa",
+    "rest-api-design",
+    "transaction-design",
+    "saas-multi-tenancy",
+    "saas-cms-builder",
+    "integration-resilience",
+    "event-driven-backend",
+    "dsa-java",
+    "api-contracts-openapi",
+    "backend-performance-profiling",
+    "background-jobs-scheduling",
+    "rate-limiting-quotas",
+    "subscription-entitlements"
+  ],
+  "core": [
+    "debugging-root-cause",
+    "code-review",
+    "docs-source-verification"
+  ],
+  "database": [
+    "mysql-schema-design",
+    "mysql-query-optimization",
+    "redis-engineering",
+    "database-migrations"
+  ],
+  "devops": [
+    "devops-docker",
+    "ci-cd-github-actions",
+    "observability-opentelemetry",
+    "production-readiness",
+    "kubernetes-operations",
+    "backend-performance-profiling",
+    "chaos-engineering",
+    "sre-incident-response"
+  ],
+  "dsa": [
+    "dsa-java"
+  ],
+  "java": [
+    "java-engineering"
+  ],
+  "qa": [
+    "testing-testcontainers",
+    "tdd"
+  ],
+  "reliability": [
+    "chaos-engineering",
+    "sre-incident-response"
+  ],
+  "saas": [
+    "saas-multi-tenancy",
+    "saas-cms-builder",
+    "file-storage-security",
+    "rate-limiting-quotas",
+    "subscription-entitlements"
+  ],
+  "security": [
+    "authentication-sso",
+    "application-security",
+    "api-security-review",
+    "spring-security-engineering",
+    "file-storage-security"
+  ],
+  "shared": [
+    "debugging-root-cause",
+    "code-review",
+    "docs-source-verification"
+  ],
+  "spring": [
+    "spring-boot-engineering",
+    "spring-data-jpa",
+    "rest-api-design",
+    "transaction-design",
+    "integration-resilience",
+    "event-driven-backend",
+    "api-contracts-openapi",
+    "background-jobs-scheduling"
+  ],
+  "testing": [
+    "testing-testcontainers",
+    "tdd"
+  ],
+  "vibe": [
+    "spec-driven-planning",
+    "task-breakdown",
+    "vibe-coding"
+  ],
+  "vibe-coding": [
+    "spec-driven-planning",
+    "task-breakdown",
+    "vibe-coding"
+  ]
+}

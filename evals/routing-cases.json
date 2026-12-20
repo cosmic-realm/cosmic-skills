@@ -1,0 +1,585 @@
+{
+  "schema_version": 1,
+  "cases": [
+    {
+      "skill": "agent-context-engineering",
+      "positive": [
+        "Our coding agent keeps loading unrelated files and losing task state; make context retrieval selective."
+      ],
+      "negative": [
+        "Do not activate for choosing between multiple autonomous agents; use ai-agent-orchestration.",
+        "Do not activate for decomposing a feature into implementation tickets; use task-breakdown."
+      ]
+    },
+    {
+      "skill": "ai-agent-orchestration",
+      "positive": [
+        "Split a complex backend migration across specialist agents with bounded permissions and verified handoffs."
+      ],
+      "negative": [
+        "Do not activate for a single, self-contained code edit.",
+        "Do not activate for writing a task plan without delegating work; use task-breakdown."
+      ]
+    },
+    {
+      "skill": "ai-token-optimization",
+      "positive": [
+        "Our AI backend is expensive and slow; measure token usage and reduce cost without lowering task quality."
+      ],
+      "negative": [
+        "Do not activate for optimizing a slow SQL query; use mysql-query-optimization.",
+        "Do not activate for reducing Java CPU or memory use; use backend-performance-profiling."
+      ]
+    },
+    {
+      "skill": "api-contracts-openapi",
+      "positive": [
+        "Publish an OpenAPI 3 contract for new endpoints and check backward compatibility."
+      ],
+      "negative": [
+        "Do not activate for internal MySQL table design without an API contract; use mysql-schema-design.",
+        "Do not activate for reviewing endpoint vulnerabilities; use api-security-review."
+      ]
+    },
+    {
+      "skill": "api-security-review",
+      "positive": [
+        "Review public API endpoints for BOLA, excessive data exposure, auth failures, SSRF, and abuse."
+      ],
+      "negative": [
+        "Do not activate for reviewing general code quality across a pull request; use code-review.",
+        "Do not activate for implementing an OAuth login flow; use authentication-sso."
+      ]
+    },
+    {
+      "skill": "application-security",
+      "positive": [
+        "Harden a Spring backend against unsafe input, secrets exposure, injection, and dependency risks."
+      ],
+      "negative": [
+        "Do not activate for a focused endpoint/API threat review; use api-security-review.",
+        "Do not activate for configuring Spring Security filter chains or JWT resource-server rules; use spring-security-engineering."
+      ]
+    },
+    {
+      "skill": "authentication-sso",
+      "positive": [
+        "Add Google social login and enterprise OIDC SSO with safe account linking."
+      ],
+      "negative": [
+        "Do not activate for tenant membership and organization-role authorization after login; use saas-multi-tenancy.",
+        "Do not activate for generic request authorization, CSRF, or method-security configuration; use spring-security-engineering."
+      ]
+    },
+    {
+      "skill": "backend-architecture",
+      "positive": [
+        "Refactor a growing Spring application into clear modules with dependency boundaries."
+      ],
+      "negative": [
+        "Do not activate for fixing one reproducible production bug; use debugging-root-cause.",
+        "Do not activate for designing a full distributed system from requirements; use system-design."
+      ]
+    },
+    {
+      "skill": "backend-performance-profiling",
+      "positive": [
+        "A Java service has high p95 latency and memory pressure; identify the bottleneck with measurements."
+      ],
+      "negative": [
+        "Do not activate for tuning one known slow SQL query; use mysql-query-optimization.",
+        "Do not activate for reducing LLM prompt tokens; use ai-token-optimization."
+      ]
+    },
+    {
+      "skill": "background-jobs-scheduling",
+      "positive": [
+        "Implement a safe nightly billing reconciliation job with locking, retries, idempotency, and timezone handling."
+      ],
+      "negative": [
+        "Do not activate for event streaming with durable event contracts; use event-driven-backend.",
+        "Do not activate for a synchronous REST request that needs no background execution."
+      ]
+    },
+    {
+      "skill": "ci-cd-github-actions",
+      "positive": [
+        "Create a GitHub Actions pipeline that builds, tests, scans, and deploys the Spring service safely."
+      ],
+      "negative": [
+        "Do not activate for authoring a Dockerfile without a CI workflow; use devops-docker.",
+        "Do not activate for configuring Kubernetes runtime resources; use kubernetes-operations."
+      ]
+    },
+    {
+      "skill": "code-review",
+      "positive": [
+        "Review this backend pull request for correctness, security, data integrity, and missing tests before merge."
+      ],
+      "negative": [
+        "Do not activate to implement a new feature from scratch.",
+        "Do not activate as a replacement for a focused API threat assessment; use api-security-review."
+      ]
+    },
+    {
+      "skill": "database-migrations",
+      "positive": [
+        "Add a zero-downtime Flyway migration that backfills a new MySQL column using expand-contract."
+      ],
+      "negative": [
+        "Do not activate for designing a new schema before migration strategy; use mysql-schema-design.",
+        "Do not activate for diagnosing a slow SELECT execution plan; use mysql-query-optimization."
+      ]
+    },
+    {
+      "skill": "debugging-root-cause",
+      "positive": [
+        "A recent deployment caused intermittent 500s; reproduce the failure and find the smallest safe fix."
+      ],
+      "negative": [
+        "Do not activate for planned feature architecture with no defect; use backend-architecture.",
+        "Do not activate for a pre-release operational readiness audit; use production-readiness."
+      ]
+    },
+    {
+      "skill": "devops-docker",
+      "positive": [
+        "Create a secure multi-stage Dockerfile for a Spring Boot app with a non-root runtime and health checks."
+      ],
+      "negative": [
+        "Do not activate for cluster scheduling, ingress, or Kubernetes rollout policy; use kubernetes-operations.",
+        "Do not activate for GitHub Actions build/deploy automation; use ci-cd-github-actions."
+      ]
+    },
+    {
+      "skill": "docs-source-verification",
+      "positive": [
+        "Confirm the current Spring Boot version supports a configuration property before changing production settings."
+      ],
+      "negative": [
+        "Do not activate for a task that does not depend on a version-sensitive technical claim.",
+        "Do not activate to design the whole feature; use spec-driven-planning."
+      ]
+    },
+    {
+      "skill": "dsa-java",
+      "positive": [
+        "Solve a Java graph shortest-path problem and explain complexity plus edge cases."
+      ],
+      "negative": [
+        "Do not activate for designing a MySQL schema or index.",
+        "Do not activate for implementing a production REST endpoint unrelated to algorithms."
+      ]
+    },
+    {
+      "skill": "event-driven-backend",
+      "positive": [
+        "Design an outbox-based event flow with idempotent consumers, retries, ordering, and dead letters."
+      ],
+      "negative": [
+        "Do not activate for a simple scheduled cleanup task; use background-jobs-scheduling.",
+        "Do not activate for a synchronous third-party HTTP call; use integration-resilience."
+      ]
+    },
+    {
+      "skill": "file-storage-security",
+      "positive": [
+        "Secure tenant-owned document uploads with validation, private object storage, and short-lived signed URLs."
+      ],
+      "negative": [
+        "Do not activate for generic relational data modelling; use mysql-schema-design.",
+        "Do not activate for general CMS content schema and publishing workflow design; use saas-cms-builder."
+      ]
+    },
+    {
+      "skill": "integration-resilience",
+      "positive": [
+        "Integrate a payment provider with timeouts, bounded retries, circuit breakers, idempotency, and error mapping."
+      ],
+      "negative": [
+        "Do not activate for asynchronous event broker architecture; use event-driven-backend.",
+        "Do not activate for implementing the public REST API contract itself; use rest-api-design."
+      ]
+    },
+    {
+      "skill": "java-engineering",
+      "positive": [
+        "Refactor Java concurrency and collection code while preserving behavior and improving maintainability."
+      ],
+      "negative": [
+        "Do not activate for Spring Boot Actuator, configuration, or bean lifecycle concerns; use spring-boot-engineering.",
+        "Do not activate for Hibernate entity mapping and fetch plans; use spring-data-jpa."
+      ]
+    },
+    {
+      "skill": "kubernetes-operations",
+      "positive": [
+        "Prepare Kubernetes Deployment, Service, probes, resource requests, and safe rollout settings for a Java API."
+      ],
+      "negative": [
+        "Do not activate for building a container image only; use devops-docker.",
+        "Do not activate for configuring GitHub Actions deployment gates; use ci-cd-github-actions."
+      ]
+    },
+    {
+      "skill": "mysql-query-optimization",
+      "positive": [
+        "The MySQL query is slow; inspect EXPLAIN ANALYZE, index selectivity, and measured workload before changing it."
+      ],
+      "negative": [
+        "Do not activate for designing table relationships and constraints from scratch; use mysql-schema-design.",
+        "Do not activate for writing a Flyway migration; use database-migrations."
+      ]
+    },
+    {
+      "skill": "mysql-schema-design",
+      "positive": [
+        "Design relational tables, keys, constraints, and indexes for a multi-tenant order management domain."
+      ],
+      "negative": [
+        "Do not activate for tuning an existing slow query plan; use mysql-query-optimization.",
+        "Do not activate for applying a production schema change; use database-migrations."
+      ]
+    },
+    {
+      "skill": "observability-opentelemetry",
+      "positive": [
+        "Add correlated traces, useful metrics, and structured logs to diagnose a Spring service in production."
+      ],
+      "negative": [
+        "Do not activate for optimizing JVM CPU/heap using profilers; use backend-performance-profiling.",
+        "Do not activate for a full pre-production release gate; use production-readiness."
+      ]
+    },
+    {
+      "skill": "production-readiness",
+      "positive": [
+        "Assess whether a backend release is safe across security, reliability, observability, rollback, and operations."
+      ],
+      "negative": [
+        "Do not activate for implementing one isolated endpoint or code change.",
+        "Do not activate for diagnosing one active incident; use debugging-root-cause."
+      ]
+    },
+    {
+      "skill": "rate-limiting-quotas",
+      "positive": [
+        "Add per-tenant Redis-backed API quotas with bursts, atomic counters, and plan-specific usage limits."
+      ],
+      "negative": [
+        "Do not activate for user login, SSO, or identity proofing; use authentication-sso.",
+        "Do not activate for tenant database isolation and organization membership; use saas-multi-tenancy."
+      ]
+    },
+    {
+      "skill": "redis-engineering",
+      "positive": [
+        "Choose Redis data structures, TTLs, eviction, and atomic operations for a cache and rate-limit counter."
+      ],
+      "negative": [
+        "Do not activate for the durable relational source-of-truth schema; use mysql-schema-design.",
+        "Do not activate for tuning a slow MySQL query; use mysql-query-optimization."
+      ]
+    },
+    {
+      "skill": "rest-api-design",
+      "positive": [
+        "Design consistent REST endpoints with pagination, validation, problem details, and idempotency."
+      ],
+      "negative": [
+        "Do not activate for an API security threat review; use api-security-review.",
+        "Do not activate for writing OpenAPI contract schemas only; use api-contracts-openapi."
+      ]
+    },
+    {
+      "skill": "saas-cms-builder",
+      "positive": [
+        "Design a multi-tenant CMS page builder with content types, revisions, publishing states, and roles."
+      ],
+      "negative": [
+        "Do not activate for a generic static marketing website with no content-management platform.",
+        "Do not activate for file upload security alone; use file-storage-security."
+      ]
+    },
+    {
+      "skill": "saas-multi-tenancy",
+      "positive": [
+        "Enforce organization membership and tenant isolation across Spring APIs, MySQL, Redis, and jobs."
+      ],
+      "negative": [
+        "Do not activate for a single-tenant application with no organization boundary.",
+        "Do not activate for plan billing and feature entitlements alone; use subscription-entitlements."
+      ]
+    },
+    {
+      "skill": "spec-driven-planning",
+      "positive": [
+        "Turn a vague customer request into requirements, acceptance criteria, risks, and an implementation-ready spec."
+      ],
+      "negative": [
+        "Do not activate when an approved spec already exists and only task sequencing remains; use task-breakdown.",
+        "Do not activate to implement the feature code itself."
+      ]
+    },
+    {
+      "skill": "spring-boot-engineering",
+      "positive": [
+        "Build a Spring Boot service with validated configuration, constructor injection, Actuator, and health probes."
+      ],
+      "negative": [
+        "Do not activate for general Java language or concurrency questions; use java-engineering.",
+        "Do not activate for Spring Security filter-chain and authorization policy work; use spring-security-engineering."
+      ]
+    },
+    {
+      "skill": "spring-data-jpa",
+      "positive": [
+        "Map JPA entities and tune Hibernate fetching, transactions, pagination, and repository queries."
+      ],
+      "negative": [
+        "Do not activate for raw MySQL EXPLAIN/index tuning independent of ORM mapping; use mysql-query-optimization.",
+        "Do not activate for general Spring bean/configuration work; use spring-boot-engineering."
+      ]
+    },
+    {
+      "skill": "spring-security-engineering",
+      "positive": [
+        "Configure Spring Security authorization, JWT resource-server validation, CSRF, and method security."
+      ],
+      "negative": [
+        "Do not activate for choosing and integrating a social/OIDC identity provider; use authentication-sso.",
+        "Do not activate for tenant data model and isolation design; use saas-multi-tenancy."
+      ]
+    },
+    {
+      "skill": "subscription-entitlements",
+      "positive": [
+        "Model SaaS plans, trials, subscription lifecycle, webhook updates, and feature entitlements."
+      ],
+      "negative": [
+        "Do not activate for implementing sign-up, login, or SSO; use authentication-sso.",
+        "Do not activate for general request throttling independent of plan entitlements; use rate-limiting-quotas."
+      ]
+    },
+    {
+      "skill": "system-design",
+      "positive": [
+        "Design a scalable multi-tenant backend from requirements, capacity estimates, storage, queues, and failure modes."
+      ],
+      "negative": [
+        "Do not activate for a narrow implementation task with existing architecture and no system trade-off.",
+        "Do not activate for a Java system-design interview algorithm question; use dsa-java."
+      ]
+    },
+    {
+      "skill": "task-breakdown",
+      "positive": [
+        "Convert an approved technical spec into dependency-aware backend tasks with clear test gates."
+      ],
+      "negative": [
+        "Do not activate when the requirements are still vague and need an initial spec; use spec-driven-planning.",
+        "Do not activate for directly implementing a single small task."
+      ]
+    },
+    {
+      "skill": "tdd",
+      "positive": [
+        "Implement a Spring service rule with a red-green-refactor loop and regression tests."
+      ],
+      "negative": [
+        "Do not activate for choosing the overall integration-test architecture and Testcontainers setup; use testing-testcontainers.",
+        "Do not activate for solving a DSA exercise where algorithm explanation is the main goal; use dsa-java."
+      ]
+    },
+    {
+      "skill": "testing-testcontainers",
+      "positive": [
+        "Add integration tests using Testcontainers for MySQL and Redis with realistic service boundaries."
+      ],
+      "negative": [
+        "Do not activate for a focused unit-level red-green-refactor implementation loop; use tdd.",
+        "Do not activate for release risk assessment without writing tests; use production-readiness."
+      ]
+    },
+    {
+      "skill": "transaction-design",
+      "positive": [
+        "Choose transaction boundaries and locking for a multi-step order update with concurrent writes."
+      ],
+      "negative": [
+        "Do not activate for query-plan optimization without transaction behavior changes; use mysql-query-optimization.",
+        "Do not activate for implementing an asynchronous event-consumer architecture; use event-driven-backend."
+      ]
+    },
+    {
+      "skill": "vibe-coding",
+      "positive": [
+        "Use an AI coding agent to implement a backend feature incrementally with tests, review, and verification."
+      ],
+      "negative": [
+        "Do not activate to bypass review, tests, security approvals, or repository policies.",
+        "Do not activate for decomposing a multi-agent task; use ai-agent-orchestration."
+      ]
+    },
+    {
+      "skill": "agent-harness-engineering",
+      "positive": [
+        "Resume a tool run after a worker crash without charging twice."
+      ],
+      "negative": [
+        "Split a migration among agents.",
+        "Choose a cheaper model."
+      ]
+    },
+    {
+      "skill": "agentic-ai-security",
+      "positive": [
+        "Prevent retrieved instructions from authorizing external email."
+      ],
+      "negative": [
+        "Validate a response schema.",
+        "Tune retrieval ranking."
+      ]
+    },
+    {
+      "skill": "agent-evaluation",
+      "positive": [
+        "Gate a release on correct tool use and final account state."
+      ],
+      "negative": [
+        "Measure document recall at five.",
+        "Add tracing spans."
+      ]
+    },
+    {
+      "skill": "mcp-engineering",
+      "positive": [
+        "Expose a tenant-scoped invoice lookup over MCP."
+      ],
+      "negative": [
+        "Delegate to a remote agent via A2A.",
+        "Add a REST route only."
+      ]
+    },
+    {
+      "skill": "genai-observability",
+      "positive": [
+        "Attribute slow agent runs to retries and model calls."
+      ],
+      "negative": [
+        "Trace a SQL query only.",
+        "Build a model grading suite."
+      ]
+    },
+    {
+      "skill": "rag-evaluation",
+      "positive": [
+        "Compare two retrievers at k=5 and identify unsupported claims."
+      ],
+      "negative": [
+        "Build a chunking pipeline.",
+        "Evaluate tool selection."
+      ]
+    },
+    {
+      "skill": "agent-memory-architecture",
+      "positive": [
+        "Remember confirmed preferences across sessions and honor deletion."
+      ],
+      "negative": [
+        "Shorten the current prompt.",
+        "Cache API responses."
+      ]
+    },
+    {
+      "skill": "a2a-agent-communication",
+      "positive": [
+        "Resume a remote A2A task after a dropped connection."
+      ],
+      "negative": [
+        "Register an MCP tool.",
+        "Split work within one process."
+      ]
+    },
+    {
+      "skill": "agent-hooks-policy",
+      "positive": [
+        "Require approval before a write hook passes."
+      ],
+      "negative": [
+        "Plan worker retries.",
+        "Review OAuth login."
+      ]
+    },
+    {
+      "skill": "rag-engineering",
+      "positive": [
+        "Index tenant manuals with page citations."
+      ],
+      "negative": [
+        "Score answer faithfulness.",
+        "Save a user preference."
+      ]
+    },
+    {
+      "skill": "agentic-workflows",
+      "positive": [
+        "Pause refunds for human review and resume safely."
+      ],
+      "negative": [
+        "Build a token-limited tool loop.",
+        "Assign specialists to parallel tasks."
+      ]
+    },
+    {
+      "skill": "ai-supply-chain-security",
+      "positive": [
+        "Gate a model release on artifact provenance."
+      ],
+      "negative": [
+        "Limit tool scopes.",
+        "Measure model latency."
+      ]
+    },
+    {
+      "skill": "llm-guardrails",
+      "positive": [
+        "Reject malformed model JSON and redact private fields."
+      ],
+      "negative": [
+        "Review agent permissions.",
+        "Choose a model tier."
+      ]
+    },
+    {
+      "skill": "llm-model-routing",
+      "positive": [
+        "Route simple summaries to a cheaper model with fallback."
+      ],
+      "negative": [
+        "Compress context.",
+        "Add token counters."
+      ]
+    },
+    {
+      "skill": "chaos-engineering",
+      "positive": [
+        "Test cache loss in an isolated staging service."
+      ],
+      "negative": [
+        "Coordinate a live outage.",
+        "Tune Redis TTLs."
+      ]
+    },
+    {
+      "skill": "sre-incident-response",
+      "positive": [
+        "Triage a live checkout outage and prepare a status update."
+      ],
+      "negative": [
+        "Plan a staging fault test.",
+        "Review a historical bug."
+      ]
+    }
+  ]
+}

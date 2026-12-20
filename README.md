@@ -1,3 +1,50 @@
 # Cosmic Skills
 
-A modular repository for software and AI engineering agent skills. The initial migration will be reviewed in a pull request.
+A modular collection of agent skills for software engineering and AI engineering.
+
+The initial migration contains **58 existing skills** from [backend-engineering-agent-skills](https://github.com/cosmic-realm/backend-engineering-agent-skills), organized into domains. The original skill content is preserved.
+
+## Browse skills
+
+- [architecture](skills/architecture/) — 2 skills
+- [backend](skills/backend/) — 15 skills
+- [database](skills/database/) — 4 skills
+- [security](skills/security/) — 5 skills
+- [qa](skills/qa/) — 2 skills
+- [devops](skills/devops/) — 7 skills
+- [vibe-coding](skills/vibe-coding/) — 3 skills
+- [shared](skills/shared/) — 3 skills
+- [ai-engineering](skills/ai-engineering/) — 17 skills
+- [frontend](skills/frontend/) — 0 skills (planned)
+
+## Installation
+
+Clone this repository and run these commands from its root with Node.js 18 or newer.
+
+```sh
+npm test
+node bin/install.js --list
+node bin/install.js --tool codex --pack backend --dry-run
+node bin/install.js --tool codex --pack backend --dir /path/to/project
+node bin/install.js --tool claude --skill agent-evaluation --dir /path/to/project
+```
+
+Use an existing project directory. The installer supports individual skills, domain and topic packs, project or global scope, dry runs, check-updates, updates, and uninstall. Original supported target paths are listed in [agent locations](docs/agent-locations.md). Live compatibility with agent versions still requires evaluation. The installer retains the previous ownership manifest to support existing installations and protects user-edited folders by default.
+
+## Skill registry and quality
+
+- [Registry](registry/skills.json) — canonical skill paths, descriptions, provenance and checksums.
+- [Packs](packs/packs.json) — domain and original topic groups.
+- [Authoring standard](docs/SKILL_AUTHORING_STANDARD.md) — skill format and routing boundaries.
+- [Migration notes](docs/migration.md) — source and scope.
+- [Routing fixtures](evals/routing-cases.json) — positive and negative cases for all 58 skills.
+- [Contributing](CONTRIBUTING.md) — how to add skills and run validation.
+
+## Roadmap
+
+- Expand frontend and QA skills.
+- Evaluate routing accuracy with actual agents.
+- Verify platform-specific adapters and add Cursor support.
+- Add installation workflows and versioned releases as the library matures.
+
+MIT license.
