@@ -581,6 +581,266 @@
       "sha256": "df4c14e568d8e9215871345e468e80454a55cc7f17e97d9da1e07b799dec9e02",
       "domain": "devops",
       "path": "skills/devops/sre-incident-response"
+    },
+    {
+      "name": "html-engineering",
+      "pack": "frontend-core",
+      "description": "Builds semantic web markup, native controls, document structure and responsive media. Use when implementing or reviewing HTML elements, landmarks or document semantics. Do not use when the primary task is CSS layout or interactive accessibility remediation.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "2419063e1152a2d1dfae26d651f6eaef3484f42ad4c06b3c12364320e6f0dd1d",
+      "domain": "frontend",
+      "path": "skills/frontend/html-engineering"
+    },
+    {
+      "name": "css-engineering",
+      "pack": "frontend-core",
+      "description": "Implements and diagnoses CSS layout, cascade, responsive sizing and browser styling. Use when repairing overflow, alignment, stacking, media queries or responsive layouts. Do not use when the issue is Tailwind configuration or product visual design.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "29704fa5cd2917c46012fe1f0821722dae012dbc2f29a398f8c1264cbfc53cf1",
+      "domain": "frontend",
+      "path": "skills/frontend/css-engineering"
+    },
+    {
+      "name": "javascript-engineering",
+      "pack": "frontend-core",
+      "description": "Implements browser JavaScript modules, events, asynchronous control flow and safe data transformations. Use when fixing language-level behavior, promise sequencing or browser event handling. Do not use when the main concern is TypeScript types or React hook lifecycle.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "d2589c601949dc88713e59e46f411df6aea600bbe33e9ebe0d1157d8da77559e",
+      "domain": "frontend",
+      "path": "skills/frontend/javascript-engineering"
+    },
+    {
+      "name": "typescript-engineering",
+      "pack": "frontend-core",
+      "description": "Models frontend contracts with TypeScript inference, narrowing, generics and strict compiler settings. Use when creating types, correcting compiler diagnostics or validating type boundaries. Do not use when the primary task is runtime network behavior or build configuration.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "bb02ad9b4268bd82f6227fea42ad88d33c9e2352bc9d9ae73fcb81236116837c",
+      "domain": "frontend",
+      "path": "skills/frontend/typescript-engineering"
+    },
+    {
+      "name": "react-engineering",
+      "pack": "frontend-core",
+      "description": "Builds React component composition, props, rendering state and interaction flows. Use when implementing or refactoring React components or their local data flow. Do not use when the task chiefly concerns effect lifecycles, shared stores or rendering infrastructure.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "a3f826496cba14d86c956307e558b1b1655bcc7ce2045eed3d8fb638cb87c926",
+      "domain": "frontend",
+      "path": "skills/frontend/react-engineering"
+    },
+    {
+      "name": "react-hooks",
+      "pack": "frontend-core",
+      "description": "Implements custom hooks and diagnoses dependencies, stale closures, subscriptions and cleanup. Use when React hook behavior, effect synchronization or reusable stateful logic is the main concern. Do not use when building component markup or designing a server-state cache.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "70c427e354840c5474c4099505bd753989586ccd5d1d939e14e6fd9a0a784313",
+      "domain": "frontend",
+      "path": "skills/frontend/react-hooks"
+    },
+    {
+      "name": "frontend-state-management",
+      "pack": "frontend-core",
+      "description": "Designs local, shared and URL-owned client state with React Context, reducers, Redux Toolkit or Zustand. Use when choosing state ownership, store boundaries or persistence for interactive UI state. Do not use when the source of truth is a remote query cache or authentication provider.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "c82b29d554457233408f77ecc48e56d393375fedf59270e426a631918515910e",
+      "domain": "frontend",
+      "path": "skills/frontend/frontend-state-management"
+    },
+    {
+      "name": "nextjs-engineering",
+      "pack": "frontend-core",
+      "description": "Implements Next.js route structure, layouts, navigation, route handlers and error boundaries. Use when adding or repairing Next.js App Router or Pages Router application structure. Do not use when rendering or cache strategy is the central decision.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "9b88b38a5a07469e1bb3587edc05cb29d0e7de9060cd23f006849853ccb7c9f4",
+      "domain": "frontend",
+      "path": "skills/frontend/nextjs-engineering"
+    },
+    {
+      "name": "frontend-rendering",
+      "pack": "frontend-core",
+      "description": "Chooses client rendering, server rendering, prerendering, streaming, hydration and cache boundaries. Use when deciding how pages render or diagnosing hydration and revalidation behavior. Do not use when the task primarily concerns route topology or HTTP client transport.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "f1d1c64c75a694fe729debb92e7afb34440da791957b82589cd27f63179a5fff",
+      "domain": "frontend",
+      "path": "skills/frontend/frontend-rendering"
+    },
+    {
+      "name": "tailwindcss-engineering",
+      "pack": "frontend-core",
+      "description": "Implements Tailwind utilities, theme tokens, responsive variants and class generation. Use when styling with Tailwind or diagnosing its generated CSS, theme or version migration. Do not use when raw CSS layout or overall visual design is the primary concern.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "b9d994a69fb1c341dadf4066721223ca503ada484c665de532029afc1dcda899",
+      "domain": "frontend",
+      "path": "skills/frontend/tailwindcss-engineering"
+    },
+    {
+      "name": "frontend-architecture",
+      "pack": "frontend-core",
+      "description": "Designs frontend feature boundaries, dependency direction, public interfaces and scalable application structure. Use when planning or refactoring modules across multiple UI features. Do not use when fixing one component or designing backend services.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "c30754607091e33c02689de195e761de388c16399affddd6d4500afdc498b7c4",
+      "domain": "frontend",
+      "path": "skills/frontend/frontend-architecture"
+    },
+    {
+      "name": "frontend-build-tooling",
+      "pack": "frontend-core",
+      "description": "Configures frontend bundlers, build scripts, browser targets, environment modes and assets. Use when repairing Vite or framework build output, dependency resolution or production configuration. Do not use when diagnosing measured browser runtime performance or deployment infrastructure.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "4c74564e2b1b3f07587e803dfad490662a5963e476453841579760f7411e87ed",
+      "domain": "frontend",
+      "path": "skills/frontend/frontend-build-tooling"
+    },
+    {
+      "name": "frontend-api-integration",
+      "pack": "frontend-production",
+      "description": "Implements typed browser HTTP clients, response mapping, cancellation, error handling and backend contract consumption. Use when wiring a frontend to REST endpoints or fixing transport-level failures. Do not use when designing backend endpoints or remote-data cache policy.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "a0f5ac33181ffbc9b6152b59f7d9836c8dfcdc747b8d604e985693ae28a65702",
+      "domain": "frontend",
+      "path": "skills/frontend/frontend-api-integration"
+    },
+    {
+      "name": "frontend-data-fetching",
+      "pack": "frontend-production",
+      "description": "Manages asynchronous server state, query keys, freshness, invalidation and mutation reconciliation using the existing cache library. Use when implementing TanStack Query or equivalent remote-state behavior. Do not use when implementing low-level HTTP transport or local UI store state.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "f0a799558e8e773a0d28f107ee5bb5e990a0738c394fe2d35ed71ac3c783a983",
+      "domain": "frontend",
+      "path": "skills/frontend/frontend-data-fetching"
+    },
+    {
+      "name": "frontend-forms",
+      "pack": "frontend-production",
+      "description": "Implements accessible forms, field arrays, validation, submission, server-error mapping and unsaved drafts. Use when designing or fixing frontend form interactions and validation states. Do not use when implementing backend validation rules or generic network transport.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "066c14af1f2c47d2b86b1bdf296c950afd59d4f1161f30f7012a89125f77aa62",
+      "domain": "frontend",
+      "path": "skills/frontend/frontend-forms"
+    },
+    {
+      "name": "frontend-authentication",
+      "pack": "frontend-production",
+      "description": "Integrates browser sign-in, logout, session expiry, permission-aware navigation and authenticated user experience. Use when implementing frontend identity flows or tenant switching against an existing auth service. Do not use when designing identity protocols or backend authorization enforcement.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "e417d3abca56fcb8ab83e72c12b57dbf290301341db0e7c57e0291a1c3368881",
+      "domain": "frontend",
+      "path": "skills/frontend/frontend-authentication"
+    },
+    {
+      "name": "frontend-security",
+      "pack": "frontend-production",
+      "description": "Reviews browser trust boundaries, DOM injection, client-visible secrets, storage, content security and cross-origin interactions. Use when implementing or remediating frontend browser security controls. Do not use when the primary task is the backend threat model or login UX.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "d333039e716bcbdc843c1845535b6d093804ccf3601f1e1a00bf3aca996623ae",
+      "domain": "frontend",
+      "path": "skills/frontend/frontend-security"
+    },
+    {
+      "name": "web-accessibility",
+      "pack": "frontend-production",
+      "description": "Implements and audits accessible interaction, semantics, focus, contrast and WCAG criteria. Use when repairing keyboard or assistive technology barriers or reviewing conformance. Do not use when the main task is visual design or basic markup unrelated to accessibility.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "156f13a028d6ee220809fafa15d3992eec8665d8693e86bf0f9862d914a58c40",
+      "domain": "frontend",
+      "path": "skills/frontend/web-accessibility"
+    },
+    {
+      "name": "frontend-design",
+      "pack": "frontend-production",
+      "description": "Designs purposeful interfaces from user tasks, content hierarchy, visual composition and interaction requirements. Use when creating or revising product UI or a responsive visual direction. Do not use when the main goal is correcting layout mechanics or building reusable token infrastructure.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "5d2687711042c2be2494c6ec4843b9e5e1e3dc06b47cddc7f4e6a04d58e03560",
+      "domain": "frontend",
+      "path": "skills/frontend/frontend-design"
+    },
+    {
+      "name": "design-system-engineering",
+      "pack": "frontend-production",
+      "description": "Creates design tokens, component contracts, variants, documentation and consistency checks for reusable UI. Use when establishing or extending a shared design system across screens. Do not use when designing one product page or fixing a single layout.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "e927923ffb27adf964895766c54447c86f12be0023155839804522d66dc35fc1",
+      "domain": "frontend",
+      "path": "skills/frontend/design-system-engineering"
+    },
+    {
+      "name": "frontend-performance",
+      "pack": "frontend-advanced",
+      "description": "Measures and optimizes browser loading, interaction latency, rendering and resource budgets. Use when profiling frontend performance or addressing Core Web Vitals and bundle regressions. Do not use when the task is backend execution profiling or configuring a build without measured performance issues.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "58799acd6de339b62638846c98b7d56215423bd6b18e09f4cb7044ddab870a68",
+      "domain": "frontend",
+      "path": "skills/frontend/frontend-performance"
+    },
+    {
+      "name": "enterprise-data-tables",
+      "pack": "frontend-advanced",
+      "description": "Implements accessible data tables and grids with filtering, sorting, pagination, selection and virtualization. Use when building or optimizing complex data-heavy frontend table interactions. Do not use when designing database queries or general cache behavior.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "e4b21a796068e745ba799a7b6a94560edaf0022f5823d2a5a1f0dbe1f91660ca",
+      "domain": "frontend",
+      "path": "skills/frontend/enterprise-data-tables"
+    },
+    {
+      "name": "frontend-seo",
+      "pack": "frontend-advanced",
+      "description": "Implements discoverability metadata, crawlable rendering, canonical URLs, indexing controls and valid structured data. Use when improving search engine visibility for public frontend pages. Do not use when the task is private dashboard rendering or general runtime optimization.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "326b3cd925611e8fae30724bd8cbdf27c5c6c9268f5d2b7feb57c32fb4e34c47",
+      "domain": "frontend",
+      "path": "skills/frontend/frontend-seo"
+    },
+    {
+      "name": "frontend-internationalization",
+      "pack": "frontend-advanced",
+      "description": "Implements locale-aware messages, formatting, pluralization, direction and timezone behavior. Use when introducing translations or fixing multilingual and regional frontend presentation. Do not use when the primary task is backend monetary calculation or isolated CSS layout.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "9eab52ab5c87c0fab12bd356692d751e68111626241fb84a4b16c3e156033cc4",
+      "domain": "frontend",
+      "path": "skills/frontend/frontend-internationalization"
+    },
+    {
+      "name": "frontend-file-handling",
+      "pack": "frontend-advanced",
+      "description": "Implements file selection, uploads, progress, cancellation, previews and download UX. Use when building browser file workflows or diagnosing their lifecycle and feedback. Do not use when designing backend object storage or server-side file scanning.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "3f3e46811791f069a7dff88a3ea2a7949bcd58e379ad199fe01b39f796069105",
+      "domain": "frontend",
+      "path": "skills/frontend/frontend-file-handling"
+    },
+    {
+      "name": "frontend-realtime",
+      "pack": "frontend-advanced",
+      "description": "Implements browser WebSocket, server-sent events and streaming interactions with lifecycle, reconnect and reconciliation. Use when wiring live frontend updates or handling disconnection, duplicates or stale events. Do not use when designing backend event infrastructure or agent orchestration.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "fbf8676152565319afe7e0bc7f44fafe8e2d841f6b2e48477ead277b2eee82da",
+      "domain": "frontend",
+      "path": "skills/frontend/frontend-realtime"
     }
   ],
   "source_repository": "https://github.com/cosmic-realm/backend-engineering-agent-skills",

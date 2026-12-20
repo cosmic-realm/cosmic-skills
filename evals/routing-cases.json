@@ -580,6 +580,292 @@
         "Plan a staging fault test.",
         "Review a historical bug."
       ]
+    },
+    {
+      "skill": "html-engineering",
+      "positive": [
+        "Replace the CRM screen's clickable divs with meaningful native controls and logical page landmarks.",
+        "Build a semantic report page with headings, tables and responsive images."
+      ],
+      "negative": [
+        "Fix a dashboard grid that overflows at mobile widths.",
+        "Audit modal focus behavior against WCAG 2.2."
+      ]
+    },
+    {
+      "skill": "css-engineering",
+      "positive": [
+        "Make a sprint board adapt to narrow and wide viewports without clipping controls.",
+        "Repair a sticky header and overlapping sidebar using CSS layout."
+      ],
+      "negative": [
+        "Configure Tailwind theme variables and utility detection.",
+        "Develop a distinctive visual direction for a new product landing page."
+      ]
+    },
+    {
+      "skill": "javascript-engineering",
+      "positive": [
+        "Fix a vanilla JavaScript search handler that produces stale results when requests finish out of order.",
+        "Refactor a browser module to handle promise failures and remove event listeners."
+      ],
+      "negative": [
+        "Model an API's discriminated union and fix strict compiler errors.",
+        "Fix an effect that re-subscribes every render in React."
+      ]
+    },
+    {
+      "skill": "typescript-engineering",
+      "positive": [
+        "Represent a CRM API response as a discriminated union and enforce exhaustive handling.",
+        "Replace unsafe casts in component props with constrained generics and type guards."
+      ],
+      "negative": [
+        "Handle a 401 response and cancel duplicate HTTP requests.",
+        "Fix a production bundler alias that resolves differently from development."
+      ]
+    },
+    {
+      "skill": "react-engineering",
+      "positive": [
+        "Refactor a React CRM customer card and list into reusable components with explicit props.",
+        "Implement a task list with empty, loading, error and populated states."
+      ],
+      "negative": [
+        "Repair a custom hook with stale closure and missing cleanup.",
+        "Design shared client state across several feature routes."
+      ]
+    },
+    {
+      "skill": "react-hooks",
+      "positive": [
+        "Fix a custom subscription hook that leaks connections when the workspace changes.",
+        "Extract repeatable lifecycle logic into a hook and test cleanup under Strict Mode."
+      ],
+      "negative": [
+        "Build a reusable customer list with clear props and keys.",
+        "Invalidate a TanStack Query cache after updating a record."
+      ]
+    },
+    {
+      "skill": "frontend-state-management",
+      "positive": [
+        "Choose where to keep unsaved filters and selection across CRM routes.",
+        "Refactor a global store with duplicated derived data and leaking workspace preferences."
+      ],
+      "negative": [
+        "Configure cache freshness for remote customer records.",
+        "Handle user logout and expired sessions."
+      ]
+    },
+    {
+      "skill": "nextjs-engineering",
+      "positive": [
+        "Add nested CRM workspace routes, loading UI and not-found handling to an existing Next.js app.",
+        "Fix direct refresh and back navigation on a dynamic route."
+      ],
+      "negative": [
+        "Choose per-route rendering and revalidation for personalized pages.",
+        "Map Spring REST errors to an existing browser API client."
+      ]
+    },
+    {
+      "skill": "frontend-rendering",
+      "positive": [
+        "Choose static public pages and request-scoped rendering for an authenticated SaaS dashboard.",
+        "Resolve a hydration mismatch caused by client timezone and browser-only state."
+      ],
+      "negative": [
+        "Create nested workspace routes with an error boundary.",
+        "Refresh cached customer queries following a mutation."
+      ]
+    },
+    {
+      "skill": "tailwindcss-engineering",
+      "positive": [
+        "Configure light and dark themes and repair missing dynamic classes in a Tailwind project.",
+        "Make a responsive navigation component using the installed Tailwind version's utilities."
+      ],
+      "negative": [
+        "Diagnose a CSS containing block and z-index issue in a plain stylesheet.",
+        "Define cross-component tokens, variants and Storybook documentation."
+      ]
+    },
+    {
+      "skill": "frontend-architecture",
+      "positive": [
+        "Organize a multi-tenant CRM frontend into independently maintainable customer, sprint and billing modules.",
+        "Resolve cyclic feature imports between dashboard and account modules."
+      ],
+      "negative": [
+        "Extract a reusable list component within one feature.",
+        "Design Spring Boot service and domain boundaries."
+      ]
+    },
+    {
+      "skill": "frontend-build-tooling",
+      "positive": [
+        "Fix a Vite app that works locally but fails when served from a subpath.",
+        "Review frontend build configuration so production assets and public environment variables are correct."
+      ],
+      "negative": [
+        "Measure slow interaction latency and optimize a large UI bundle.",
+        "Configure workflow permissions and automate a deployment pipeline."
+      ]
+    },
+    {
+      "skill": "frontend-api-integration",
+      "positive": [
+        "Connect a React CRM to Spring Boot customer endpoints with typed results and normalized error states.",
+        "Fix cancelled searches and distinguish unauthorized, forbidden, validation and connectivity errors."
+      ],
+      "negative": [
+        "Define a new backend endpoint and its OpenAPI response schema.",
+        "Set query freshness and invalidate cached customers after mutations."
+      ]
+    },
+    {
+      "skill": "frontend-data-fetching",
+      "positive": [
+        "Invalidate tenant-scoped customer records after an edit while preserving pending and error states.",
+        "Implement optimistic task updates with rollback when a mutation fails."
+      ],
+      "negative": [
+        "Implement a typed HTTP client that parses status and response bodies.",
+        "Choose a client store for shared draft filters and modal state."
+      ]
+    },
+    {
+      "skill": "frontend-forms",
+      "positive": [
+        "Build a multi-step SaaS onboarding form with field errors, submission progress and draft preservation.",
+        "Fix a dynamic invoice form that submits twice and loses server validation errors."
+      ],
+      "negative": [
+        "Build the low-level client for submit and error normalization.",
+        "Audit keyboard focus and announcements across an existing application."
+      ]
+    },
+    {
+      "skill": "frontend-authentication",
+      "positive": [
+        "Implement React login, logout, protected navigation and a tenant switch for a Spring Boot SaaS.",
+        "Handle concurrent unauthorized requests without repeated refresh or infinite redirects."
+      ],
+      "negative": [
+        "Design an OAuth or OIDC identity provider integration on the backend.",
+        "Audit DOM injection, unsafe browser storage and CSP."
+      ]
+    },
+    {
+      "skill": "frontend-security",
+      "positive": [
+        "Audit a React document viewer for untrusted HTML, unsafe links and sensitive browser storage.",
+        "Review a frontend deployment for leaked environment secrets, frame exposure and CSP violations."
+      ],
+      "negative": [
+        "Perform a backend threat model across services and databases.",
+        "Implement session expiry and login navigation behavior."
+      ]
+    },
+    {
+      "skill": "web-accessibility",
+      "positive": [
+        "Audit an enterprise modal, navigation and form against applicable WCAG 2.2 AA criteria.",
+        "Make a keyboard-only workflow usable with predictable focus and meaningful status announcements."
+      ],
+      "negative": [
+        "Choose a visual hierarchy and palette for a redesigned landing page.",
+        "Restructure a static article using semantic HTML elements."
+      ]
+    },
+    {
+      "skill": "frontend-design",
+      "positive": [
+        "Design an original light and dark CRM dashboard for sprint planning and customer workflows.",
+        "Turn a vague landing-page brief into clear content hierarchy and responsive interface states."
+      ],
+      "negative": [
+        "Repair a flex layout that clips content at narrow widths.",
+        "Document shared tokens and component variants across multiple products."
+      ]
+    },
+    {
+      "skill": "design-system-engineering",
+      "positive": [
+        "Build a reusable component system with semantic tokens, light and dark themes and documented button variants.",
+        "Consolidate inconsistent form controls into accessible documented components."
+      ],
+      "negative": [
+        "Design a new SaaS product page around user workflows.",
+        "Repair Tailwind utility detection and media variants."
+      ]
+    },
+    {
+      "skill": "frontend-performance",
+      "positive": [
+        "Profile a slow SaaS dashboard and improve interaction latency and loading without changing behavior.",
+        "Investigate poor LCP and layout shifts on a public Next.js page."
+      ],
+      "negative": [
+        "Optimize slow Java database request execution on the backend.",
+        "Fix a bundler alias and public asset path."
+      ]
+    },
+    {
+      "skill": "enterprise-data-tables",
+      "positive": [
+        "Build a paginated store transaction table with server sorting, filtering and selection.",
+        "Make a large CRM grid responsive and performant while preserving accessible headers."
+      ],
+      "negative": [
+        "Improve the SQL execution plan for a slow sorting query.",
+        "Implement cache invalidation for a resource mutation outside table behavior."
+      ]
+    },
+    {
+      "skill": "frontend-seo",
+      "positive": [
+        "Improve public product page indexing with canonical URLs and rendered metadata.",
+        "Audit a public Next.js marketing site for duplicate URLs and inaccessible content."
+      ],
+      "negative": [
+        "Choose rendering behavior for personalized authenticated dashboards.",
+        "Profile large layout shifts and slow interaction latency."
+      ]
+    },
+    {
+      "skill": "frontend-internationalization",
+      "positive": [
+        "Localize a SaaS dashboard for English and Hindi while formatting currencies and dates correctly.",
+        "Repair RTL layout and locale-specific pluralization and fallback behavior."
+      ],
+      "negative": [
+        "Design accurate monetary arithmetic and database transaction handling.",
+        "Fix a responsive grid layout unrelated to language or locale."
+      ]
+    },
+    {
+      "skill": "frontend-file-handling",
+      "positive": [
+        "Build a document-reading app upload flow with progress, cancel, validation and preview cleanup.",
+        "Implement a transaction export download UI that handles expired signed URLs and failed requests."
+      ],
+      "negative": [
+        "Design server-side upload validation, malware scanning and signed storage access.",
+        "Implement ordinary JSON request and error mapping unrelated to files."
+      ]
+    },
+    {
+      "skill": "frontend-realtime",
+      "positive": [
+        "Stream document processing progress or AI output into a React UI with cancellation and reconnect handling.",
+        "Keep a sprint board up to date after reconnecting without duplicated task events."
+      ],
+      "negative": [
+        "Design durable backend messaging, delivery and retry infrastructure.",
+        "Design a multi-agent execution workflow and its handoffs."
+      ]
     }
   ]
 }
