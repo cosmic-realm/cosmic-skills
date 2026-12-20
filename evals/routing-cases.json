@@ -1504,6 +1504,336 @@
         "Coordinate an active outage.",
         "Implement a standalone portable shell utility."
       ]
+    },
+    {
+      "skill": "threat-modeling",
+      "positive": [
+        "Threat-model a SaaS document export workflow before implementation.",
+        "Review trust boundaries for a new third-party billing integration."
+      ],
+      "negative": [
+        "Implement a tenant-scoped authorization policy.",
+        "Review a changed controller for security defects."
+      ]
+    },
+    {
+      "skill": "secure-architecture-design",
+      "positive": [
+        "Design least-privilege service boundaries for a multi-tenant SaaS backend.",
+        "Review isolation and trust decisions for a document processing platform."
+      ],
+      "negative": [
+        "Create a threat register for a proposed feature.",
+        "Choose availability zones and cloud networks."
+      ]
+    },
+    {
+      "skill": "appsec-requirements-asvs",
+      "positive": [
+        "Map security acceptance criteria for a new SaaS product to ASVS 5.0.",
+        "Perform a gap assessment against the selected ASVS verification level."
+      ],
+      "negative": [
+        "Implement session invalidation after logout.",
+        "Configure CodeQL for a Java repository."
+      ]
+    },
+    {
+      "skill": "secure-sdlc-engineering",
+      "positive": [
+        "Create a secure SDLC process for a Java and React product team.",
+        "Improve risk-based security review and release evidence across services."
+      ],
+      "negative": [
+        "Add Semgrep to an existing CI workflow.",
+        "Define general QA test quality gates."
+      ]
+    },
+    {
+      "skill": "third-party-security-review",
+      "positive": [
+        "Review security and data access for a payment provider integration.",
+        "Assess an embedded analytics vendor before sending customer data."
+      ],
+      "negative": [
+        "Scan transitive Maven dependencies for known CVEs.",
+        "Implement an authenticated webhook receiver."
+      ]
+    },
+    {
+      "skill": "authorization-access-control",
+      "positive": [
+        "Implement document owner and editor permissions for a shared workspace.",
+        "Review deny-by-default permissions for administrative actions."
+      ],
+      "negative": [
+        "Integrate a corporate SSO identity provider.",
+        "Design organization-specific resource isolation."
+      ]
+    },
+    {
+      "skill": "multi-tenant-authorization",
+      "positive": [
+        "Ensure organization members cannot read another organization's exports.",
+        "Design controlled support access for tenant administrators and platform staff."
+      ],
+      "negative": [
+        "Choose a database-per-tenant architecture.",
+        "Run the existing tenant isolation QA matrix."
+      ]
+    },
+    {
+      "skill": "oauth-oidc-token-security",
+      "positive": [
+        "Review issuer and audience validation in a resource server.",
+        "Harden refresh-token lifecycle for an existing OAuth client."
+      ],
+      "negative": [
+        "Integrate enterprise social sign-in from scratch.",
+        "Define resource-level editor permissions."
+      ]
+    },
+    {
+      "skill": "session-security",
+      "positive": [
+        "Ensure session identifiers rotate after privilege elevation and logout invalidates access.",
+        "Review cookie and CSRF controls for a browser-based SaaS application."
+      ],
+      "negative": [
+        "Validate OAuth access-token issuer and audience.",
+        "Build frontend sign-in navigation."
+      ]
+    },
+    {
+      "skill": "password-mfa-security",
+      "positive": [
+        "Add passkey enrollment and safe recovery to a SaaS account.",
+        "Upgrade password storage and review MFA reset controls."
+      ],
+      "negative": [
+        "Connect an existing enterprise SSO provider.",
+        "Fix browser session invalidation."
+      ]
+    },
+    {
+      "skill": "service-to-service-security",
+      "positive": [
+        "Design short-lived workload identity and mutual TLS between internal services.",
+        "Restrict which service can invoke a sensitive billing operation."
+      ],
+      "negative": [
+        "Configure a cloud account deployment role.",
+        "Implement browser user sign-in."
+      ]
+    },
+    {
+      "skill": "injection-prevention",
+      "positive": [
+        "Replace dynamic SQL concatenation with safe query binding.",
+        "Review a user-controlled sort field or command argument for injection prevention."
+      ],
+      "negative": [
+        "Review an API for all authorization and abuse risks.",
+        "Optimize a slow SQL query execution plan."
+      ]
+    },
+    {
+      "skill": "ssrf-outbound-security",
+      "positive": [
+        "Secure a document import service that fetches approved external URLs.",
+        "Ensure an outbound integration cannot access unintended internal services."
+      ],
+      "negative": [
+        "Diagnose DNS resolution of a known backend.",
+        "Review all API authorization risks."
+      ]
+    },
+    {
+      "skill": "secure-serialization-deserialization",
+      "positive": [
+        "Review a Java service that processes externally supplied structured data.",
+        "Replace unsafe polymorphic object parsing with fixed typed schemas."
+      ],
+      "negative": [
+        "Design an OpenAPI contract for a new endpoint.",
+        "Create a coverage-guided local parser fuzz target."
+      ]
+    },
+    {
+      "skill": "business-logic-security",
+      "positive": [
+        "Prevent a subscription upgrade from granting entitlements before verified payment.",
+        "Review approval workflow invariants for a SaaS expense application."
+      ],
+      "negative": [
+        "Design transactional persistence guarantees for a service.",
+        "Measure performance under a peak workload."
+      ]
+    },
+    {
+      "skill": "webhook-event-security",
+      "positive": [
+        "Validate signatures and duplicate delivery handling for a payment webhook.",
+        "Design trusted event handling between two internal services."
+      ],
+      "negative": [
+        "Choose message queue delivery architecture.",
+        "Evaluate a third-party vendor's data handling."
+      ]
+    },
+    {
+      "skill": "cryptography-key-management",
+      "positive": [
+        "Design envelope encryption for tenant documents with a managed KMS.",
+        "Review key rotation strategy for encrypted application records."
+      ],
+      "negative": [
+        "Rotate deployment credentials in a secret store.",
+        "Choose password hashing parameters."
+      ]
+    },
+    {
+      "skill": "data-privacy-engineering",
+      "positive": [
+        "Design the data deletion workflow for a SaaS customer export feature.",
+        "Review sensitive data collection and retention in application telemetry."
+      ],
+      "negative": [
+        "Choose a KMS encryption design.",
+        "Generate synthetic data for a QA suite."
+      ]
+    },
+    {
+      "skill": "database-security",
+      "positive": [
+        "Restrict application database users to required schemas and operations.",
+        "Review network access and audit configuration for a managed database."
+      ],
+      "negative": [
+        "Tune a slow MySQL execution plan.",
+        "Plan an application schema migration."
+      ]
+    },
+    {
+      "skill": "security-audit-logging",
+      "positive": [
+        "Add audit records for organization membership and permission changes.",
+        "Review security event fields to avoid exposing session tokens."
+      ],
+      "negative": [
+        "Configure Loki ingestion and retention infrastructure.",
+        "Create SIEM correlation rules for suspicious login events."
+      ]
+    },
+    {
+      "skill": "secure-code-review",
+      "positive": [
+        "Review a pull request introducing a new SaaS export endpoint for security defects.",
+        "Assess the trust and authorization effects of a change to billing operations."
+      ],
+      "negative": [
+        "Review coding style and maintainability of a method.",
+        "Configure automated static analysis rules."
+      ]
+    },
+    {
+      "skill": "sast-engineering",
+      "positive": [
+        "Enable language-appropriate CodeQL analysis for Java and TypeScript.",
+        "Review Semgrep rules and suppressions for a repository security gate."
+      ],
+      "negative": [
+        "Manually review a changed login controller.",
+        "Scan an authorized running staging application."
+      ]
+    },
+    {
+      "skill": "dast-engineering",
+      "positive": [
+        "Set up passive ZAP analysis of a disposable staging application with synthetic accounts.",
+        "Define a scoped web security verification plan for an owned sandbox API."
+      ],
+      "negative": [
+        "Configure static source security analysis.",
+        "Verify a known fixed security defect with a regression test."
+      ]
+    },
+    {
+      "skill": "sca-dependency-security",
+      "positive": [
+        "Evaluate transitive Maven dependency advisories and propose safe upgrades.",
+        "Add dependency auditing to a JavaScript lockfile-based project."
+      ],
+      "negative": [
+        "Verify a container image provenance attestation.",
+        "Prioritize vulnerabilities across application and infrastructure inventory."
+      ]
+    },
+    {
+      "skill": "secret-scanning-engineering",
+      "positive": [
+        "Configure secret scanning and synthetic test patterns on a repository.",
+        "Review a reported credential exposure without printing the token."
+      ],
+      "negative": [
+        "Integrate workload credentials with a secret manager.",
+        "Design application encryption key rotation."
+      ]
+    },
+    {
+      "skill": "security-fuzzing",
+      "positive": [
+        "Create bounded local fuzz tests for a JSON parser and validation layer.",
+        "Reproduce and fix a parser crash found by an authorized local fuzz run."
+      ],
+      "negative": [
+        "Load-test API throughput and saturation.",
+        "Configure a dynamic scan of an owned staging site."
+      ]
+    },
+    {
+      "skill": "vulnerability-management",
+      "positive": [
+        "Prioritize a backlog of confirmed dependency and service vulnerabilities.",
+        "Define remediation deadlines and exception tracking for application findings."
+      ],
+      "negative": [
+        "Configure a dependency CVE scanner for Maven.",
+        "Contain a confirmed account compromise."
+      ]
+    },
+    {
+      "skill": "security-incident-response",
+      "positive": [
+        "Coordinate investigation of suspected unauthorized access using approved audit evidence.",
+        "Prepare a containment and credential remediation plan for a reported exposure."
+      ],
+      "negative": [
+        "Restore service after a routine deployment outage.",
+        "Prioritize outstanding CVEs for remediation."
+      ]
+    },
+    {
+      "skill": "security-detection-engineering",
+      "positive": [
+        "Design a detection for unexpected privileged role changes from synthetic audit events.",
+        "Reduce false positives in an authentication anomaly detection rule."
+      ],
+      "negative": [
+        "Configure Alertmanager paging for latency SLO breaches.",
+        "Coordinate an active security incident."
+      ]
+    },
+    {
+      "skill": "vulnerability-disclosure-management",
+      "positive": [
+        "Write a SECURITY.md with a private reporting and response process.",
+        "Coordinate a confirmed vulnerability report with a maintainer and prepare a safe advisory."
+      ],
+      "negative": [
+        "Contain an active security breach.",
+        "Scan an owned staging app for security issues."
+      ]
     }
   ]
 }

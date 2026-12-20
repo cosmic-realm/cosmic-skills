@@ -1421,6 +1421,306 @@
       "sha256": "c744b456ca2ee855258fdc5684ce42dd26d86da5c43d7d031c9535b4543b7256",
       "domain": "devops",
       "path": "skills/devops/sre-toil-automation"
+    },
+    {
+      "name": "threat-modeling",
+      "pack": "security-architecture",
+      "description": "Builds change-specific threat models with data flows, trust boundaries, abuse cases and prioritized mitigations. Use when designing a new feature or reassessing a significant trust-boundary change. Do not use when implementing a known mitigation or reviewing an individual code diff.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "0ec0c3d1d85551029ef9d20d2f3fa789aa84c8c83f796e19495ea5c4612793a1",
+      "domain": "security",
+      "path": "skills/security/threat-modeling"
+    },
+    {
+      "name": "secure-architecture-design",
+      "pack": "security-architecture",
+      "description": "Designs application trust zones, least-privilege boundaries, secure defaults and defense-in-depth controls. Use when making security architecture decisions across application components. Do not use when cataloguing threats or designing cloud infrastructure topology.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "c68ff95866d0d29753e69c73f270a16060703f2d95a8cbf710c839f35eed70fa",
+      "domain": "security",
+      "path": "skills/security/secure-architecture-design"
+    },
+    {
+      "name": "appsec-requirements-asvs",
+      "pack": "security-architecture",
+      "description": "Turns versioned application security verification requirements into scoped acceptance criteria and evidence matrices. Use when defining or assessing product security controls against ASVS. Do not use when implementing a specific control or configuring automated scanners.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "3fcdbfddb08b8640d8405fa674e3f63f3d90848119f64623f77ecafa2cff0f63",
+      "domain": "security",
+      "path": "skills/security/appsec-requirements-asvs"
+    },
+    {
+      "name": "secure-sdlc-engineering",
+      "pack": "security-architecture",
+      "description": "Designs repeatable secure development lifecycle activities, ownership, release gates and improvement metrics. Use when establishing security practices across an engineering lifecycle. Do not use when configuring one CI stage or testing a specific vulnerability.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "9b604ca486ef736a92493911b43cae7a0363440b2360d6ba5f07ee404c017135",
+      "domain": "security",
+      "path": "skills/security/secure-sdlc-engineering"
+    },
+    {
+      "name": "third-party-security-review",
+      "pack": "security-architecture",
+      "description": "Assesses security boundaries and risk of external services, SaaS vendors, APIs and SDK integrations. Use when evaluating a third-party integration before adoption or material scope changes. Do not use when scanning package CVEs or implementing service authorization.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "9ef800cfce3b0007957e96e63ed650821753e2b3f37d22ec98be395f35d2636b",
+      "domain": "security",
+      "path": "skills/security/third-party-security-review"
+    },
+    {
+      "name": "authorization-access-control",
+      "pack": "identity-access-security",
+      "description": "Designs and verifies resource-level authorization policies using roles, attributes or relationships. Use when implementing or reviewing application permission enforcement. Do not use when implementing sign-in or designing tenant-specific isolation.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "15b0ef27e9caaf9621b2043f5f82867a201e00b9f1ae79328096b9e56291b0d6",
+      "domain": "security",
+      "path": "skills/security/authorization-access-control"
+    },
+    {
+      "name": "multi-tenant-authorization",
+      "pack": "identity-access-security",
+      "description": "Designs tenant-scoped membership, resource ownership and isolation policies across SaaS services. Use when implementing organization-specific access enforcement for multi-tenant applications. Do not use when designing the tenancy schema generally or executing end-to-end isolation QA.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "9c07e3358588f5a051fc39f2e05fa65e847088719fdfba4d7e746cbb9a5fcf22",
+      "domain": "security",
+      "path": "skills/security/multi-tenant-authorization"
+    },
+    {
+      "name": "oauth-oidc-token-security",
+      "pack": "identity-access-security",
+      "description": "Hardens OAuth/OIDC token issuance, validation, refresh and revocation boundaries. Use when reviewing token trust, OAuth flow security or resource-server token validation. Do not use when building initial sign-in UX or general role authorization.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "82ce8b7554823ab32b0ad92c80d34ee27bc46059ac156f1cf4cf08459467c50f",
+      "domain": "security",
+      "path": "skills/security/oauth-oidc-token-security"
+    },
+    {
+      "name": "session-security",
+      "pack": "identity-access-security",
+      "description": "Hardens application session creation, rotation, expiry, invalidation, cookies and CSRF controls. Use when implementing or diagnosing web session lifecycle and session security. Do not use when designing OAuth token validation or frontend sign-in experience.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "db684a5d1af9895cd89da3ff9b68c80f7a7584187fe6f759cd1887c70c20c29c",
+      "domain": "security",
+      "path": "skills/security/session-security"
+    },
+    {
+      "name": "password-mfa-security",
+      "pack": "identity-access-security",
+      "description": "Designs secure local authentication, password storage, passkeys, MFA enrollment and recovery controls. Use when implementing password authentication, MFA or account recovery. Do not use when integrating an external identity provider or managing session expiry.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "9a7e7a585cdc0f13c80e08c3bc37f9b2be497ffe7a50c60668ffab84c7dcee48",
+      "domain": "security",
+      "path": "skills/security/password-mfa-security"
+    },
+    {
+      "name": "service-to-service-security",
+      "pack": "identity-access-security",
+      "description": "Designs workload authentication, mutual trust and application-level service authorization. Use when securing communication between backend services or asynchronous workers. Do not use when configuring cloud infrastructure roles or user sign-in.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "d1c92f14863a4da0ff038dc2676917c7f7322359404572950d6155c394e9c480",
+      "domain": "security",
+      "path": "skills/security/service-to-service-security"
+    },
+    {
+      "name": "injection-prevention",
+      "pack": "application-vulnerability-prevention",
+      "description": "Remediates interpreter-bound untrusted input using parameterization, safe APIs and structured allowlists. Use when reviewing or fixing SQL, NoSQL, command or template injection risks in application code. Do not use when performing a broad API review or ordinary database tuning.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "1909045147a87949de852f44716311942fb6892f81106ee29dddf93d3c11f55f",
+      "domain": "security",
+      "path": "skills/security/injection-prevention"
+    },
+    {
+      "name": "ssrf-outbound-security",
+      "pack": "application-vulnerability-prevention",
+      "description": "Secures application-initiated network requests through destination validation, egress boundaries and controlled redirects. Use when implementing or reviewing URL fetchers and outbound service integrations. Do not use when debugging general DNS/TLS connectivity or broad API reviews.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "06ea12337f820800507df37a064c8c6aed41a6aff67d92120b975578e12d37de",
+      "domain": "security",
+      "path": "skills/security/ssrf-outbound-security"
+    },
+    {
+      "name": "secure-serialization-deserialization",
+      "pack": "application-vulnerability-prevention",
+      "description": "Hardens application parsing and object serialization with safe formats, schemas and resource bounds. Use when handling untrusted serialized objects or complex structured payloads. Do not use when designing API contracts generally or fuzzing a parser.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "b0824de551b80547e7e8713356b041b90cf24fbd518330a761d058441612a7e5",
+      "domain": "security",
+      "path": "skills/security/secure-serialization-deserialization"
+    },
+    {
+      "name": "business-logic-security",
+      "pack": "application-vulnerability-prevention",
+      "description": "Protects application workflow invariants, transaction authorization and abuse-resistant business rules. Use when reviewing sensitive state transitions, payments, entitlements or quotas for security. Do not use when designing general transaction consistency or load testing.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "0fa555f2c1c467416e639cdf303301c898093d297ece4b33483d34ae5dc0ad82",
+      "domain": "security",
+      "path": "skills/security/business-logic-security"
+    },
+    {
+      "name": "webhook-event-security",
+      "pack": "application-vulnerability-prevention",
+      "description": "Verifies inbound event authenticity, replay resistance, idempotency and authorized message handling. Use when implementing or reviewing webhooks and security-sensitive asynchronous events. Do not use when designing general queue architecture or third-party procurement risk.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "8a6155f180b982352b96c2bc6fd303c01948dcf09d307ebbbc63093c9ca7d89d",
+      "domain": "security",
+      "path": "skills/security/webhook-event-security"
+    },
+    {
+      "name": "cryptography-key-management",
+      "pack": "data-protection-security",
+      "description": "Designs application cryptography and cryptographic key lifecycle using established algorithms and managed key services. Use when implementing encryption, integrity or key rotation for sensitive application data. Do not use when managing deployment secrets or storing passwords.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "a8a497a41bdd3a6782c04c1b3eed57e1f56f6bb904d5698102a868417a7de9cc",
+      "domain": "security",
+      "path": "skills/security/cryptography-key-management"
+    },
+    {
+      "name": "data-privacy-engineering",
+      "pack": "data-protection-security",
+      "description": "Designs application data minimization, classification, retention, redaction and deletion workflows. Use when implementing privacy-sensitive data lifecycle controls in applications. Do not use when choosing cryptographic algorithms or designing test data.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "a0885ecf9c502a77cd9d335c1aab177aedc3504859e78d96667a10561ef114c1",
+      "domain": "security",
+      "path": "skills/security/data-privacy-engineering"
+    },
+    {
+      "name": "database-security",
+      "pack": "data-protection-security",
+      "description": "Hardens database identities, privileges, connectivity, encryption settings and audit boundaries. Use when reviewing database access and configuration security for an application. Do not use when optimizing queries or designing general schema and migrations.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "ecc65dac1f39540c14fa43f1115a04d200b929973df357b6ebd927933edf606f",
+      "domain": "security",
+      "path": "skills/security/database-security"
+    },
+    {
+      "name": "security-audit-logging",
+      "pack": "data-protection-security",
+      "description": "Designs security-relevant application audit events, retention, integrity and access policies. Use when adding or reviewing authentication, authorization or privileged-action audit trails. Do not use when configuring a centralized logging platform or writing alert detection rules.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "b51512ebeba327580b47a13c992fb975930cae497709dd76470914cd4168b5fb",
+      "domain": "security",
+      "path": "skills/security/security-audit-logging"
+    },
+    {
+      "name": "secure-code-review",
+      "pack": "appsec-testing",
+      "description": "Reviews source changes for security defects with traceable findings, risk and remediation verification. Use when performing a security-focused manual review of application code. Do not use when conducting general maintainability review or configuring SAST.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "7f965686ddcd49c1f64b1e2ab6c75d47d67d49a700b0c252d9028d431a250478",
+      "domain": "security",
+      "path": "skills/security/secure-code-review"
+    },
+    {
+      "name": "sast-engineering",
+      "pack": "appsec-testing",
+      "description": "Configures and validates static application security analysis rules, baselines and finding triage. Use when integrating or tuning CodeQL, Semgrep or comparable source security scanners. Do not use when manual security review or running application security scans.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "c773bc547ee39609a6dac1d2bf7e836d3d71067989c6e65893ef6c994d66f79c",
+      "domain": "security",
+      "path": "skills/security/sast-engineering"
+    },
+    {
+      "name": "dast-engineering",
+      "pack": "appsec-testing",
+      "description": "Plans and validates bounded dynamic application security testing in explicitly authorized isolated environments. Use when configuring a DAST workflow for an owned staging or local application. Do not use when reviewing static source code or conducting unrestricted penetration testing.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "8ee3aa90ed3f243e6fd4c23597d23e779a39894043886d0ed2dcb41a02028010",
+      "domain": "security",
+      "path": "skills/security/dast-engineering"
+    },
+    {
+      "name": "sca-dependency-security",
+      "pack": "appsec-testing",
+      "description": "Analyzes application dependencies and known vulnerability advisories, then plans compatible remediation. Use when reviewing direct or transitive dependency CVEs or configuring software composition analysis. Do not use when verifying signed build provenance or prioritizing all asset vulnerabilities.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "d0c8176456f3cc318363f8740acf10ee08494d08eb404d518b6cfccb35ad8244",
+      "domain": "security",
+      "path": "skills/security/sca-dependency-security"
+    },
+    {
+      "name": "secret-scanning-engineering",
+      "pack": "appsec-testing",
+      "description": "Configures repository credential detection, push protection and safe exposure-remediation workflows. Use when detecting hardcoded keys in authorized repositories or tuning secret scanning gates. Do not use when deploying a secret manager or rotating infrastructure secrets.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "1f206d65ced9cd24faa19e196bdb3b3f1e8f3699183291ca86011df91d95b96e",
+      "domain": "security",
+      "path": "skills/security/secret-scanning-engineering"
+    },
+    {
+      "name": "security-fuzzing",
+      "pack": "appsec-testing",
+      "description": "Builds isolated local robustness tests for parsers and application input boundaries with bounded mutation and reproducibility. Use when creating local coverage-guided or generative malformed-input tests for owned code. Do not use when executing performance load tests or scanning network targets.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "93eef7bd75f3cb030bcf72e4304fe921ba4876429cf447d1053268f8098cfeab",
+      "domain": "security",
+      "path": "skills/security/security-fuzzing"
+    },
+    {
+      "name": "vulnerability-management",
+      "pack": "security-operations",
+      "description": "Prioritizes verified vulnerability findings using asset context, severity, exposure and remediation evidence. Use when managing security findings across repositories, systems or services. Do not use when configuring one dependency scanner or responding to an active security incident.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "7fe080bc10b369af044fa0b5ead162b6f00cbc75eda187e5bca51223be7c91f9",
+      "domain": "security",
+      "path": "skills/security/vulnerability-management"
+    },
+    {
+      "name": "security-incident-response",
+      "pack": "security-operations",
+      "description": "Coordinates defensive incident triage, containment planning, evidence protection and verified recovery for suspected security events. Use when handling a suspected compromise or unauthorized access incident. Do not use when responding to an ordinary availability outage or managing an unexploited vulnerability backlog.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "bd0ac814bbbaf7313ccfa02fb2a1e95b157099154e9452acfb45e850a4582d63",
+      "domain": "security",
+      "path": "skills/security/security-incident-response"
+    },
+    {
+      "name": "security-detection-engineering",
+      "pack": "security-operations",
+      "description": "Designs and validates defensive security-event detection and triage rules with controlled synthetic telemetry. Use when developing SIEM security detections or refining alert logic for suspicious activity. Do not use when configuring general service alerts or handling an active incident.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "35c57631bdcf8e93f3a38ab30db541600894e1236fbe3ad74d1195e25462080e",
+      "domain": "security",
+      "path": "skills/security/security-detection-engineering"
+    },
+    {
+      "name": "vulnerability-disclosure-management",
+      "pack": "security-operations",
+      "description": "Manages responsible vulnerability intake, private triage, remediation coordination and authorized advisory release. Use when creating a disclosure policy or handling a reported vulnerability in owned software. Do not use when actively investigating a security breach or scanning for new vulnerabilities.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "42264c3b1f5c7a2d230c52778e48da57778cad0851e73b3da3d87bec593df5f4",
+      "domain": "security",
+      "path": "skills/security/vulnerability-disclosure-management"
     }
   ],
   "source_repository": "https://github.com/cosmic-realm/backend-engineering-agent-skills",
