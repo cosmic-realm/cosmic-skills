@@ -110,7 +110,7 @@ test('customized legacy Vibe skill survives expanded pack install and uninstall'
   fs.appendFileSync(file,'\nLocal customization\n');
   assert.match(install(dir,'--pack','vibe-coding'),/skip\s+spec-driven-planning/);
   assert.deepEqual(installed(dir),[...packs['vibe-coding']].sort());
-  install(dir,'--pack','vibe-coding','--uninstall');
+  install(dir,'--pack','vibe-coding','--uninstall','--confirm-shared-removal');
   assert.deepEqual(installed(dir),['spec-driven-planning']);
   assert.match(fs.readFileSync(file,'utf8'),/Local customization/);
 });

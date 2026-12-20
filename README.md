@@ -19,7 +19,7 @@ Cosmic Skills contains **272 skills**, including the initial **58 skills** from 
 
 ## Installation
 
-Clone this repository and run these commands from its root with Node.js 18 or newer.
+Clone this repository and run these commands from its root with Node.js 22 or newer (supported LTS test lines: 22, 24 and 26).
 
 ```sh
 npm ci --ignore-scripts
@@ -30,7 +30,17 @@ node bin/install.js --tool codex --pack backend --dir /path/to/project
 node bin/install.js --tool claude --skill agent-evaluation --dir /path/to/project
 ```
 
-Use an existing project directory. The installer supports individual skills, domain and topic packs, project or global scope, dry runs, check-updates, updates, and uninstall. Original supported target paths are listed in [agent locations](docs/agent-locations.md). Live compatibility with agent versions still requires evaluation. The installer retains the previous ownership manifest to support existing installations and protects user-edited folders by default. Selected source checksums are verified before any install or update; unsafe paths and malformed manifests fail closed. See [installation security and recovery](docs/installation-security.md) before recovering an interrupted operation.
+Use an existing project directory. The installer supports individual skills, domain and topic packs, project or global scope, dry runs, check-updates, updates, and uninstall. The six local installer target paths are listed in [agent locations](docs/agent-locations.md). Live compatibility with agent versions still requires evaluation. The installer retains the previous ownership manifest to support existing installations and protects user-edited folders by default. Selected source checksums are verified before any install or update; unsafe paths and malformed manifests fail closed. See [installation security and recovery](docs/installation-security.md) before recovering an interrupted operation.
+
+### Multi-agent compatibility
+
+`--tool all` (including the default) retains the original four agents. Opt into
+all six with `--tool all-supported`, or use `--tool cursor,copilot`.
+Run `--list-tools` to see adapters and `--doctor --json` for read-only diagnostics.
+Preview shared-directory removal before using `--uninstall --confirm-shared-removal`.
+See [compatibility and migration](docs/compatibility.md), [Windows](docs/windows.md),
+[macOS](docs/macos.md), and [Linux](docs/linux.md). Local installation does not
+prove native agent discovery or activation.
 
 ## Frontend pack
 

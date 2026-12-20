@@ -108,7 +108,7 @@ test('customized legacy security skill survives expanded pack install and uninst
   fs.appendFileSync(file,'\nLocal customization\n');
   assert.match(install(dir,'--pack','security'),/skip\s+application-security/);
   assert.deepEqual(installed(dir),[...packs.security].sort());
-  install(dir,'--pack','security','--uninstall');
+  install(dir,'--pack','security','--uninstall','--confirm-shared-removal');
   assert.deepEqual(installed(dir),['application-security']);
   assert.match(fs.readFileSync(file,'utf8'),/Local customization/);
 });

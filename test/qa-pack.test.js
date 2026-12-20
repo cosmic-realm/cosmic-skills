@@ -79,7 +79,7 @@ test('legacy QA install and user-edited skills survive full pack install and man
   assert.match(out,/skip\s+tdd/);
   assert.match(fs.readFileSync(file,'utf8'),/Local customization/);
   assert.deepEqual(installed(dir),qa.map(s=>s.name).sort());
-  install(dir,'--pack','qa','--uninstall');
+  install(dir,'--pack','qa','--uninstall','--confirm-shared-removal');
   assert.deepEqual(installed(dir),['tdd']);
   assert.match(fs.readFileSync(file,'utf8'),/Local customization/);
 });

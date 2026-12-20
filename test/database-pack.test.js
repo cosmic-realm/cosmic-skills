@@ -112,7 +112,7 @@ test('customized legacy database skill survives expanded pack install and uninst
   fs.appendFileSync(file,'\nLocal customization\n');
   assert.match(install(dir,'--pack','database'),/skip\s+mysql-schema-design/);
   assert.deepEqual(installed(dir),[...packs.database].sort());
-  install(dir,'--pack','database','--uninstall');
+  install(dir,'--pack','database','--uninstall','--confirm-shared-removal');
   assert.deepEqual(installed(dir),['mysql-schema-design']);
   assert.match(fs.readFileSync(file,'utf8'),/Local customization/);
 });

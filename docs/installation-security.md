@@ -17,7 +17,9 @@ pinned YAML parser; run `npm ci --ignore-scripts` before `npm test`.
   checksum format remain compatible. Unknown valid ownership entries are retained.
 - Identical managed installations are no-ops. User-owned/edited folders are
   preserved unless the user explicitly requests --force; uninstall removes only
-  unchanged managed folders.
+  unchanged managed folders. Shared-root removal also requires
+  `--confirm-shared-removal` after reviewing the consumers in `--dry-run`.
+  Ownership remains directory-based, not agent-specific.
 - Each destination directory uses a private transaction folder as an exclusive
   installer lock. All replacements are staged and checksummed before promotion.
   Old folders are renamed to backups; manifest publication uses a temporary file

@@ -109,7 +109,7 @@ test('customized legacy agent skill survives expanded pack install and uninstall
   fs.appendFileSync(file,'\nLocal customization\n');
   assert.match(install(dir,'--pack','ai-engineering'),/skip\s+agent-harness-engineering/);
   assert.deepEqual(installed(dir),[...packs['ai-engineering']].sort());
-  install(dir,'--pack','ai-engineering','--uninstall');
+  install(dir,'--pack','ai-engineering','--uninstall','--confirm-shared-removal');
   assert.deepEqual(installed(dir),['agent-harness-engineering']);
   assert.match(fs.readFileSync(file,'utf8'),/Local customization/);
 });
