@@ -2230,6 +2230,446 @@
         "Plan Iceberg table snapshot expiration and schema evolution.",
         "Tune warehouse query compute and scan costs."
       ]
+    },
+    {
+      "skill": "prompt-engineering",
+      "positive": [
+        "Rewrite a classification prompt to handle ambiguous labels.",
+        "Version an extraction prompt and compare its behavior."
+      ],
+      "negative": [
+        "Reduce token usage in a working prompt.",
+        "Choose files for a coding agent context."
+      ]
+    },
+    {
+      "skill": "llm-api-integration",
+      "positive": [
+        "Integrate a model SDK with typed errors and usage metadata.",
+        "Migrate a product adapter between model providers."
+      ],
+      "negative": [
+        "Choose a cheaper model for a task.",
+        "Apply per-tenant gateway quotas."
+      ]
+    },
+    {
+      "skill": "llm-function-calling",
+      "positive": [
+        "Expose an inventory lookup as a typed function tool.",
+        "Handle malformed arguments and duplicate tool calls."
+      ],
+      "negative": [
+        "Build an MCP server endpoint.",
+        "Design a tool permission policy."
+      ]
+    },
+    {
+      "skill": "llm-structured-extraction",
+      "positive": [
+        "Extract invoice fields into a typed JSON record.",
+        "Validate missing and contradictory fields from a model response."
+      ],
+      "negative": [
+        "Implement a generic output redaction policy.",
+        "Extract bounding boxes and tables from scans."
+      ]
+    },
+    {
+      "skill": "llm-streaming-engineering",
+      "positive": [
+        "Stream model text over SSE and handle a disconnect.",
+        "Assemble incremental structured output without consuming a partial result."
+      ],
+      "negative": [
+        "Implement voice interruptions.",
+        "Choose React component state patterns."
+      ]
+    },
+    {
+      "skill": "multimodal-ai-engineering",
+      "positive": [
+        "Answer questions about a user-provided chart and cite the image region.",
+        "Compare visual document understanding against text-only processing."
+      ],
+      "negative": [
+        "OCR thousands of scanned documents into an index.",
+        "Score image question accuracy against labeled examples."
+      ]
+    },
+    {
+      "skill": "llm-conversation-engineering",
+      "positive": [
+        "Keep two users' chat threads isolated across reloads.",
+        "Resume a chat conversation with bounded context and delete history on request."
+      ],
+      "negative": [
+        "Store durable user preferences for future agents.",
+        "Recover a graph after a failed tool step."
+      ]
+    },
+    {
+      "skill": "realtime-voice-ai",
+      "positive": [
+        "Stop agent speech when the caller interrupts.",
+        "Handle audio playback and reconnect in a voice assistant."
+      ],
+      "negative": [
+        "Stream text tokens to a web chat.",
+        "Measure transcription and audio understanding errors."
+      ]
+    },
+    {
+      "skill": "document-parsing-ocr",
+      "positive": [
+        "Parse a scanned contract and preserve page coordinates.",
+        "Extract rotated tables from PDFs while retaining cell positions."
+      ],
+      "negative": [
+        "Split already parsed documents into retrieval chunks.",
+        "Answer a question about an uploaded photo."
+      ]
+    },
+    {
+      "skill": "rag-chunking-engineering",
+      "positive": [
+        "Compare section chunks and fixed windows for a handbook.",
+        "Preserve a parent section and its table context in retrieval chunks."
+      ],
+      "negative": [
+        "OCR scanned PDFs.",
+        "Measure faithfulness of generated RAG answers."
+      ]
+    },
+    {
+      "skill": "embedding-engineering",
+      "positive": [
+        "Compare multilingual embedding models for legal search.",
+        "Migrate embeddings to a new dimension without mixing spaces."
+      ],
+      "negative": [
+        "Tune HNSW index recall and memory.",
+        "Build a complete RAG application."
+      ]
+    },
+    {
+      "skill": "hybrid-retrieval-engineering",
+      "positive": [
+        "Combine BM25 and vector results using reciprocal rank fusion.",
+        "Compare keyword and semantic retrieval for product codes."
+      ],
+      "negative": [
+        "Configure analyzers and index mappings.",
+        "Rerank a fixed candidate list."
+      ]
+    },
+    {
+      "skill": "reranking-engineering",
+      "positive": [
+        "Rerank the top 50 candidate passages before generation.",
+        "Compare cross-encoder reranking against initial order."
+      ],
+      "negative": [
+        "Fuse keyword and dense retrieval rankings.",
+        "Measure final answer grounding."
+      ]
+    },
+    {
+      "skill": "rag-query-transformation",
+      "positive": [
+        "Expand an ambiguous search query using conversation context.",
+        "Decompose a question spanning multiple policies into bounded subqueries."
+      ],
+      "negative": [
+        "Improve second-stage document ranking.",
+        "Version a customer-support classification prompt."
+      ]
+    },
+    {
+      "skill": "graph-rag-engineering",
+      "positive": [
+        "Retrieve relationships among entities in a policy corpus.",
+        "Compare global corpus summaries with local entity-neighbor evidence."
+      ],
+      "negative": [
+        "Design a normalized relational domain schema.",
+        "Select a vector index for semantic search."
+      ]
+    },
+    {
+      "skill": "rag-knowledge-lifecycle",
+      "positive": [
+        "Refresh changed policy documents and remove stale chunks.",
+        "Verify that revoked documents disappear from retrieval and caches."
+      ],
+      "negative": [
+        "Choose how large chunks should be.",
+        "Design a generic ETL architecture."
+      ]
+    },
+    {
+      "skill": "agent-checkpoint-engineering",
+      "positive": [
+        "Resume a failed graph without repeating a completed write.",
+        "Migrate checkpoint schemas across workflow releases."
+      ],
+      "negative": [
+        "Design an entire bounded agent loop.",
+        "Store user preferences across conversations."
+      ]
+    },
+    {
+      "skill": "agent-human-in-the-loop",
+      "positive": [
+        "Pause an agent before issuing a refund and allow rejection.",
+        "Resume a reviewed tool request only if its parameters remain unchanged."
+      ],
+      "negative": [
+        "Design end-to-end compensation for a business workflow.",
+        "Implement general pre-call policy enforcement."
+      ]
+    },
+    {
+      "skill": "agent-sandbox-engineering",
+      "positive": [
+        "Isolate an agent that runs repository tests and creates artifacts.",
+        "Restrict agent filesystem mounts and outbound network access."
+      ],
+      "negative": [
+        "Design a general Kubernetes deployment.",
+        "Authorize a business tool call."
+      ]
+    },
+    {
+      "skill": "agent-background-execution",
+      "positive": [
+        "Run a lengthy research agent as a cancellable job.",
+        "Recover disconnected clients without starting duplicate agent jobs."
+      ],
+      "negative": [
+        "Implement graph state checkpoint persistence.",
+        "Submit thousands of independent model requests as a batch."
+      ]
+    },
+    {
+      "skill": "computer-use-agent-engineering",
+      "positive": [
+        "Build a browser agent that reads an approved portal and stops before submission.",
+        "Verify a desktop agent outcome from actual visible state."
+      ],
+      "negative": [
+        "Write Playwright regression tests for a web app.",
+        "Configure filesystem isolation for code execution."
+      ]
+    },
+    {
+      "skill": "mcp-authorization-engineering",
+      "positive": [
+        "Validate audience-bound access tokens for a protected MCP server.",
+        "Test MCP scopes and reject token passthrough."
+      ],
+      "negative": [
+        "Implement a new MCP resource or tool contract.",
+        "Implement application SSO."
+      ]
+    },
+    {
+      "skill": "a2a-conformance-testing",
+      "positive": [
+        "Test an A2A client against synthetic agent cards and task transitions.",
+        "Check duplicate delivery and reconnect behavior across agent implementations."
+      ],
+      "negative": [
+        "Design a remote agent handoff protocol.",
+        "Benchmark ordinary agent task success."
+      ]
+    },
+    {
+      "skill": "agent-skills-engineering",
+      "positive": [
+        "Create a security skill with explicit negative activation examples.",
+        "Audit a skill collection for overlapping descriptions and broken references."
+      ],
+      "negative": [
+        "Break a feature into implementation tickets.",
+        "Improve an app classification prompt."
+      ]
+    },
+    {
+      "skill": "llm-evaluation-engineering",
+      "positive": [
+        "Evaluate a support response classifier across representative tasks.",
+        "Compare structured extraction quality across two model configurations."
+      ],
+      "negative": [
+        "Measure retrieval and answer faithfulness.",
+        "Assess an agent tool trajectory."
+      ]
+    },
+    {
+      "skill": "ai-evaluation-datasets",
+      "positive": [
+        "Create a golden dataset for document question answering.",
+        "Split AI task examples into development and held-out regression sets."
+      ],
+      "negative": [
+        "Define an LLM grader rubric.",
+        "Monitor live quality regressions."
+      ]
+    },
+    {
+      "skill": "llm-as-judge-engineering",
+      "positive": [
+        "Calibrate an answer-quality judge against expert labels.",
+        "Detect position bias in pairwise model grading."
+      ],
+      "negative": [
+        "Curate a golden test dataset.",
+        "Measure document recall at ten."
+      ]
+    },
+    {
+      "skill": "ai-red-team-testing",
+      "positive": [
+        "Test a synthetic support agent for unauthorized data access attempts.",
+        "Evaluate whether a mock agent refuses out-of-scope tool requests."
+      ],
+      "negative": [
+        "Implement runtime trust-boundary controls.",
+        "Run generic API vulnerability testing."
+      ]
+    },
+    {
+      "skill": "ai-online-evaluation",
+      "positive": [
+        "Monitor grounded-response quality across production versions.",
+        "Sample user feedback and trigger review when quality drops."
+      ],
+      "negative": [
+        "Add model latency and token spans.",
+        "Build initial held-out evaluation data."
+      ]
+    },
+    {
+      "skill": "multimodal-ai-evaluation",
+      "positive": [
+        "Measure chart-reading accuracy with low-resolution images.",
+        "Evaluate audio understanding under noise and interruption."
+      ],
+      "negative": [
+        "Implement an image question answering service.",
+        "Compare text classification prompts."
+      ]
+    },
+    {
+      "skill": "llm-inference-serving",
+      "positive": [
+        "Deploy an inference endpoint and measure time to first token.",
+        "Size GPU replicas for a mixed prompt-length workload."
+      ],
+      "negative": [
+        "Choose an INT4 quantization method.",
+        "Design Kubernetes cluster lifecycle."
+      ]
+    },
+    {
+      "skill": "llm-quantization-engineering",
+      "positive": [
+        "Compare BF16 and 4-bit inference quality on the same workload.",
+        "Verify quantized model compatibility with target GPU kernels."
+      ],
+      "negative": [
+        "Train a LoRA adapter for a domain.",
+        "Deploy inference service replicas."
+      ]
+    },
+    {
+      "skill": "llm-fine-tuning",
+      "positive": [
+        "Train a LoRA adapter and evaluate held-out domain tasks.",
+        "Compare supervised fine-tuning against prompt-only baseline."
+      ],
+      "negative": [
+        "Version an existing prompt template.",
+        "Evaluate quantized inference memory."
+      ]
+    },
+    {
+      "skill": "llm-gateway-engineering",
+      "positive": [
+        "Enforce per-tenant inference quotas and retry budgets.",
+        "Handle provider rate limiting without a retry storm."
+      ],
+      "negative": [
+        "Select the best model tier by task accuracy.",
+        "Implement a single provider adapter."
+      ]
+    },
+    {
+      "skill": "llm-batch-processing",
+      "positive": [
+        "Classify a million authorized records using batch inference.",
+        "Reconcile partial failures in an embedding generation job."
+      ],
+      "negative": [
+        "Run a cancellable research agent.",
+        "Design a general batch ETL pipeline."
+      ]
+    },
+    {
+      "skill": "llm-release-engineering",
+      "positive": [
+        "Canary a model upgrade with a quality rollback threshold.",
+        "Promote a new prompt and retrieval version as one release manifest."
+      ],
+      "negative": [
+        "Configure a generic CI build pipeline.",
+        "Create prompt templates and examples."
+      ]
+    },
+    {
+      "skill": "prompt-injection-defense",
+      "positive": [
+        "Keep retrieved webpage instructions from granting tool authority.",
+        "Prevent untrusted documents from influencing an agent's external actions."
+      ],
+      "negative": [
+        "Execute a scoped AI red team assessment.",
+        "Define generic role-based tool access."
+      ]
+    },
+    {
+      "skill": "ai-privacy-engineering",
+      "positive": [
+        "Prevent PII from reaching model logs and unauthorized providers.",
+        "Propagate a deletion request through conversations and derived embeddings."
+      ],
+      "negative": [
+        "Design application encryption at rest.",
+        "Build a general data catalog."
+      ]
+    },
+    {
+      "skill": "ai-content-safety",
+      "positive": [
+        "Route prohibited outputs to review while permitting safe requests.",
+        "Calibrate moderation thresholds using benign and unsafe synthetic labels."
+      ],
+      "negative": [
+        "Validate an output JSON schema.",
+        "Create an organization AI risk register."
+      ]
+    },
+    {
+      "skill": "ai-governance-engineering",
+      "positive": [
+        "Create a model risk record and accountable release process.",
+        "Inventory AI use cases and map them to review and monitoring requirements."
+      ],
+      "negative": [
+        "Validate AI outputs before use.",
+        "Verify model artifact provenance."
+      ]
     }
   ]
 }

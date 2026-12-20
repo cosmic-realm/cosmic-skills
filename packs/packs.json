@@ -1,4 +1,14 @@
 {
+  "advanced-rag-engineering": [
+    "document-parsing-ocr",
+    "rag-chunking-engineering",
+    "embedding-engineering",
+    "hybrid-retrieval-engineering",
+    "reranking-engineering",
+    "rag-query-transformation",
+    "graph-rag-engineering",
+    "rag-knowledge-lifecycle"
+  ],
   "agent-ai": [
     "agent-context-engineering",
     "ai-token-optimization",
@@ -20,6 +30,16 @@
     "llm-guardrails",
     "llm-model-routing"
   ],
+  "agent-runtime-engineering": [
+    "agent-checkpoint-engineering",
+    "agent-human-in-the-loop",
+    "agent-sandbox-engineering",
+    "agent-background-execution",
+    "computer-use-agent-engineering",
+    "mcp-authorization-engineering",
+    "a2a-conformance-testing",
+    "agent-skills-engineering"
+  ],
   "ai-engineering": [
     "agent-context-engineering",
     "ai-token-optimization",
@@ -37,7 +57,61 @@
     "agentic-workflows",
     "ai-supply-chain-security",
     "llm-guardrails",
-    "llm-model-routing"
+    "llm-model-routing",
+    "prompt-engineering",
+    "llm-api-integration",
+    "llm-function-calling",
+    "llm-structured-extraction",
+    "llm-streaming-engineering",
+    "multimodal-ai-engineering",
+    "llm-conversation-engineering",
+    "realtime-voice-ai",
+    "document-parsing-ocr",
+    "rag-chunking-engineering",
+    "embedding-engineering",
+    "hybrid-retrieval-engineering",
+    "reranking-engineering",
+    "rag-query-transformation",
+    "graph-rag-engineering",
+    "rag-knowledge-lifecycle",
+    "agent-checkpoint-engineering",
+    "agent-human-in-the-loop",
+    "agent-sandbox-engineering",
+    "agent-background-execution",
+    "computer-use-agent-engineering",
+    "mcp-authorization-engineering",
+    "a2a-conformance-testing",
+    "agent-skills-engineering",
+    "llm-evaluation-engineering",
+    "ai-evaluation-datasets",
+    "llm-as-judge-engineering",
+    "ai-red-team-testing",
+    "ai-online-evaluation",
+    "multimodal-ai-evaluation",
+    "llm-inference-serving",
+    "llm-quantization-engineering",
+    "llm-fine-tuning",
+    "llm-gateway-engineering",
+    "llm-batch-processing",
+    "llm-release-engineering",
+    "prompt-injection-defense",
+    "ai-privacy-engineering",
+    "ai-content-safety",
+    "ai-governance-engineering"
+  ],
+  "ai-evaluation-engineering": [
+    "llm-evaluation-engineering",
+    "ai-evaluation-datasets",
+    "llm-as-judge-engineering",
+    "ai-red-team-testing",
+    "ai-online-evaluation",
+    "multimodal-ai-evaluation"
+  ],
+  "ai-safety-governance": [
+    "prompt-injection-defense",
+    "ai-privacy-engineering",
+    "ai-content-safety",
+    "ai-governance-engineering"
   ],
   "analytics-data-platform": [
     "dimensional-data-modeling",
@@ -319,6 +393,24 @@
     "kubernetes-storage",
     "kubernetes-cluster-lifecycle",
     "kubernetes-security"
+  ],
+  "llm-application-engineering": [
+    "prompt-engineering",
+    "llm-api-integration",
+    "llm-function-calling",
+    "llm-structured-extraction",
+    "llm-streaming-engineering",
+    "multimodal-ai-engineering",
+    "llm-conversation-engineering",
+    "realtime-voice-ai"
+  ],
+  "llmops-engineering": [
+    "llm-inference-serving",
+    "llm-quantization-engineering",
+    "llm-fine-tuning",
+    "llm-gateway-engineering",
+    "llm-batch-processing",
+    "llm-release-engineering"
   ],
   "nosql-search-engineering": [
     "mongodb-data-modeling",

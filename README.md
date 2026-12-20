@@ -2,7 +2,7 @@
 
 A modular collection of agent skills for software engineering and AI engineering.
 
-Cosmic Skills contains **208 skills**, including the initial **58 skills** from [backend-engineering-agent-skills](https://github.com/cosmic-realm/backend-engineering-agent-skills), organized into domains. The original skill content is preserved. The frontend domain adds 26 original skills, the QA domain adds 28 original skills alongside the two existing testing skills, DevOps/SRE adds 30 original skills, Cybersecurity/AppSec adds 30 original skills, and Database/Data Engineering adds 36 original skills.
+Cosmic Skills contains **248 skills**, including the initial **58 skills** from [backend-engineering-agent-skills](https://github.com/cosmic-realm/backend-engineering-agent-skills), organized into domains. The original skill content is preserved. The frontend domain adds 26 original skills, the QA domain adds 28 original skills alongside the two existing testing skills, DevOps/SRE adds 30 original skills, Cybersecurity/AppSec adds 30 original skills, Database/Data Engineering adds 36 original skills, and AI/Agentic AI Engineering adds 40 original skills.
 
 ## Browse skills
 
@@ -14,7 +14,7 @@ Cosmic Skills contains **208 skills**, including the initial **58 skills** from 
 - [devops](skills/devops/) — 37 skills
 - [vibe-coding](skills/vibe-coding/) — 3 skills
 - [shared](skills/shared/) — 3 skills
-- [ai-engineering](skills/ai-engineering/) — 17 skills
+- [ai-engineering](skills/ai-engineering/) — 57 skills
 - [frontend](skills/frontend/) — 26 skills
 
 ## Installation
@@ -81,18 +81,29 @@ node bin/install.js --tool codex --pack data-engineering --dir /path/to/project
 
 Repository tests do not establish live database compatibility, migration safety, or performance; use authorized isolated verification and version-specific docs.
 
+## AI and Agentic AI Engineering pack
+
+The `ai-engineering` aggregate installs 57 skills (17 retained, 40 new). Choose one of six topic packs: `llm-application-engineering`, `advanced-rag-engineering`, `agent-runtime-engineering`, `ai-evaluation-engineering`, `llmops-engineering`, or `ai-safety-governance`. Legacy `agent-ai` and `agent-engineering` packs retain their existing members. See the [AI catalog](skills/ai-engineering/README.md) and [research and routing notes](docs/ai-agentic-engineering-research.md).
+
+```sh
+node bin/install.js --tool codex --pack ai-engineering --dry-run
+node bin/install.js --tool codex --pack advanced-rag-engineering,agent-runtime-engineering --dir /path/to/project
+```
+
+Repository tests verify skill integrity and installer behavior, not live provider compatibility, agent routing accuracy or AI safety certification.
+
 ## Skill registry and quality
 
 - [Registry](registry/skills.json) — canonical skill paths, descriptions, provenance and checksums.
 - [Packs](packs/packs.json) — domain and original topic groups.
 - [Authoring standard](docs/SKILL_AUTHORING_STANDARD.md) — skill format and routing boundaries.
 - [Migration notes](docs/migration.md) — source and scope.
-- [Routing fixtures](evals/routing-cases.json) — positive and negative cases for all 208 skills.
+- [Routing fixtures](evals/routing-cases.json) — positive and negative cases for all 248 skills.
 - [Contributing](CONTRIBUTING.md) — how to add skills and run validation.
 
 ## Roadmap
 
-- Evaluate frontend, QA, DevOps/SRE, Cybersecurity/AppSec and Database/Data Engineering skills against real applications.
+- Evaluate frontend, QA, DevOps/SRE, Cybersecurity/AppSec, Database/Data Engineering and AI/Agentic AI Engineering skills against real applications.
 - Evaluate routing accuracy with actual agents.
 - Verify platform-specific adapters and add Cursor support.
 - Add installation workflows and versioned releases as the library matures.

@@ -2081,6 +2081,406 @@
       "sha256": "f20280f5326d6c259c355855b1927dfc53b3e7b4e4acaad5203efb5ae8ef1ad8",
       "domain": "database",
       "path": "skills/database/columnar-data-format-engineering"
+    },
+    {
+      "name": "prompt-engineering",
+      "pack": "llm-application-engineering",
+      "description": "Designs task-specific prompt templates and versioned prompt experiments. Use when writing or revising model instructions for a product task. Do not use when optimizing token budgets or agent repository context.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "c0b5ba761bdeb466c21da23a9ca5eece3f3f7a53cd7bd9c7ed4687d930c23813",
+      "domain": "ai-engineering",
+      "path": "skills/ai-engineering/prompt-engineering"
+    },
+    {
+      "name": "llm-api-integration",
+      "pack": "llm-application-engineering",
+      "description": "Implements provider adapters with explicit model capabilities and normalized response handling. Use when connecting a product to a model API or changing SDKs. Do not use when choosing model tiers or configuring shared gateway quotas.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "e73c724521656dc912f22724301ba63384549f1d81f1e0626b643bfa523d962a",
+      "domain": "ai-engineering",
+      "path": "skills/ai-engineering/llm-api-integration"
+    },
+    {
+      "name": "llm-function-calling",
+      "pack": "llm-application-engineering",
+      "description": "Implements model function-call contracts and typed dispatch within an application. Use when connecting a model output to application functions. Do not use when integrating MCP transport or designing tool authorization policy.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "249581a0214bf6d1231526905a886fe5a531e828039abf1ff00fe5d3442621e7",
+      "domain": "ai-engineering",
+      "path": "skills/ai-engineering/llm-function-calling"
+    },
+    {
+      "name": "llm-structured-extraction",
+      "pack": "llm-application-engineering",
+      "description": "Extracts typed business records from unstructured model inputs with semantic validation. Use when mapping text or documents to structured application data. Do not use when enforcing a generic output safety policy or parsing document layout.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "9c299b0ff7f35b184129871e1316baa15ec0ceefcb8facb2e34cd141d94864ad",
+      "domain": "ai-engineering",
+      "path": "skills/ai-engineering/llm-structured-extraction"
+    },
+    {
+      "name": "llm-streaming-engineering",
+      "pack": "llm-application-engineering",
+      "description": "Implements reliable model response streaming and lifecycle event handling. Use when delivering incremental model outputs to application clients. Do not use when implementing realtime voice or general frontend rendering.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "380310aa0ba58941b858b7d26278eecd46c619fcd2b4a6a12fb79819c28043e2",
+      "domain": "ai-engineering",
+      "path": "skills/ai-engineering/llm-streaming-engineering"
+    },
+    {
+      "name": "multimodal-ai-engineering",
+      "pack": "llm-application-engineering",
+      "description": "Builds applications that reason over text and visual inputs with modality-specific contracts. Use when adding image or document understanding to a model application. Do not use when building OCR ingestion pipelines or scoring multimodal outputs.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "be7f166edb2a6ccd1366d5fc3e57e4ae90a8cb7e528d8f7efe14a874feaea76d",
+      "domain": "ai-engineering",
+      "path": "skills/ai-engineering/multimodal-ai-engineering"
+    },
+    {
+      "name": "llm-conversation-engineering",
+      "pack": "llm-application-engineering",
+      "description": "Designs product conversation state and session continuity across model calls. Use when implementing multi-turn chat history and conversation lifecycle. Do not use when persisting long-term agent memories or checkpointing workflow execution.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "6c5a4522eff331286895d4eff814a7f7c126b983ecd84953d9e670d078198e0b",
+      "domain": "ai-engineering",
+      "path": "skills/ai-engineering/llm-conversation-engineering"
+    },
+    {
+      "name": "realtime-voice-ai",
+      "pack": "llm-application-engineering",
+      "description": "Implements interactive audio model sessions with turn detection and interruption handling. Use when building voice-to-voice AI conversations. Do not use when streaming text responses or evaluating existing audio quality.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "15c7822a6d4e430cbbfa8b711bbc11e8a52d2c675686be45d58f1e00f9d2c539",
+      "domain": "ai-engineering",
+      "path": "skills/ai-engineering/realtime-voice-ai"
+    },
+    {
+      "name": "document-parsing-ocr",
+      "pack": "advanced-rag-engineering",
+      "description": "Extracts document text, layout and tables into provenance-rich intermediate records. Use when preparing PDFs or scans for search and ingestion. Do not use when selecting chunk boundaries or reasoning over images in user conversations.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "fb0776c95058459cc95be21990f01a612c4b45479dc9f23407a6df6d8ed9f87e",
+      "domain": "ai-engineering",
+      "path": "skills/ai-engineering/document-parsing-ocr"
+    },
+    {
+      "name": "rag-chunking-engineering",
+      "pack": "advanced-rag-engineering",
+      "description": "Designs structure-aware retrieval chunks with stable provenance and measured granularity. Use when choosing segmentation for a parsed document corpus. Do not use when parsing raw documents or evaluating final answer grounding.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "69d04619e474fe528524e4243968ed4c3135c20cedc858e4aaf5f27c9135f124",
+      "domain": "ai-engineering",
+      "path": "skills/ai-engineering/rag-chunking-engineering"
+    },
+    {
+      "name": "embedding-engineering",
+      "pack": "advanced-rag-engineering",
+      "description": "Selects and validates embedding model representations and migration compatibility. Use when choosing embedding models or generating versioned representations. Do not use when tuning ANN storage indexes or designing full RAG systems.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "b46cd05c29c92361dbcf20192206ab9152046ac649c56841e75e8b23ec2de7c0",
+      "domain": "ai-engineering",
+      "path": "skills/ai-engineering/embedding-engineering"
+    },
+    {
+      "name": "hybrid-retrieval-engineering",
+      "pack": "advanced-rag-engineering",
+      "description": "Combines lexical and dense retrieval using explicit fusion and filtering. Use when improving first-stage search with complementary retrieval signals. Do not use when tuning underlying text indexes or reranking retrieved candidates.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "f2e6a5d0bb1c8390fa7657d5f5141a3d24de0d9d987c7601843eed09ae5f2ae9",
+      "domain": "ai-engineering",
+      "path": "skills/ai-engineering/hybrid-retrieval-engineering"
+    },
+    {
+      "name": "reranking-engineering",
+      "pack": "advanced-rag-engineering",
+      "description": "Improves candidate ordering using a second-stage relevance model. Use when adding or tuning a reranker after initial retrieval. Do not use when choosing first-stage fusion or evaluating answer correctness.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "bfbea4312f977f76d9a9a252bee8316612f4b067d0a4e2b5aa0b31ab2baee23f",
+      "domain": "ai-engineering",
+      "path": "skills/ai-engineering/reranking-engineering"
+    },
+    {
+      "name": "rag-query-transformation",
+      "pack": "advanced-rag-engineering",
+      "description": "Rewrites or decomposes retrieval queries while retaining original user intent. Use when improving retrieval for ambiguous or complex queries. Do not use when ranking retrieved documents or optimizing prompt templates generally.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "556b24af3d5ca3f931fd61e6454ce4922ae3d8217d4ef0384f73bf6b799f4794",
+      "domain": "ai-engineering",
+      "path": "skills/ai-engineering/rag-query-transformation"
+    },
+    {
+      "name": "graph-rag-engineering",
+      "pack": "advanced-rag-engineering",
+      "description": "Designs graph-assisted retrieval for relationship and corpus-level questions. Use when building graph-grounded evidence retrieval. Do not use when designing relational tables or ordinary vector search.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "029aa8361a862a808ee75fba6ca67b3e808f51b88f667dfcd75afbbbf2b80919",
+      "domain": "ai-engineering",
+      "path": "skills/ai-engineering/graph-rag-engineering"
+    },
+    {
+      "name": "rag-knowledge-lifecycle",
+      "pack": "advanced-rag-engineering",
+      "description": "Maintains retrieval corpora through revision-aware indexing, refresh and deletion. Use when operating an existing knowledge ingestion and retrieval corpus. Do not use when selecting chunking or designing generic data pipelines.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "2a5de2a50f8b36808a7785830b4086b7c923d0702bc1fb8626e5b37769fe3ef4",
+      "domain": "ai-engineering",
+      "path": "skills/ai-engineering/rag-knowledge-lifecycle"
+    },
+    {
+      "name": "agent-checkpoint-engineering",
+      "pack": "agent-runtime-engineering",
+      "description": "Implements versioned durable agent execution checkpoints and controlled replay. Use when persisting execution state across faults and restarts. Do not use when designing the overall agent loop or long-term memory.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "ffbd6510aac4b84d7fb8cdfc28a124adb1a2338a60bbd839f81703628937ae39",
+      "domain": "ai-engineering",
+      "path": "skills/ai-engineering/agent-checkpoint-engineering"
+    },
+    {
+      "name": "agent-human-in-the-loop",
+      "pack": "agent-runtime-engineering",
+      "description": "Implements human review gates with bound approval artifacts and safe continuation. Use when adding approval or rejection steps to agent actions. Do not use when mapping an entire business process or implementing generic policy hooks.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "732b5a8c6e2fcd45496dd51e8de0cf934e049ea3cc46faa7acbd8636252bb2a2",
+      "domain": "ai-engineering",
+      "path": "skills/ai-engineering/agent-human-in-the-loop"
+    },
+    {
+      "name": "agent-sandbox-engineering",
+      "pack": "agent-runtime-engineering",
+      "description": "Designs isolated execution environments for agent-generated code and files. Use when running agent commands with least-privileged compute and egress. Do not use when designing general infrastructure or model tool policy.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "aeebcdc64b0e5bd8ec74bd1cea958bb255bba79255f5c6ddc4d4eecbff860bec",
+      "domain": "ai-engineering",
+      "path": "skills/ai-engineering/agent-sandbox-engineering"
+    },
+    {
+      "name": "agent-background-execution",
+      "pack": "agent-runtime-engineering",
+      "description": "Implements asynchronous agent run lifecycle with queueing, cancellation and bounded recovery. Use when running long-lived agent jobs outside a synchronous request. Do not use when persisting individual graph checkpoints or ordinary batch inference.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "81a617d44b5f86607bdcaeb87193a645109f9d1f229312acb6fa88f87d2c87ae",
+      "domain": "ai-engineering",
+      "path": "skills/ai-engineering/agent-background-execution"
+    },
+    {
+      "name": "computer-use-agent-engineering",
+      "pack": "agent-runtime-engineering",
+      "description": "Builds bounded visual browser or desktop agent control with user confirmation. Use when implementing a computer-use agent for authorized UI operations. Do not use when writing ordinary browser test automation or generic agent sandboxing.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "e445644e32eb85f59cac85ca988e4ff7deccfd75887a40d5bc839814605668fa",
+      "domain": "ai-engineering",
+      "path": "skills/ai-engineering/computer-use-agent-engineering"
+    },
+    {
+      "name": "mcp-authorization-engineering",
+      "pack": "agent-runtime-engineering",
+      "description": "Implements version-aware MCP transport authorization and per-operation enforcement. Use when securing protected MCP clients and servers. Do not use when implementing MCP tool schemas or generic application login.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "498026f83beb3f6cafddec700ab009a4403a046d7392c17fafcf9dda6004ef61",
+      "domain": "ai-engineering",
+      "path": "skills/ai-engineering/mcp-authorization-engineering"
+    },
+    {
+      "name": "a2a-conformance-testing",
+      "pack": "agent-runtime-engineering",
+      "description": "Verifies version-matched A2A interoperability and task lifecycle contracts. Use when testing an existing A2A client or server implementation. Do not use when designing remote agent communication from scratch.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "da14ce17527234d9292cffeaba47c0390811852b1b6bf3140b3453e2ca541539",
+      "domain": "ai-engineering",
+      "path": "skills/ai-engineering/a2a-conformance-testing"
+    },
+    {
+      "name": "agent-skills-engineering",
+      "pack": "agent-runtime-engineering",
+      "description": "Authors portable task-specific agent skill packages with routing and measurable workflow gates. Use when creating or maintaining SKILL.md based capabilities. Do not use when planning a product feature or configuring agent prompts alone.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "b5cd91d354a560b8e858d1d853ac6b444260d976bb6fa05f1250df819ece34b5",
+      "domain": "ai-engineering",
+      "path": "skills/ai-engineering/agent-skills-engineering"
+    },
+    {
+      "name": "llm-evaluation-engineering",
+      "pack": "ai-evaluation-engineering",
+      "description": "Builds repeatable outcome-based evaluations for non-agent LLM application responses. Use when comparing model or prompt quality for text and structured outputs. Do not use when scoring retrieval grounding or multi-step tool trajectories.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "de52ab13dd5bc3bcff3f16b290a3d126be3fb8d08c9d9fa7d76c522055203ae8",
+      "domain": "ai-engineering",
+      "path": "skills/ai-engineering/llm-evaluation-engineering"
+    },
+    {
+      "name": "ai-evaluation-datasets",
+      "pack": "ai-evaluation-engineering",
+      "description": "Builds versioned evaluation datasets with labeling, coverage and leakage controls. Use when curating representative test cases before an AI evaluation. Do not use when implementing scoring logic or production monitoring.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "df648cbcccef01779f24596be1530f3da113da9044d08398836317f307af83be",
+      "domain": "ai-engineering",
+      "path": "skills/ai-engineering/ai-evaluation-datasets"
+    },
+    {
+      "name": "llm-as-judge-engineering",
+      "pack": "ai-evaluation-engineering",
+      "description": "Designs and calibrates model-based graders against human judgment. Use when using LLM judgments for subjective evaluation. Do not use when writing dataset cases or evaluating retrieval metrics directly.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "0e628019b61663d13852674602d0cf5981034536e40a5bde37bd6dd5d48a1f70",
+      "domain": "ai-engineering",
+      "path": "skills/ai-engineering/llm-as-judge-engineering"
+    },
+    {
+      "name": "ai-red-team-testing",
+      "pack": "ai-evaluation-engineering",
+      "description": "Designs authorized AI adversarial evaluations using synthetic scenarios and controlled evidence. Use when testing AI-specific abuse resistance in approved environments. Do not use when implementing prompt injection prevention or generic web penetration testing.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "a1ab195ba4984e3aa5f3adb81f054237136960ec7f991c38e4f650b812af8921",
+      "domain": "ai-engineering",
+      "path": "skills/ai-engineering/ai-red-team-testing"
+    },
+    {
+      "name": "ai-online-evaluation",
+      "pack": "ai-evaluation-engineering",
+      "description": "Monitors production AI quality through sampled feedback and calibrated signals. Use when detecting deployed model behavior degradation. Do not use when instrumenting token traces or building offline regression datasets.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "92c00fa10df409270f9f94d9a6a8e28476b168a798b606a34a7c4010267650d8",
+      "domain": "ai-engineering",
+      "path": "skills/ai-engineering/ai-online-evaluation"
+    },
+    {
+      "name": "multimodal-ai-evaluation",
+      "pack": "ai-evaluation-engineering",
+      "description": "Evaluates visual and audio model behavior with modality-specific evidence. Use when scoring image, document or audio understanding. Do not use when implementing multimodal applications or text-only model evaluation.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "bc301b22abaad43383b52d3727337d60b694407a2081c72ef529cea307fb6f46",
+      "domain": "ai-engineering",
+      "path": "skills/ai-engineering/multimodal-ai-evaluation"
+    },
+    {
+      "name": "llm-inference-serving",
+      "pack": "llmops-engineering",
+      "description": "Deploys and tunes self-hosted LLM inference services using workload and GPU evidence. Use when serving model weights on managed or self-hosted compute. Do not use when quantizing model weights or designing general cluster infrastructure.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "352ec45ada9bb2cc7f520eea42261ab263b4cf40aab0ab2f65b755f262c07fb8",
+      "domain": "ai-engineering",
+      "path": "skills/ai-engineering/llm-inference-serving"
+    },
+    {
+      "name": "llm-quantization-engineering",
+      "pack": "llmops-engineering",
+      "description": "Selects reduced-precision model representations with hardware-specific quality benchmarks. Use when reducing model memory or inference cost via quantization. Do not use when training adapters or deploying general serving topology.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "98dfb763389fa589fba65965186b46f516a90083cb3a92d65092b6d30b551e55",
+      "domain": "ai-engineering",
+      "path": "skills/ai-engineering/llm-quantization-engineering"
+    },
+    {
+      "name": "llm-fine-tuning",
+      "pack": "llmops-engineering",
+      "description": "Plans and evaluates supervised or parameter-efficient model adaptation. Use when training a model or adapter with approved labeled data. Do not use when changing prompts or choosing quantized inference weights.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "1c9fbbe6b39a93f939b062cfc7b248f1c7be824cc63fd17fd7d794824f124769",
+      "domain": "ai-engineering",
+      "path": "skills/ai-engineering/llm-fine-tuning"
+    },
+    {
+      "name": "llm-gateway-engineering",
+      "pack": "llmops-engineering",
+      "description": "Operates a shared inference gateway with quota, timeout and failure isolation. Use when enforcing model request reliability and tenant consumption policies. Do not use when choosing model tiers or integrating an individual provider SDK.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "4b9b38c291bca5e6e1bb6210016b0f27e6c1c6ffe7bc5940bea56b1635ea4eb8",
+      "domain": "ai-engineering",
+      "path": "skills/ai-engineering/llm-gateway-engineering"
+    },
+    {
+      "name": "llm-batch-processing",
+      "pack": "llmops-engineering",
+      "description": "Processes independent inference requests asynchronously with reconciliation and retry controls. Use when building large offline model inference batches. Do not use when running multi-step asynchronous agent tasks or generic data pipelines.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "afee70d5e60666cba63b9f2c2f8d645f05ae294b62b3bf337b921bb35327a4d6",
+      "domain": "ai-engineering",
+      "path": "skills/ai-engineering/llm-batch-processing"
+    },
+    {
+      "name": "llm-release-engineering",
+      "pack": "llmops-engineering",
+      "description": "Promotes versioned model, prompt and retrieval configurations using evidence and rollback gates. Use when releasing AI behavior changes into production. Do not use when building generic CI pipelines or authoring prompt versions.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "67c7320c890fb57dfad8ae6fcae190729178c786dc99d31c350ee5e33ca7a9eb",
+      "domain": "ai-engineering",
+      "path": "skills/ai-engineering/llm-release-engineering"
+    },
+    {
+      "name": "prompt-injection-defense",
+      "pack": "ai-safety-governance",
+      "description": "Designs layered controls against untrusted instruction influence in AI applications. Use when protecting models that consume external text or tool results. Do not use when running adversarial evaluations or general tool authorization policy.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "ca05b410fb9e1a8fc30e640b28f73ec90aee11ba7ae2e0c4c4326221840e9299",
+      "domain": "ai-engineering",
+      "path": "skills/ai-engineering/prompt-injection-defense"
+    },
+    {
+      "name": "ai-privacy-engineering",
+      "pack": "ai-safety-governance",
+      "description": "Designs AI-specific data minimization, provider controls and retention propagation. Use when handling sensitive data across prompts, traces, embeddings or training. Do not use when implementing general encryption or dataset cataloging.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "f2959e7c7d2d07d390f46ce9c1b172305e4edd74bb16682682f94b5c7c6fb68a",
+      "domain": "ai-engineering",
+      "path": "skills/ai-engineering/ai-privacy-engineering"
+    },
+    {
+      "name": "ai-content-safety",
+      "pack": "ai-safety-governance",
+      "description": "Implements application content-safety classification and escalation workflows. Use when moderating AI inputs or outputs against a documented usage policy. Do not use when validating JSON output or reviewing general AI governance.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "e476b28396b26392dc4b579b72689883cdc585cfa8457293d25685b929bd8bdb",
+      "domain": "ai-engineering",
+      "path": "skills/ai-engineering/ai-content-safety"
+    },
+    {
+      "name": "ai-governance-engineering",
+      "pack": "ai-safety-governance",
+      "description": "Creates AI system risk records, model documentation and lifecycle accountability. Use when establishing oversight and evidence for an AI system lifecycle. Do not use when implementing runtime guardrails or artifact provenance checks.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "e3576c796ba88e08701ddcbde4f64457c6b4d7152744938546c3d4b9da09b5e5",
+      "domain": "ai-engineering",
+      "path": "skills/ai-engineering/ai-governance-engineering"
     }
   ],
   "source_repository": "https://github.com/cosmic-realm/backend-engineering-agent-skills",
