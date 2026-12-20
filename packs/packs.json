@@ -39,6 +39,21 @@
     "llm-guardrails",
     "llm-model-routing"
   ],
+  "application-vulnerability-prevention": [
+    "injection-prevention",
+    "ssrf-outbound-security",
+    "secure-serialization-deserialization",
+    "business-logic-security",
+    "webhook-event-security"
+  ],
+  "appsec-testing": [
+    "secure-code-review",
+    "sast-engineering",
+    "dast-engineering",
+    "sca-dependency-security",
+    "secret-scanning-engineering",
+    "security-fuzzing"
+  ],
   "architecture": [
     "backend-architecture",
     "system-design"
@@ -76,6 +91,12 @@
     "debugging-root-cause",
     "code-review",
     "docs-source-verification"
+  ],
+  "data-protection-security": [
+    "cryptography-key-management",
+    "data-privacy-engineering",
+    "database-security",
+    "security-audit-logging"
   ],
   "database": [
     "mysql-schema-design",
@@ -192,6 +213,14 @@
     "frontend-design",
     "design-system-engineering"
   ],
+  "identity-access-security": [
+    "authorization-access-control",
+    "multi-tenant-authorization",
+    "oauth-oidc-token-security",
+    "session-security",
+    "password-mfa-security",
+    "service-to-service-security"
+  ],
   "infrastructure-engineering": [
     "linux-operations",
     "shell-automation",
@@ -299,7 +328,50 @@
     "application-security",
     "api-security-review",
     "spring-security-engineering",
-    "file-storage-security"
+    "file-storage-security",
+    "threat-modeling",
+    "secure-architecture-design",
+    "appsec-requirements-asvs",
+    "secure-sdlc-engineering",
+    "third-party-security-review",
+    "authorization-access-control",
+    "multi-tenant-authorization",
+    "oauth-oidc-token-security",
+    "session-security",
+    "password-mfa-security",
+    "service-to-service-security",
+    "injection-prevention",
+    "ssrf-outbound-security",
+    "secure-serialization-deserialization",
+    "business-logic-security",
+    "webhook-event-security",
+    "cryptography-key-management",
+    "data-privacy-engineering",
+    "database-security",
+    "security-audit-logging",
+    "secure-code-review",
+    "sast-engineering",
+    "dast-engineering",
+    "sca-dependency-security",
+    "secret-scanning-engineering",
+    "security-fuzzing",
+    "vulnerability-management",
+    "security-incident-response",
+    "security-detection-engineering",
+    "vulnerability-disclosure-management"
+  ],
+  "security-architecture": [
+    "threat-modeling",
+    "secure-architecture-design",
+    "appsec-requirements-asvs",
+    "secure-sdlc-engineering",
+    "third-party-security-review"
+  ],
+  "security-operations": [
+    "vulnerability-management",
+    "security-incident-response",
+    "security-detection-engineering",
+    "vulnerability-disclosure-management"
   ],
   "shared": [
     "debugging-root-cause",

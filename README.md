@@ -2,14 +2,14 @@
 
 A modular collection of agent skills for software engineering and AI engineering.
 
-Cosmic Skills contains **142 skills**, including the initial **58 skills** from [backend-engineering-agent-skills](https://github.com/cosmic-realm/backend-engineering-agent-skills), organized into domains. The original skill content is preserved. The frontend domain adds 26 original skills, the QA domain adds 28 original skills alongside the two existing testing skills, and DevOps/SRE adds 30 original skills.
+Cosmic Skills contains **172 skills**, including the initial **58 skills** from [backend-engineering-agent-skills](https://github.com/cosmic-realm/backend-engineering-agent-skills), organized into domains. The original skill content is preserved. The frontend domain adds 26 original skills, the QA domain adds 28 original skills alongside the two existing testing skills, DevOps/SRE adds 30 original skills, and Cybersecurity/AppSec adds 30 original skills.
 
 ## Browse skills
 
 - [architecture](skills/architecture/) — 2 skills
 - [backend](skills/backend/) — 15 skills
 - [database](skills/database/) — 4 skills
-- [security](skills/security/) — 5 skills
+- [security](skills/security/) — 35 skills
 - [qa](skills/qa/) — 30 skills
 - [devops](skills/devops/) — 37 skills
 - [vibe-coding](skills/vibe-coding/) — 3 skills
@@ -58,18 +58,29 @@ node bin/install.js --tool codex --pack devops --dry-run
 node bin/install.js --tool codex --pack kubernetes-engineering,sre-engineering --dir /path/to/project
 ```
 
+## Cybersecurity and AppSec pack
+
+The `security` pack installs all 35 dedicated security skills (5 retained, 30 new). Select a topic pack: `security-architecture`, `identity-access-security`, `application-vulnerability-prevention`, `data-protection-security`, `appsec-testing` or `security-operations`. Existing DevSecOps and other domain packs remain unchanged. See the [security catalog](skills/security/README.md) and [research and routing notes](docs/cybersecurity-appsec-engineering-research.md).
+
+```sh
+node bin/install.js --tool codex --pack security --dry-run
+node bin/install.js --tool codex --pack identity-access-security,appsec-testing --dir /path/to/project
+```
+
+The new skills prioritize defensive, explicitly authorized workflows and synthetic evidence. Repository validation does not certify application security or grant permission for active testing.
+
 ## Skill registry and quality
 
 - [Registry](registry/skills.json) — canonical skill paths, descriptions, provenance and checksums.
 - [Packs](packs/packs.json) — domain and original topic groups.
 - [Authoring standard](docs/SKILL_AUTHORING_STANDARD.md) — skill format and routing boundaries.
 - [Migration notes](docs/migration.md) — source and scope.
-- [Routing fixtures](evals/routing-cases.json) — positive and negative cases for all 142 skills.
+- [Routing fixtures](evals/routing-cases.json) — positive and negative cases for all 172 skills.
 - [Contributing](CONTRIBUTING.md) — how to add skills and run validation.
 
 ## Roadmap
 
-- Evaluate frontend, QA and DevOps/SRE skills against real applications.
+- Evaluate frontend, QA, DevOps/SRE and Cybersecurity/AppSec skills against real applications.
 - Evaluate routing accuracy with actual agents.
 - Verify platform-specific adapters and add Cursor support.
 - Add installation workflows and versioned releases as the library matures.
