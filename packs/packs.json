@@ -39,6 +39,14 @@
     "llm-guardrails",
     "llm-model-routing"
   ],
+  "analytics-data-platform": [
+    "dimensional-data-modeling",
+    "data-warehouse-engineering",
+    "lakehouse-engineering",
+    "analytics-transformation-dbt",
+    "analytics-semantic-modeling",
+    "columnar-data-format-engineering"
+  ],
   "application-vulnerability-prevention": [
     "injection-prevention",
     "ssrf-outbound-security",
@@ -92,6 +100,34 @@
     "code-review",
     "docs-source-verification"
   ],
+  "data-engineering": [
+    "data-pipeline-architecture",
+    "batch-etl-elt",
+    "change-data-capture",
+    "stream-processing",
+    "data-orchestration",
+    "data-contracts-schema-evolution",
+    "data-quality-engineering",
+    "data-observability-lineage",
+    "data-governance-catalog",
+    "dimensional-data-modeling",
+    "data-warehouse-engineering",
+    "lakehouse-engineering",
+    "analytics-transformation-dbt",
+    "analytics-semantic-modeling",
+    "columnar-data-format-engineering"
+  ],
+  "data-pipeline-engineering": [
+    "data-pipeline-architecture",
+    "batch-etl-elt",
+    "change-data-capture",
+    "stream-processing",
+    "data-orchestration",
+    "data-contracts-schema-evolution",
+    "data-quality-engineering",
+    "data-observability-lineage",
+    "data-governance-catalog"
+  ],
   "data-protection-security": [
     "cryptography-key-management",
     "data-privacy-engineering",
@@ -102,7 +138,52 @@
     "mysql-schema-design",
     "mysql-query-optimization",
     "redis-engineering",
-    "database-migrations"
+    "database-migrations",
+    "relational-data-modeling",
+    "postgresql-schema-design",
+    "postgresql-query-optimization",
+    "postgresql-migrations",
+    "advanced-sql-engineering",
+    "database-concurrency-control",
+    "database-connection-pooling",
+    "database-multi-tenancy",
+    "mongodb-data-modeling",
+    "mongodb-query-optimization",
+    "redis-cluster-operations",
+    "search-index-engineering",
+    "distributed-nosql-modeling",
+    "vector-database-engineering",
+    "database-replication-ha",
+    "database-backup-recovery",
+    "database-partitioning",
+    "database-sharding",
+    "distributed-sql-engineering",
+    "database-observability",
+    "database-engine-migration",
+    "data-pipeline-architecture",
+    "batch-etl-elt",
+    "change-data-capture",
+    "stream-processing",
+    "data-orchestration",
+    "data-contracts-schema-evolution",
+    "data-quality-engineering",
+    "data-observability-lineage",
+    "data-governance-catalog",
+    "dimensional-data-modeling",
+    "data-warehouse-engineering",
+    "lakehouse-engineering",
+    "analytics-transformation-dbt",
+    "analytics-semantic-modeling",
+    "columnar-data-format-engineering"
+  ],
+  "database-reliability-engineering": [
+    "database-replication-ha",
+    "database-backup-recovery",
+    "database-partitioning",
+    "database-sharding",
+    "distributed-sql-engineering",
+    "database-observability",
+    "database-engine-migration"
   ],
   "devops": [
     "devops-docker",
@@ -239,6 +320,14 @@
     "kubernetes-cluster-lifecycle",
     "kubernetes-security"
   ],
+  "nosql-search-engineering": [
+    "mongodb-data-modeling",
+    "mongodb-query-optimization",
+    "redis-cluster-operations",
+    "search-index-engineering",
+    "distributed-nosql-modeling",
+    "vector-database-engineering"
+  ],
   "platform-engineering": [
     "helm-packaging",
     "gitops-delivery",
@@ -311,6 +400,16 @@
     "test-data-management",
     "test-environment-management",
     "acceptance-testing"
+  ],
+  "relational-database-engineering": [
+    "relational-data-modeling",
+    "postgresql-schema-design",
+    "postgresql-query-optimization",
+    "postgresql-migrations",
+    "advanced-sql-engineering",
+    "database-concurrency-control",
+    "database-connection-pooling",
+    "database-multi-tenancy"
   ],
   "reliability": [
     "chaos-engineering",

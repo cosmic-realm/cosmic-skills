@@ -1834,6 +1834,402 @@
         "Contain an active security breach.",
         "Scan an owned staging app for security issues."
       ]
+    },
+    {
+      "skill": "relational-data-modeling",
+      "positive": [
+        "Model customers, subscriptions and invoices with explicit cardinality and constraints.",
+        "Normalize a CRM model and justify any deliberate denormalization."
+      ],
+      "negative": [
+        "Choose PostgreSQL-specific JSONB and index definitions.",
+        "Tune a slow MySQL execution plan."
+      ]
+    },
+    {
+      "skill": "postgresql-schema-design",
+      "positive": [
+        "Design PostgreSQL tables for organizations, documents and versioned metadata.",
+        "Review whether a JSONB field or relational child table is appropriate."
+      ],
+      "negative": [
+        "Apply a PostgreSQL schema change to an existing large table.",
+        "Investigate a slow PostgreSQL query."
+      ]
+    },
+    {
+      "skill": "postgresql-query-optimization",
+      "positive": [
+        "Diagnose a slow filtered order-list query using a sanitized execution plan.",
+        "Review stale statistics and an inefficient join in a PostgreSQL workload."
+      ],
+      "negative": [
+        "Design the initial PostgreSQL table schema.",
+        "Size an application connection pool."
+      ]
+    },
+    {
+      "skill": "postgresql-migrations",
+      "positive": [
+        "Add a required column to a large PostgreSQL table without breaking older application versions.",
+        "Plan a concurrent index creation and bounded backfill."
+      ],
+      "negative": [
+        "Design a new PostgreSQL database from scratch.",
+        "Migrate an existing MySQL database to PostgreSQL."
+      ]
+    },
+    {
+      "skill": "advanced-sql-engineering",
+      "positive": [
+        "Write a query for the latest status per order with deterministic tie-breaking.",
+        "Calculate cohort totals without double-counting joined line items."
+      ],
+      "negative": [
+        "Diagnose PostgreSQL execution-plan cardinality errors.",
+        "Design a warehouse fact table grain."
+      ]
+    },
+    {
+      "skill": "database-concurrency-control",
+      "positive": [
+        "Reproduce a lost-update race with two isolated database sessions.",
+        "Analyze a deadlock caused by inconsistent row-lock order."
+      ],
+      "negative": [
+        "Design a Spring service transaction spanning two business writes.",
+        "Tune a slow read-only PostgreSQL query."
+      ]
+    },
+    {
+      "skill": "database-connection-pooling",
+      "positive": [
+        "Size connection pools for Spring Boot replicas sharing a PostgreSQL server.",
+        "Diagnose connection wait time and transaction-pool compatibility."
+      ],
+      "negative": [
+        "Tune PostgreSQL join plans.",
+        "Forecast overall infrastructure capacity."
+      ]
+    },
+    {
+      "skill": "database-multi-tenancy",
+      "positive": [
+        "Compare shared tables and database-per-tenant for a SaaS CRM.",
+        "Plan placement and recovery for a large tenant with noisy-neighbor constraints."
+      ],
+      "negative": [
+        "Implement tenant authorization at the application service layer.",
+        "Design SaaS onboarding and organization lifecycle."
+      ]
+    },
+    {
+      "skill": "mongodb-data-modeling",
+      "positive": [
+        "Model document revisions with bounded embedded metadata and referenced large history.",
+        "Design collection validation rules for a multi-tenant catalog."
+      ],
+      "negative": [
+        "Investigate a slow MongoDB aggregation query.",
+        "Design normalized relational tables."
+      ]
+    },
+    {
+      "skill": "mongodb-query-optimization",
+      "positive": [
+        "Optimize filtered catalog searches with a representative compound index.",
+        "Diagnose a MongoDB aggregation that scans excessive documents."
+      ],
+      "negative": [
+        "Choose embedding versus references for new collections.",
+        "Design a shard key and resharding plan."
+      ]
+    },
+    {
+      "skill": "redis-cluster-operations",
+      "positive": [
+        "Plan a Redis Cluster reshard while monitoring client routing and lag.",
+        "Investigate Sentinel failover readiness and persistence expectations."
+      ],
+      "negative": [
+        "Design cache-aside keys and TTL policy for a Spring service.",
+        "Design generic database replication architecture."
+      ]
+    },
+    {
+      "skill": "search-index-engineering",
+      "positive": [
+        "Design a product text-search index with exact filters and language-aware analysis.",
+        "Plan a versioned search index replacement without losing updates."
+      ],
+      "negative": [
+        "Tune vector similarity recall and latency.",
+        "Build document retrieval and response grounding."
+      ]
+    },
+    {
+      "skill": "distributed-nosql-modeling",
+      "positive": [
+        "Design Cassandra tables for time-bucketed tenant events.",
+        "Model DynamoDB access patterns and avoid hot partition keys."
+      ],
+      "negative": [
+        "Design MongoDB embedded documents.",
+        "Evaluate a distributed relational transaction."
+      ]
+    },
+    {
+      "skill": "vector-database-engineering",
+      "positive": [
+        "Benchmark pgvector HNSW versus exact retrieval on synthetic labeled vectors.",
+        "Plan a vector index migration when changing embedding dimensions."
+      ],
+      "negative": [
+        "Build an end-to-end citation-grounded RAG workflow.",
+        "Configure full-text search tokenization."
+      ]
+    },
+    {
+      "skill": "database-replication-ha",
+      "positive": [
+        "Plan PostgreSQL streaming replication and controlled failover.",
+        "Diagnose MySQL replica lag and read-after-write consistency risk."
+      ],
+      "negative": [
+        "Perform a point-in-time database recovery rehearsal.",
+        "Design multi-service regional disaster recovery."
+      ]
+    },
+    {
+      "skill": "database-backup-recovery",
+      "positive": [
+        "Rehearse PostgreSQL point-in-time recovery in an isolated instance.",
+        "Verify MySQL backup retention and binlog recovery coverage."
+      ],
+      "negative": [
+        "Design regional disaster recovery for all services.",
+        "Promote a replica during a controlled failover rehearsal."
+      ]
+    },
+    {
+      "skill": "database-partitioning",
+      "positive": [
+        "Design monthly partitions for a time-series audit table.",
+        "Diagnose why a filtered query scans unrelated partitions."
+      ],
+      "negative": [
+        "Split tenant data among independent database servers.",
+        "Choose a logical domain schema."
+      ]
+    },
+    {
+      "skill": "database-sharding",
+      "positive": [
+        "Design tenant-based shard placement for high-volume SaaS accounts.",
+        "Plan rebalancing after hot shards develop."
+      ],
+      "negative": [
+        "Partition a PostgreSQL table by month.",
+        "Configure replica streaming and failover."
+      ]
+    },
+    {
+      "skill": "distributed-sql-engineering",
+      "positive": [
+        "Evaluate CockroachDB for a multi-region SaaS transaction workload.",
+        "Design retry handling for a distributed SQL serialization failure."
+      ],
+      "negative": [
+        "Design application-level shard routing for MySQL.",
+        "Diagnose local PostgreSQL lock contention."
+      ]
+    },
+    {
+      "skill": "database-observability",
+      "positive": [
+        "Build a PostgreSQL dashboard for locks, connections, replication lag and vacuum health.",
+        "Identify storage growth and connection saturation from read-only database metrics."
+      ],
+      "negative": [
+        "Tune a specific PostgreSQL statement execution plan.",
+        "Configure an OpenTelemetry Collector pipeline."
+      ]
+    },
+    {
+      "skill": "database-engine-migration",
+      "positive": [
+        "Migrate a MySQL application schema and data to PostgreSQL with reconciliation.",
+        "Plan a staged database platform migration and reversible cutover."
+      ],
+      "negative": [
+        "Add a column in an existing PostgreSQL schema.",
+        "Configure ongoing CDC for an analytics sink."
+      ]
+    },
+    {
+      "skill": "data-pipeline-architecture",
+      "positive": [
+        "Design a SaaS event-to-analytics pipeline with replay and data quality boundaries.",
+        "Compare batch and streaming ingestion for a reporting platform."
+      ],
+      "negative": [
+        "Implement a specific incremental batch transform.",
+        "Configure Airflow scheduling and retries."
+      ]
+    },
+    {
+      "skill": "batch-etl-elt",
+      "positive": [
+        "Create incremental daily loading of synthetic order data into an analytics table.",
+        "Make a failed overnight batch rerunnable without duplicate output."
+      ],
+      "negative": [
+        "Design source-to-warehouse system architecture.",
+        "Handle out-of-order streaming events with watermarks."
+      ]
+    },
+    {
+      "skill": "change-data-capture",
+      "positive": [
+        "Configure a PostgreSQL CDC pipeline for an analytics sink.",
+        "Recover a connector after an interruption without silently losing changes."
+      ],
+      "negative": [
+        "Design backend outbox and consumer business events.",
+        "Migrate a MySQL application to PostgreSQL."
+      ]
+    },
+    {
+      "skill": "stream-processing",
+      "positive": [
+        "Aggregate streaming sensor events into event-time windows with late data policy.",
+        "Rehearse stateful stream processor restart and sink deduplication."
+      ],
+      "negative": [
+        "Design an asynchronous business workflow with outbox events.",
+        "Configure Debezium database log capture."
+      ]
+    },
+    {
+      "skill": "data-orchestration",
+      "positive": [
+        "Create an Airflow DAG with date-partitioned dependencies and safe backfills.",
+        "Prevent overlapping scheduled runs from overwriting shared datasets."
+      ],
+      "negative": [
+        "Implement incremental batch transformation logic.",
+        "Schedule a simple Spring background job."
+      ]
+    },
+    {
+      "skill": "data-contracts-schema-evolution",
+      "positive": [
+        "Plan a compatible event schema change across producers and consumers.",
+        "Define dataset contract tests for a shared analytics ingestion topic."
+      ],
+      "negative": [
+        "Add a PostgreSQL column with lock-safe migration.",
+        "Design an HTTP endpoint OpenAPI specification."
+      ]
+    },
+    {
+      "skill": "data-quality-engineering",
+      "positive": [
+        "Define quality gates for daily order analytics including uniqueness and reconciliation.",
+        "Investigate a dataset completeness failure after an ingestion run."
+      ],
+      "negative": [
+        "Test relational database constraints for a Spring feature.",
+        "Create pipeline freshness and lineage monitoring."
+      ]
+    },
+    {
+      "skill": "data-observability-lineage",
+      "positive": [
+        "Trace downstream datasets affected by a delayed ingestion job.",
+        "Design freshness and volume alerts based on pipeline run and dataset metadata."
+      ],
+      "negative": [
+        "Write a uniqueness and reconciliation quality rule.",
+        "Create PostgreSQL lock and replication dashboards."
+      ]
+    },
+    {
+      "skill": "data-governance-catalog",
+      "positive": [
+        "Create a catalog and ownership model for analytics datasets across SaaS teams.",
+        "Define business glossary, classification and data product review policy."
+      ],
+      "negative": [
+        "Implement application data deletion and retention mechanics.",
+        "Capture runtime dataset lineage edges."
+      ]
+    },
+    {
+      "skill": "dimensional-data-modeling",
+      "positive": [
+        "Design order-line facts and customer dimensions for a SaaS analytics mart.",
+        "Model historically correct customer segment changes using slowly changing dimensions."
+      ],
+      "negative": [
+        "Normalize transactional customer and order tables.",
+        "Define governed revenue metrics over existing fact tables."
+      ]
+    },
+    {
+      "skill": "data-warehouse-engineering",
+      "positive": [
+        "Design a warehouse layout for daily reporting and ad hoc queries.",
+        "Reduce scanned data and contention for a recurring BigQuery workload."
+      ],
+      "negative": [
+        "Design fact and dimension table grain.",
+        "Select Iceberg snapshot and compaction policies."
+      ]
+    },
+    {
+      "skill": "lakehouse-engineering",
+      "positive": [
+        "Plan Iceberg schema and partition evolution with snapshot retention.",
+        "Design a Delta Lake update and compaction lifecycle."
+      ],
+      "negative": [
+        "Choose Parquet row group and compression settings.",
+        "Optimize a managed warehouse compute workload."
+      ]
+    },
+    {
+      "skill": "analytics-transformation-dbt",
+      "positive": [
+        "Implement a dbt incremental order model with stable unique keys.",
+        "Review model dependencies and tests before changing a reporting mart."
+      ],
+      "negative": [
+        "Design the end-to-end source ingestion architecture.",
+        "Define governed business revenue metrics."
+      ]
+    },
+    {
+      "skill": "analytics-semantic-modeling",
+      "positive": [
+        "Define consistent recurring revenue and active customer metrics across reports.",
+        "Review join paths and aggregation rules to prevent double counting in BI."
+      ],
+      "negative": [
+        "Create dimensional fact and dimension tables.",
+        "Build a React reporting table component."
+      ]
+    },
+    {
+      "skill": "columnar-data-format-engineering",
+      "positive": [
+        "Choose Parquet compression and row-group layout for analytical reads.",
+        "Reconcile Arrow-to-Parquet type mapping and timestamp behavior."
+      ],
+      "negative": [
+        "Plan Iceberg table snapshot expiration and schema evolution.",
+        "Tune warehouse query compute and scan costs."
+      ]
     }
   ]
 }
