@@ -2,7 +2,7 @@
 const {test}=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),os=require('node:os'),path=require('node:path'),{spawnSync}=require('node:child_process');
 const root=path.resolve(__dirname,'..'),bin=path.join(root,'bin/install.js');
 const {registry,selectTools,validateRegistry}=require('../bin/adapters');
-const {portableName,portableSlug,hashDir}=require('../bin/integrity');
+const {portableName,portableSlug,hashDir,copyTree}=require('../bin/integrity');
 const {MANIFEST}=require('../bin/transaction');
 const {skills}=require('../registry/skills.json');
 const tdd=skills.find(s=>s.name==='tdd');
@@ -80,7 +80,7 @@ test('new Copilot adapter rejects junction to outside directory',t=>{
 });
 test('canonical skill files are LF and exact-byte checksum still detects CRLF',t=>{
  for(const s of skills){const file=path.join(root,s.path,'SKILL.md');assert.ok(!fs.readFileSync(file).includes(13),s.name);}
- const d=temp(t);fs.cpSync(path.join(root,tdd.path),path.join(d,'tdd'),{recursive:true});const target=path.join(d,'tdd');
+ const d=temp(t);copyTree(path.join(root,tdd.path),path.join(d,'tdd'));const target=path.join(d,'tdd');
  assert.equal(hashDir(target),tdd.sha256);
  const file=path.join(target,'SKILL.md');fs.writeFileSync(file,fs.readFileSync(file,'utf8').replace(/\n/g,'\r\n'));assert.notEqual(hashDir(target),tdd.sha256);
 });

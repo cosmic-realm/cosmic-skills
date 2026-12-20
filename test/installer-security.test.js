@@ -187,7 +187,7 @@ test('failure during staging leaves managed targets unchanged',t=>{
   const d=temp(t),args=['--tool','codex','--skill','tdd'];
   assert.equal(run(d,args).status,0);
   const m=manifest(target(d)),before=fs.readFileSync(m,'utf8');
-  const p=patch(t,"const fs=require('node:fs');const real=fs.cpSync;fs.cpSync=(a,b,o)=>{real(a,b,o);throw Error('injected staging failure')}");
+  const p=patch(t,"const fs=require('node:fs'),path=require('node:path');const real=fs.writeFileSync;fs.writeFileSync=(a,b,o)=>{real(a,b,o);if(typeof a==='string'&&a.includes(path.sep+'stage'+path.sep))throw Error('injected staging failure')}");
   checkFailure(run(d,['--tool','codex','--skill','java-engineering,tdd'],ROOT,p),/staging failure/);
   assert.equal(hashDir(path.join(target(d),'tdd')),tdd.sha256);
   assert.equal(fs.readFileSync(m,'utf8'),before);
@@ -196,7 +196,7 @@ test('failure during staging leaves managed targets unchanged',t=>{
 });
 test('staged checksum is verified before promotion',t=>{
   const d=temp(t);
-  const p=patch(t,"const fs=require('node:fs'),path=require('node:path');const real=fs.cpSync;fs.cpSync=(a,b,o)=>{real(a,b,o);fs.appendFileSync(path.join(b,'SKILL.md'),'corrupt')}");
+  const p=patch(t,"const fs=require('node:fs'),path=require('node:path');const real=fs.writeFileSync;fs.writeFileSync=(a,b,o)=>{real(a,b,o);if(typeof a==='string'&&a.includes(path.sep+'stage'+path.sep))real(a,'corrupt',{flag:'a'})}");
   checkFailure(run(d,['--tool','codex','--skill','tdd'],ROOT,p),/staged checksum mismatch/);
   assert.deepEqual(fs.readdirSync(target(d)),[]);
 });

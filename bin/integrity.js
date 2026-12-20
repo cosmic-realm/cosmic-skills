@@ -56,6 +56,20 @@ function hashDir(dir) {
   }
   return h.digest('hex');
 }
+// Explicit file writes avoid recursive-copy edge cases with Unicode Windows
+// destinations on Node 22. Never follow a link or overwrite a staging entry.
+function copyTree(source,target) {
+  const st=stat(source);
+  if(!st?.isDirectory()) throw Error('not a regular directory: '+source);
+  fs.mkdirSync(target);
+  for(const name of fs.readdirSync(source)) {
+    if(!portableName(name))throw Error('nonportable file name: '+name);
+    const from=path.join(source,name),to=path.join(target,name),entry=stat(from);
+    if(entry?.isDirectory())copyTree(from,to);
+    else if(entry?.isFile())fs.writeFileSync(to,fs.readFileSync(from),{flag:'wx',mode:entry.mode&0o777});
+    else throw Error('symlink or special file not allowed: '+from);
+  }
+}
 function fingerprint(p) {
   const st = stat(p);
   if (!st) return null;
@@ -78,4 +92,4 @@ function verifySource(root, s) {
     throw new Error('source checksum mismatch for ' + s.name);
   return source;
 }
-module.exports = { DIGEST, SLUG, portableSlug, portableName, stat, safePath, hashDir, fingerprint, validateCatalog, verifySource };
+module.exports = { DIGEST, SLUG, portableSlug, portableName, stat, safePath, hashDir, copyTree, fingerprint, validateCatalog, verifySource };

@@ -1,7 +1,7 @@
 'use strict';
 const fs = require('node:fs');
 const path = require('node:path');
-const { stat, safePath, fingerprint, DIGEST, portableSlug } = require('./integrity');
+const { stat, safePath, fingerprint, copyTree, DIGEST, portableSlug } = require('./integrity');
 const MANIFEST = '.backend-engineering-agent-skills.json';
 const TX = '.cosmic-skills-transaction';
 const FP = /^(?:dir|file):[a-f0-9]{64}$/;
@@ -148,7 +148,7 @@ function applyTransaction(dir, before, after, ops) {
     for (const op of ops) {
       if (op.next === null) continue;
       const {stage} = paths(dir,tx,op);
-      fs.cpSync(op.source,stage,{recursive:true,errorOnExist:true,force:false});
+      copyTree(op.source,stage);
       if (fingerprint(stage) !== op.next) throw new Error('staged checksum mismatch for '+op.name);
     }
     for (const op of ops) {
