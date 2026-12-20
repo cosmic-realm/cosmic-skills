@@ -40,6 +40,20 @@
     "a2a-conformance-testing",
     "agent-skills-engineering"
   ],
+  "ai-assisted-implementation": [
+    "ai-prototype-hardening",
+    "ai-assisted-refactoring",
+    "ai-legacy-modernization",
+    "ai-dependency-api-verification",
+    "ai-regression-recovery"
+  ],
+  "ai-code-verification": [
+    "ai-generated-code-audit",
+    "ai-test-integrity-review",
+    "spec-implementation-conformance",
+    "change-verification-evidence",
+    "ai-assisted-pr-delivery"
+  ],
   "ai-engineering": [
     "agent-context-engineering",
     "ai-token-optimization",
@@ -168,6 +182,19 @@
     "terraform-opentofu",
     "cloud-cost-optimization",
     "cloud-identity-access-management"
+  ],
+  "coding-agent-evaluation": [
+    "coding-agent-benchmarking",
+    "skill-routing-evaluation",
+    "ai-development-productivity",
+    "coding-agent-config-regression"
+  ],
+  "coding-agent-workspace": [
+    "coding-agent-instructions",
+    "coding-agent-permissions",
+    "developer-workspace-bootstrap",
+    "git-worktree-engineering",
+    "coding-agent-session-handoff"
   ],
   "core": [
     "debugging-root-cause",
@@ -569,6 +596,13 @@
     "code-review",
     "docs-source-verification"
   ],
+  "specification-planning-engineering": [
+    "repository-onboarding",
+    "project-constitution-engineering",
+    "architecture-decision-records",
+    "spec-change-control",
+    "implementation-spike-engineering"
+  ],
   "spring": [
     "spring-boot-engineering",
     "spring-data-jpa",
@@ -601,6 +635,30 @@
   "vibe-coding": [
     "spec-driven-planning",
     "task-breakdown",
-    "vibe-coding"
+    "vibe-coding",
+    "repository-onboarding",
+    "project-constitution-engineering",
+    "architecture-decision-records",
+    "spec-change-control",
+    "implementation-spike-engineering",
+    "coding-agent-instructions",
+    "coding-agent-permissions",
+    "developer-workspace-bootstrap",
+    "git-worktree-engineering",
+    "coding-agent-session-handoff",
+    "ai-prototype-hardening",
+    "ai-assisted-refactoring",
+    "ai-legacy-modernization",
+    "ai-dependency-api-verification",
+    "ai-regression-recovery",
+    "ai-generated-code-audit",
+    "ai-test-integrity-review",
+    "spec-implementation-conformance",
+    "change-verification-evidence",
+    "ai-assisted-pr-delivery",
+    "coding-agent-benchmarking",
+    "skill-routing-evaluation",
+    "ai-development-productivity",
+    "coding-agent-config-regression"
   ]
 }

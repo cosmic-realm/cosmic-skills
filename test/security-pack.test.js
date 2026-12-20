@@ -34,7 +34,7 @@ test('Cybersecurity expansion retains baseline checksums and every existing pack
   for(const [name,hash] of Object.entries(baseline.skills))assert.equal(byName.get(name)?.sha256,hash,name);
   for(const [pack,members] of Object.entries(baseline.packs)){
     for(const name of members)assert.ok(packs[pack].includes(name),pack+': '+name);
-    if(pack!=='security'&&pack!=='database'&&pack!=='ai-engineering')assert.deepEqual(packs[pack],members,pack);
+    if(pack!=='security'&&pack!=='database'&&pack!=='ai-engineering'&&pack!=='vibe-coding')assert.deepEqual(packs[pack],members,pack);
   }
 });
 test('six security topics partition the 30 new skills and full security includes legacy five',()=>{

@@ -2670,6 +2670,270 @@
         "Validate AI outputs before use.",
         "Verify model artifact provenance."
       ]
+    },
+    {
+      "skill": "repository-onboarding",
+      "positive": [
+        "Onboard an agent to a Java and React monorepo and identify runnable entry points.",
+        "Map package boundaries and document verified build commands for a legacy service."
+      ],
+      "negative": [
+        "Reduce an existing agent session's context footprint.",
+        "Design new service module boundaries."
+      ]
+    },
+    {
+      "skill": "project-constitution-engineering",
+      "positive": [
+        "Create a project constitution requiring test evidence and compatibility checks.",
+        "Define exception rules for approved architecture deviations."
+      ],
+      "negative": [
+        "Write acceptance criteria for a checkout feature.",
+        "Configure AGENTS.md for a coding agent."
+      ]
+    },
+    {
+      "skill": "architecture-decision-records",
+      "positive": [
+        "Capture why a service uses PostgreSQL rather than a document store.",
+        "Supersede an ADR after a change in tenant isolation requirements."
+      ],
+      "negative": [
+        "Design distributed service topology.",
+        "Specify the requirements of a new feature."
+      ]
+    },
+    {
+      "skill": "spec-change-control",
+      "positive": [
+        "Update a feature spec after authorization requirements change mid-sprint.",
+        "Reconcile old acceptance criteria with a newly approved checkout workflow."
+      ],
+      "negative": [
+        "Draft an initial feature spec.",
+        "Break a stable spec into implementation tasks."
+      ]
+    },
+    {
+      "skill": "implementation-spike-engineering",
+      "positive": [
+        "Time-box a spike comparing two PDF parsers on sample layouts.",
+        "Test whether a proposed SDK supports a required capability before adopting it."
+      ],
+      "negative": [
+        "Implement a complete document feature.",
+        "Measure production service throughput."
+      ]
+    },
+    {
+      "skill": "coding-agent-instructions",
+      "positive": [
+        "Create scoped AGENTS.md guidance for separate backend and frontend modules.",
+        "Align Claude Code and Copilot repository instructions with existing project conventions."
+      ],
+      "negative": [
+        "Write organization-wide project principles.",
+        "Create a new portable agent skill."
+      ]
+    },
+    {
+      "skill": "coding-agent-permissions",
+      "positive": [
+        "Configure a coding agent to edit one project without production access.",
+        "Require approval for network and destructive commands in a development client."
+      ],
+      "negative": [
+        "Implement a sandbox execution environment.",
+        "Write application tool authorization hooks."
+      ]
+    },
+    {
+      "skill": "developer-workspace-bootstrap",
+      "positive": [
+        "Bootstrap a Spring Boot and React workspace using project lockfiles.",
+        "Verify fresh developer setup without relying on undocumented global dependencies."
+      ],
+      "negative": [
+        "Provision a dedicated shared QA environment.",
+        "Design production cloud networking."
+      ]
+    },
+    {
+      "skill": "git-worktree-engineering",
+      "positive": [
+        "Create a worktree for an independent bugfix while preserving my current edits.",
+        "Remove a completed clean worktree after its changes are verified."
+      ],
+      "negative": [
+        "Assign specialist agents to work streams.",
+        "Configure desired-state Kubernetes delivery."
+      ]
+    },
+    {
+      "skill": "coding-agent-session-handoff",
+      "positive": [
+        "Hand off a partially implemented feature with exact tests and remaining tasks.",
+        "Resume an interrupted coding session without overwriting pending changes."
+      ],
+      "negative": [
+        "Trim the current model context.",
+        "Persist a graph runtime checkpoint."
+      ]
+    },
+    {
+      "skill": "ai-prototype-hardening",
+      "positive": [
+        "Replace mock persistence and fake API responses in an AI-generated prototype.",
+        "Harden a demo app's actual failure states and configuration before integration."
+      ],
+      "negative": [
+        "Audit release readiness for an established service.",
+        "Design a new system from requirements."
+      ]
+    },
+    {
+      "skill": "ai-assisted-refactoring",
+      "positive": [
+        "Extract duplicated service logic while preserving all API responses.",
+        "Simplify a generated component without changing interactions."
+      ],
+      "negative": [
+        "Fix a known production bug.",
+        "Replace a legacy module incrementally."
+      ]
+    },
+    {
+      "skill": "ai-legacy-modernization",
+      "positive": [
+        "Replace legacy Java integration modules behind existing interfaces in stages.",
+        "Migrate a monolithic component while comparing old and new behavior."
+      ],
+      "negative": [
+        "Extract a helper without behavior change.",
+        "Migrate data from MySQL to PostgreSQL."
+      ]
+    },
+    {
+      "skill": "ai-dependency-api-verification",
+      "positive": [
+        "Check whether an AI-suggested npm package actually exists and is appropriate.",
+        "Verify a generated Java SDK method against the installed dependency."
+      ],
+      "negative": [
+        "Scan installed dependencies for CVEs.",
+        "Research current framework documentation generally."
+      ]
+    },
+    {
+      "skill": "ai-regression-recovery",
+      "positive": [
+        "Find which generated changes broke the build without discarding my edits.",
+        "Recover a verified behavior after a broad agent patch introduced a regression."
+      ],
+      "negative": [
+        "Diagnose a pre-existing backend defect.",
+        "Audit a working AI-generated pull request."
+      ]
+    },
+    {
+      "skill": "ai-generated-code-audit",
+      "positive": [
+        "Audit an agent-generated feature for invented helpers and placeholder success paths.",
+        "Check an AI patch for redundant framework abstractions and hallucinated calls."
+      ],
+      "negative": [
+        "Review an ordinary backend pull request for general correctness.",
+        "Assess code specifically for vulnerabilities."
+      ]
+    },
+    {
+      "skill": "ai-test-integrity-review",
+      "positive": [
+        "Detect an agent replacing assertions with trivial success checks.",
+        "Check whether skipped tests conceal a failing implementation."
+      ],
+      "negative": [
+        "Draft automated tests using AI.",
+        "Diagnose an existing flaky test suite."
+      ]
+    },
+    {
+      "skill": "spec-implementation-conformance",
+      "positive": [
+        "Verify a generated SaaS feature meets the approved role and workflow criteria.",
+        "Identify implementation drift from versioned acceptance requirements."
+      ],
+      "negative": [
+        "Write the initial specification.",
+        "Design boundary-value test cases."
+      ]
+    },
+    {
+      "skill": "change-verification-evidence",
+      "positive": [
+        "Create an evidence manifest for a generated feature including build and runtime checks.",
+        "Distinguish blocked integration tests from successful local unit tests."
+      ],
+      "negative": [
+        "Define whole-project test coverage strategy.",
+        "Assess production release readiness."
+      ]
+    },
+    {
+      "skill": "ai-assisted-pr-delivery",
+      "positive": [
+        "Open a reviewable PR for an AI-assisted feature without pushing unrelated local changes.",
+        "Verify PR head and checks before reporting merge readiness."
+      ],
+      "negative": [
+        "Review a pull request for code quality.",
+        "Configure required test jobs in CI."
+      ]
+    },
+    {
+      "skill": "coding-agent-benchmarking",
+      "positive": [
+        "Compare coding agents on fixed bugfix and feature tasks using clean repository snapshots.",
+        "Measure correct patches on held-out coding tasks under the same budget."
+      ],
+      "negative": [
+        "Evaluate a general business workflow agent.",
+        "Measure skill activation on routing prompts."
+      ]
+    },
+    {
+      "skill": "skill-routing-evaluation",
+      "positive": [
+        "Run agent routing trials across all cosmic-skills positive and negative prompts.",
+        "Identify confusion between adjacent skills and measure false activations."
+      ],
+      "negative": [
+        "Author a new skill's metadata and workflow.",
+        "Evaluate full task-solving patch correctness."
+      ]
+    },
+    {
+      "skill": "ai-development-productivity",
+      "positive": [
+        "Measure end-to-end time and defects for AI-assisted versus manual tasks.",
+        "Assess whether review and repair effort offsets coding speed gains."
+      ],
+      "negative": [
+        "Compare agents on isolated coding benchmark patches.",
+        "Reduce tokens spent per model request."
+      ]
+    },
+    {
+      "skill": "coding-agent-config-regression",
+      "positive": [
+        "Check whether updated repository rules still cause an agent to honor module boundaries.",
+        "Compare behavior before and after tightening command permissions."
+      ],
+      "negative": [
+        "Write AGENTS.md instructions for a repo.",
+        "Measure selection of domain skill IDs."
+      ]
     }
   ]
 }

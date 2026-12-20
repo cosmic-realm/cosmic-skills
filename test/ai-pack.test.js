@@ -35,7 +35,7 @@ test('AI expansion retains 208 baseline checksums and all unrelated and legacy p
   for(const [name,hash] of Object.entries(baseline.skills))assert.equal(byName.get(name)?.sha256,hash,name);
   for(const [pack,members] of Object.entries(baseline.packs)){
     for(const name of members)assert.ok(packs[pack].includes(name),pack+': '+name);
-    if(pack!=='ai-engineering')assert.deepEqual(packs[pack],members,pack);
+    if(pack!=='ai-engineering'&&pack!=='vibe-coding')assert.deepEqual(packs[pack],members,pack);
   }
 });
 test('six AI topic packs partition the 40 additions and aggregate includes 57 AI skills',()=>{
