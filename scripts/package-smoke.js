@@ -20,6 +20,9 @@ try{
   const bin=path.join('node_modules','.bin',win?'cosmic-skills.cmd':'cosmic-skills');
   const registry=JSON.parse(run(bin,['--list-tools','--json'],temp,win));
   assert.equal(Object.keys(registry.agents).length,6);
+  assert.equal(JSON.parse(run(bin,['--list-profiles','--json'],temp,win)).length,5);
+  run(process.execPath,[path.join('node_modules','cosmic-skills','context','cli.js'),'validate'],temp);
+  run(bin,['--tool','codex','--profile','java-saas','--dry-run'],temp,win);
   run(bin,['--tool','all-supported','--skill','tdd'],temp,win);
   for(const dir of ['.agents/skills','.claude/skills','.github/skills'])assert.ok(fs.existsSync(path.join(temp,dir,'tdd','SKILL.md')));
   const report=JSON.parse(run(bin,['--doctor','--skill','tdd','--json'],temp,win));

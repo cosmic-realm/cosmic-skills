@@ -9,6 +9,7 @@
   },
   "files": [
     "bin",
+    "context",
     "skills",
     "registry",
     "packs",
@@ -27,6 +28,10 @@
     "verify": "node scripts/verify.js",
     "test": "node scripts/verify.js && node --test test/*.test.js",
     "package:smoke": "node scripts/package-smoke.js",
+    "context:audit": "node context/cli.js audit",
+    "context:plan": "node context/cli.js plan",
+    "context:validate": "node context/cli.js validate",
+    "context:benchmark": "node context/cli.js benchmark",
     "eval:validate": "node evals/cli.js validate",
     "eval:diagnose": "node evals/cli.js diagnose",
     "eval:plan": "node evals/cli.js plan"

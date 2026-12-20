@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "profiles": {
+    "complete": {"description":"All canonical skills, without scope restriction","packs":["architecture","backend","database","security","qa","devops","vibe-coding","shared","ai-engineering","frontend"]},
+    "java-saas": {"description":"Java SaaS and tenant-aware backend delivery","packs":["backend","spring","saas","relational-database-engineering","identity-access-security","qa-foundation","shared"]},
+    "frontend-delivery": {"description":"Frontend development and verification","packs":["frontend","qa-foundation","qa-automation","shared"]},
+    "agent-rag": {"description":"AI agents, retrieval, LLM development and evaluation","packs":["agent-engineering","advanced-rag-engineering","llm-application-engineering","ai-evaluation-engineering","shared"]},
+    "production-platform": {"description":"Production reliability, platforms and operations","packs":["devops","database-reliability-engineering","security-operations","shared"]}
+  }
+}
