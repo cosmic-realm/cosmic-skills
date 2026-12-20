@@ -841,6 +841,286 @@
       "sha256": "fbf8676152565319afe7e0bc7f44fafe8e2d841f6b2e48477ead277b2eee82da",
       "domain": "frontend",
       "path": "skills/frontend/frontend-realtime"
+    },
+    {
+      "name": "qa-test-strategy",
+      "pack": "qa-foundation",
+      "description": "Plans risk-based QA scope, test levels, coverage, responsibilities and release evidence. Use when defining a project or feature test strategy and acceptance gates. Do not use when the main task is designing individual test cases or configuring CI jobs.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "e81dc1c3829f9e25a66da404ca4d49c630c645f2cdf8b0fa37012b94c2e8376d",
+      "domain": "qa",
+      "path": "skills/qa/qa-test-strategy"
+    },
+    {
+      "name": "test-case-design",
+      "pack": "qa-foundation",
+      "description": "Derives traceable test cases using equivalence partitions, boundary analysis, decision tables and state transitions. Use when translating requirements into test inputs, expected results and coverage. Do not use when planning whole-release strategy or exploring undocumented behavior.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "54a485f8f8196019bae15b1fc5db78489e73acf02c2b9621355a20a438e4f4ef",
+      "domain": "qa",
+      "path": "skills/qa/test-case-design"
+    },
+    {
+      "name": "exploratory-testing",
+      "pack": "qa-foundation",
+      "description": "Runs time-boxed investigation charters to discover behavior, defects and unknown risks. Use when testing evolving features, ambiguous requirements or areas with weak scripted coverage. Do not use when deriving a predefined set of deterministic cases or triaging a known defect.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "eee7b1e47df70b71043ecc391f45f3fdc83c3824ef049330bcc3a56dbd776804",
+      "domain": "qa",
+      "path": "skills/qa/exploratory-testing"
+    },
+    {
+      "name": "defect-triage",
+      "pack": "qa-foundation",
+      "description": "Reproduces, reports and prioritizes software defects with evidence, impact and verification criteria. Use when investigating reported failures for QA disposition or writing actionable bug reports. Do not use when the primary goal is implementing a root-cause fix or planning a regression suite.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "fe68ce8b7383b0c75b61ca964f292fcf4921f72f4e76039e8d8a70bdfaa7373e",
+      "domain": "qa",
+      "path": "skills/qa/defect-triage"
+    },
+    {
+      "name": "regression-testing",
+      "pack": "qa-foundation",
+      "description": "Selects and maintains smoke, sanity and regression suites based on change impact and prior failures. Use when deciding what to retest after a change or release. Do not use when choosing repository-wide CI workflow mechanics or diagnosing a flaky individual test.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "5f6520c3c4a03ed80248a6fe51770b89ba6e72dad8549b77bae5863330662c23",
+      "domain": "qa",
+      "path": "skills/qa/regression-testing"
+    },
+    {
+      "name": "test-data-management",
+      "pack": "qa-foundation",
+      "description": "Designs synthetic, isolated and reproducible test datasets, factories, seeding and cleanup. Use when tests require realistic inputs, role fixtures or data lifecycle control. Do not use when validating database constraints or provisioning the whole test environment.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "185273c15139f8348d446d5be85846b5806d17c09161b79b784f589ec6920de0",
+      "domain": "qa",
+      "path": "skills/qa/test-data-management"
+    },
+    {
+      "name": "test-environment-management",
+      "pack": "qa-foundation",
+      "description": "Plans and maintains reproducible QA environments, versioned dependencies, configuration, health checks and teardown. Use when provisioning or diagnosing a dedicated test environment. Do not use when the main task is fixture generation or setting up Java integration test slices.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "9aa2f4d5571a88877572d6db3d845b8c1a049dc537c50f83dc4f3e7f03a298bf",
+      "domain": "qa",
+      "path": "skills/qa/test-environment-management"
+    },
+    {
+      "name": "acceptance-testing",
+      "pack": "qa-foundation",
+      "description": "Defines business acceptance scenarios and supports UAT with observable outcomes and traceability. Use when converting user stories into acceptance tests or validating business sign-off. Do not use when the main task is low-level edge-case generation or browser runner configuration.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "7684c0e0178b739cbf370b6a1e84bbacbd1e17cbfa1bf6f2725e4b0c8328942d",
+      "domain": "qa",
+      "path": "skills/qa/acceptance-testing"
+    },
+    {
+      "name": "test-automation-architecture",
+      "pack": "qa-automation",
+      "description": "Designs maintainable automation layers, runner boundaries, fixtures, shared helpers and test execution conventions. Use when creating or refactoring a cross-feature automated test framework. Do not use when writing a single framework-specific test or defining CI gate policy.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "c62e2d80b91f10ba204a1b545437a6e9b5bf5512bcf5a6241e8e2f2d2606600c",
+      "domain": "qa",
+      "path": "skills/qa/test-automation-architecture"
+    },
+    {
+      "name": "playwright-testing",
+      "pack": "qa-automation",
+      "description": "Implements resilient Playwright browser tests, fixtures, locators, assertions and diagnostics. Use when writing or debugging Playwright-specific test code and configuration. Do not use when choosing business workflow coverage or a different browser framework.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "dc631807da7de0f2917f41e9b68e0609fc903f2dc4dbcdc02d50de531983a1ea",
+      "domain": "qa",
+      "path": "skills/qa/playwright-testing"
+    },
+    {
+      "name": "cypress-testing",
+      "pack": "qa-automation",
+      "description": "Implements Cypress end-to-end and component tests with isolated state, retryable assertions and network controls. Use when writing or debugging tests in an existing Cypress project. Do not use when using Playwright or defining cross-layer workflow coverage.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "bc57e76395273927404d83fa5f7c479114475b4adcb4064c93f89b7ca501c35a",
+      "domain": "qa",
+      "path": "skills/qa/cypress-testing"
+    },
+    {
+      "name": "frontend-component-testing",
+      "pack": "qa-automation",
+      "description": "Tests JavaScript and React component behavior with the existing unit or component runner, including Vitest and Testing Library. Use when verifying a UI component or hook in isolation. Do not use when the main task is implementing the component or testing a complete browser journey.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "8b447a154e48bc085c71cc23f7d2dbc7dd0fcde48eea9981c0a723ccacc8e434",
+      "domain": "qa",
+      "path": "skills/qa/frontend-component-testing"
+    },
+    {
+      "name": "end-to-end-testing",
+      "pack": "qa-automation",
+      "description": "Designs and verifies complete business journeys across UI, APIs, persistence and asynchronous effects. Use when proving a critical workflow integrates correctly across application layers. Do not use when writing isolated runner-specific tests or validating individual API contracts.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "df0341c1db8da5396eb4618fef32792bd45d4c0cc735ec6812a1b7d5fa50ee6f",
+      "domain": "qa",
+      "path": "skills/qa/end-to-end-testing"
+    },
+    {
+      "name": "visual-regression-testing",
+      "pack": "qa-automation",
+      "description": "Creates controlled screenshot baselines, visual comparisons and review procedures for unintended UI changes. Use when detecting visual regressions in representative rendered states. Do not use when creating a new visual design or asserting general business behavior.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "5740b228ce854de21b48ae971baa50d02ad73ea0276094e379cc637e7d246e16",
+      "domain": "qa",
+      "path": "skills/qa/visual-regression-testing"
+    },
+    {
+      "name": "cross-browser-testing",
+      "pack": "qa-automation",
+      "description": "Plans and executes browser, viewport and device compatibility checks for real user journeys. Use when verifying behavior across supported browser engines or web device configurations. Do not use when comparing screenshot baselines or fixing one known CSS bug.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "cf83da5b04ac7111969ba7dde1bee3498f233b98619e925a3dd4b60150fd77e4",
+      "domain": "qa",
+      "path": "skills/qa/cross-browser-testing"
+    },
+    {
+      "name": "test-suite-reliability",
+      "pack": "qa-automation",
+      "description": "Diagnoses intermittent test failures, nondeterminism, state leakage and unreliable retry behavior. Use when investigating flaky tests or stabilizing an existing suite. Do not use when selecting regression scope or repairing a confirmed product defect.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "8a228f913dd14ce19b71e705d59682ae68ee4d2c0fb91cae87d22adcd799f88d",
+      "domain": "qa",
+      "path": "skills/qa/test-suite-reliability"
+    },
+    {
+      "name": "api-functional-testing",
+      "pack": "qa-api-data",
+      "description": "Verifies REST or HTTP endpoint functionality, schema, validation, errors and observable effects using existing API testing tools. Use when testing API behavior with Postman, REST Assured or an equivalent runner. Do not use when designing endpoint contracts or conducting a security assessment.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "961b6698db6e25ae3644e68d855df88a34c649b295d23ae1f201efa06d4ffe2b",
+      "domain": "qa",
+      "path": "skills/qa/api-functional-testing"
+    },
+    {
+      "name": "contract-testing",
+      "pack": "qa-api-data",
+      "description": "Verifies consumer-provider compatibility using executable interaction contracts and version-aware provider verification. Use when testing service compatibility or gating independent deployments with Pact or equivalent tools. Do not use when testing endpoint functionality broadly or defining a new API specification alone.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "6c2bde36466f2a40bac09c9c37cbe230c2adb3b7744e9a4ca23948382adba9c3",
+      "domain": "qa",
+      "path": "skills/qa/contract-testing"
+    },
+    {
+      "name": "service-virtualization",
+      "pack": "qa-api-data",
+      "description": "Creates controlled HTTP or service substitutes to test external dependencies, error responses, delays and unavailable integrations. Use when isolating an unavailable, expensive or side-effecting dependency in QA. Do not use when verifying real provider compatibility or production network resilience.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "975e075466306c09ab2cac0504d4665503c156d1953cd68b57f0df3542a947de",
+      "domain": "qa",
+      "path": "skills/qa/service-virtualization"
+    },
+    {
+      "name": "database-integrity-testing",
+      "pack": "qa-api-data",
+      "description": "Verifies persisted invariants, constraints, transaction outcomes, migration data integrity and reconciliation using realistic databases. Use when validating durable data correctness and negative persistence scenarios. Do not use when designing database schemas or configuring Java test harness infrastructure.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "0c8ef641919c3f3534de648b345763ca1401393767de200f802951fb93689105",
+      "domain": "qa",
+      "path": "skills/qa/database-integrity-testing"
+    },
+    {
+      "name": "saas-tenant-isolation-testing",
+      "pack": "qa-api-data",
+      "description": "Verifies cross-tenant and role boundaries across application data, caches, files, background work and UI. Use when testing multi-tenant isolation as an end-to-end QA requirement. Do not use when designing multi-tenant architecture or performing a broad API threat review.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "87e1fa13a9a9a5bebc7c1f3a3c8ac9e15daf4580241c2a2a3d708442a4a829be",
+      "domain": "qa",
+      "path": "skills/qa/saas-tenant-isolation-testing"
+    },
+    {
+      "name": "performance-load-testing",
+      "pack": "qa-advanced",
+      "description": "Designs and runs bounded load, stress, spike and soak tests using k6, JMeter or equivalent tools. Use when verifying system throughput, latency and reliability under an agreed workload. Do not use when profiling a single application's internals or injecting infrastructure faults.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "f282c80fe88bf6c882c1bfb3a998553a91ffa848d419dd5a1235578660fd511d",
+      "domain": "qa",
+      "path": "skills/qa/performance-load-testing"
+    },
+    {
+      "name": "security-regression-testing",
+      "pack": "qa-advanced",
+      "description": "Turns confirmed security fixes and explicit policies into scoped, repeatable negative and positive regression tests. Use when proving a known security weakness stays fixed in authorized test environments. Do not use when conducting open-ended penetration testing or designing security controls.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "d492cb0dd9240e70355c24a6ea9749486fa9cfd037778b410e6ef53f81d444c5",
+      "domain": "qa",
+      "path": "skills/qa/security-regression-testing"
+    },
+    {
+      "name": "accessibility-testing",
+      "pack": "qa-advanced",
+      "description": "Designs and executes accessibility regression checks using automated scanning and manual assistive-technology scenarios. Use when validating accessibility of rendered product journeys with test evidence. Do not use when implementing accessibility fixes or choosing visual design.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "dae67839d5de8e71b2c550b69b88217718821896541f36c12d507ee8b9810e01",
+      "domain": "qa",
+      "path": "skills/qa/accessibility-testing"
+    },
+    {
+      "name": "property-based-testing",
+      "pack": "qa-advanced",
+      "description": "Designs generated-input tests for invariants, state models and edge cases with reproducible counterexamples. Use when example tests miss broad input combinations or domain invariants need verification. Do not use when the primary task is systematic hand-designed cases or mutation score improvement.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "ef7b33164c177fe3a2dc7af94e31f78300f6065dd4f08921a42a3276ae7bc8a1",
+      "domain": "qa",
+      "path": "skills/qa/property-based-testing"
+    },
+    {
+      "name": "mutation-testing",
+      "pack": "qa-advanced",
+      "description": "Measures assertion effectiveness by running tests against controlled code mutations using PIT, Stryker or equivalent tooling. Use when investigating surviving mutants or strengthening weak tests. Do not use when generating input invariants or interpreting line coverage alone.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "4dd8ed249db0a443230fff52d1779e18c3cb676c0913a43ed893467428dc6c26",
+      "domain": "qa",
+      "path": "skills/qa/mutation-testing"
+    },
+    {
+      "name": "ci-test-quality-gates",
+      "pack": "qa-advanced",
+      "description": "Designs risk-based test stages, pass and fail thresholds, reports and test evidence for continuous integration. Use when specifying required automated QA checks for pull requests, nightly runs or releases. Do not use when building general CI infrastructure or selecting individual regression test cases.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "4610f7e8b0ed3e726ec8b25d4850b450ab364a7df76c74f681a9b08bf3e5f214",
+      "domain": "qa",
+      "path": "skills/qa/ci-test-quality-gates"
+    },
+    {
+      "name": "ai-assisted-testing",
+      "pack": "qa-advanced",
+      "description": "Uses generative AI to draft, review and improve software test cases, scripts, data and defect analysis with independent verification. Use when applying AI to the QA lifecycle of an existing application. Do not use when evaluating an agent's tool trajectory or measuring RAG retrieval and grounding.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "d66e5c53f8ee636f64d7f09bea0b85ef3394b0339d48d95cb252e3cc5430b9ed",
+      "domain": "qa",
+      "path": "skills/qa/ai-assisted-testing"
     }
   ],
   "source_repository": "https://github.com/cosmic-realm/backend-engineering-agent-skills",
