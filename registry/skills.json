@@ -2481,6 +2481,246 @@
       "sha256": "e3576c796ba88e08701ddcbde4f64457c6b4d7152744938546c3d4b9da09b5e5",
       "domain": "ai-engineering",
       "path": "skills/ai-engineering/ai-governance-engineering"
+    },
+    {
+      "name": "repository-onboarding",
+      "pack": "specification-planning-engineering",
+      "description": "Produces an evidence-based repository orientation and verified entry-point map for a new contributor or coding agent. Use when starting work in an unfamiliar repository before choosing implementation files. Do not use when optimizing context for an already understood task or designing architecture.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "3e808b376e1f2c8aaa74e7022af00cb0da2f1dca2e483f1cf853bcba95dd54f5",
+      "domain": "vibe-coding",
+      "path": "skills/vibe-coding/repository-onboarding"
+    },
+    {
+      "name": "project-constitution-engineering",
+      "pack": "specification-planning-engineering",
+      "description": "Defines durable cross-feature engineering principles with enforceable quality requirements and exception ownership. Use when establishing shared development policy before feature-level planning. Do not use when writing one feature specification or configuring a particular agent client.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "08b83c5311a61f67e8d3507eed9a742757ca507e9417564129a2940cde93dde6",
+      "domain": "vibe-coding",
+      "path": "skills/vibe-coding/project-constitution-engineering"
+    },
+    {
+      "name": "architecture-decision-records",
+      "pack": "specification-planning-engineering",
+      "description": "Documents individual architecture decisions with context alternatives tradeoffs and status history. Use when recording a material architecture choice and its rationale. Do not use when designing an entire system or generating a feature specification.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "555e8ed1caa4fcdba27ef9bacbe6d05954baf2c11ec9a081c5dc3497147cccb7",
+      "domain": "vibe-coding",
+      "path": "skills/vibe-coding/architecture-decision-records"
+    },
+    {
+      "name": "spec-change-control",
+      "pack": "specification-planning-engineering",
+      "description": "Maintains versioned feature specification changes and reconciles downstream plans and acceptance evidence. Use when revising approved requirements after planning or implementation has begun. Do not use when drafting a first specification or decomposing unchanged requirements.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "bcc53c11465440f58a6e7879b0661da2254e267b7393a8117bb3ade5b569d5c5",
+      "domain": "vibe-coding",
+      "path": "skills/vibe-coding/spec-change-control"
+    },
+    {
+      "name": "implementation-spike-engineering",
+      "pack": "specification-planning-engineering",
+      "description": "Runs bounded disposable experiments to resolve a specific technical uncertainty before implementation. Use when testing feasibility of a design option with an explicit decision deadline. Do not use when building a production feature or measuring an established service under load.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "5c6c4dc58da0133881d7f27667af8802ccb7b9736d64e10f4c61997700478e96",
+      "domain": "vibe-coding",
+      "path": "skills/vibe-coding/implementation-spike-engineering"
+    },
+    {
+      "name": "coding-agent-instructions",
+      "pack": "coding-agent-workspace",
+      "description": "Authors and validates repository-scoped instructions for supported coding-agent clients. Use when creating or updating AGENTS.md CLAUDE.md or platform-specific rules. Do not use when writing durable project policy or authoring a portable SKILL.md package.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "6be7cc1a975e7ea8ba6580bb9999d1762abc13bfabb919f18462fbd107267a4c",
+      "domain": "vibe-coding",
+      "path": "skills/vibe-coding/coding-agent-instructions"
+    },
+    {
+      "name": "coding-agent-permissions",
+      "pack": "coding-agent-workspace",
+      "description": "Configures least-privileged permission profiles for existing coding-agent clients. Use when setting development-agent file command network and approval restrictions. Do not use when implementing a sandbox runtime or application tool authorization policy.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "85aa582e4d8cfc7ded4a40d5955afedbc0d7f25ec716da1394d55786817aa5c7",
+      "domain": "vibe-coding",
+      "path": "skills/vibe-coding/coding-agent-permissions"
+    },
+    {
+      "name": "developer-workspace-bootstrap",
+      "pack": "coding-agent-workspace",
+      "description": "Establishes a reproducible development workspace from repository-pinned tools and safe setup procedures. Use when preparing an isolated local development environment to build and run code. Do not use when provisioning dedicated QA environments or operating production infrastructure.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "b96a66c9ade0ce78937804a4fe6bb19d98a31caf822b250a53032ca16f37831e",
+      "domain": "vibe-coding",
+      "path": "skills/vibe-coding/developer-workspace-bootstrap"
+    },
+    {
+      "name": "git-worktree-engineering",
+      "pack": "coding-agent-workspace",
+      "description": "Manages isolated Git working trees and task branches without disturbing existing edits. Use when creating or reconciling separate checkouts for independent development tasks. Do not use when delegating tasks among agents or configuring deployment GitOps.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "a6568e67eb1227c52ee343598cc1fa125c732f8475f0cfff26c9b630df66b31b",
+      "domain": "vibe-coding",
+      "path": "skills/vibe-coding/git-worktree-engineering"
+    },
+    {
+      "name": "coding-agent-session-handoff",
+      "pack": "coding-agent-workspace",
+      "description": "Transfers a development session through a verifiable state manifest and explicit continuation boundary. Use when handing an interrupted or long-running coding task to another session or contributor. Do not use when compressing live prompt context or persisting application agent checkpoints.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "330e0a1438cd71e868b70db40672e901ad96dd93c8c0d6565d741c8b1d2397d7",
+      "domain": "vibe-coding",
+      "path": "skills/vibe-coding/coding-agent-session-handoff"
+    },
+    {
+      "name": "ai-prototype-hardening",
+      "pack": "ai-assisted-implementation",
+      "description": "Converts a generated proof of concept into a maintained application by replacing stubs and fragile paths. Use when improving a working-looking AI-generated prototype for real application behavior. Do not use when conducting an overall production readiness audit or designing a greenfield architecture.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "3caf4782281dfd943147af9dd9419aedb52a64e374c1de5fcd6c5e11917c2768",
+      "domain": "vibe-coding",
+      "path": "skills/vibe-coding/ai-prototype-hardening"
+    },
+    {
+      "name": "ai-assisted-refactoring",
+      "pack": "ai-assisted-implementation",
+      "description": "Uses AI to perform bounded behavior-preserving transformations with regression evidence. Use when restructuring existing code without changing intended behavior. Do not use when fixing a specific defect or incrementally replacing a legacy subsystem.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "bd1a57764b52c63f84ddcdbc602d39c549a4f0691d8b4b606f25cd7c8234eb4f",
+      "domain": "vibe-coding",
+      "path": "skills/vibe-coding/ai-assisted-refactoring"
+    },
+    {
+      "name": "ai-legacy-modernization",
+      "pack": "ai-assisted-implementation",
+      "description": "Plans and implements incremental AI-assisted legacy subsystem replacement with behavioral parity. Use when modernizing a legacy application while keeping existing consumers and data intact. Do not use when refactoring a small module or migrating a database engine.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "ca5bcf616a36f3ffbc43a1d5ccc9b0a5e189c20e73a1d82b8fd2899d6816c324",
+      "domain": "vibe-coding",
+      "path": "skills/vibe-coding/ai-legacy-modernization"
+    },
+    {
+      "name": "ai-dependency-api-verification",
+      "pack": "ai-assisted-implementation",
+      "description": "Verifies AI-proposed library identities versions imports and API signatures before adopting code. Use when checking generated code for fabricated dependencies or unsupported API calls. Do not use when scanning known dependency vulnerabilities or choosing a generic documentation source.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "aa1792f198987afa7746ecc71408541b5531d02326abc8595ff73d741b902d5d",
+      "domain": "vibe-coding",
+      "path": "skills/vibe-coding/ai-dependency-api-verification"
+    },
+    {
+      "name": "ai-regression-recovery",
+      "pack": "ai-assisted-implementation",
+      "description": "Isolates and repairs regressions introduced by AI-generated change batches while preserving user edits. Use when locating an unwanted behavior or build regression after AI-assisted changes. Do not use when debugging an unrelated defect or reviewing a healthy patch.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "84ac5550fb323a946d566f66b3af1cf79e798c64b23f56b07cf25a8310bb9261",
+      "domain": "vibe-coding",
+      "path": "skills/vibe-coding/ai-regression-recovery"
+    },
+    {
+      "name": "ai-generated-code-audit",
+      "pack": "ai-code-verification",
+      "description": "Reviews AI-produced patches for fabricated behavior unnecessary code and unsupported assumptions using independent evidence. Use when auditing an AI-generated change before approval. Do not use when performing ordinary general code review or a focused security assessment.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "eb68293b6470c507a9bbeceec38ce44d1fff9e733363652fc15e6d2094ca96dd",
+      "domain": "vibe-coding",
+      "path": "skills/vibe-coding/ai-generated-code-audit"
+    },
+    {
+      "name": "ai-test-integrity-review",
+      "pack": "ai-code-verification",
+      "description": "Audits test and CI changes accompanying AI-generated patches for weakened behavioral guarantees. Use when checking whether generated changes suppress failures or modify test oracles. Do not use when generating new test cases or diagnosing ordinary nondeterministic tests.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "b6f138c4917665a74fb6603fbdd0a0ca0283c60acb4cab987db50b1a33a4d77e",
+      "domain": "vibe-coding",
+      "path": "skills/vibe-coding/ai-test-integrity-review"
+    },
+    {
+      "name": "spec-implementation-conformance",
+      "pack": "ai-code-verification",
+      "description": "Reconciles delivered behavior against approved specification revisions and acceptance criteria. Use when checking whether a completed implementation conforms to its current spec. Do not use when writing a feature specification or deriving standalone QA test cases.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "711bcbe4bbc66aad68932a9d6177076e9b7c4d21e19380cd756c14086f834e37",
+      "domain": "vibe-coding",
+      "path": "skills/vibe-coding/spec-implementation-conformance"
+    },
+    {
+      "name": "change-verification-evidence",
+      "pack": "ai-code-verification",
+      "description": "Assembles revision-bound build test runtime and acceptance evidence for a development change. Use when documenting what was actually verified before handing off or reviewing code. Do not use when designing QA strategy or running production-readiness assessments.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "48ee06f19a7149d9a9740bf0e56d72d26226ae2fcf328e74de0b95b45b31628f",
+      "domain": "vibe-coding",
+      "path": "skills/vibe-coding/change-verification-evidence"
+    },
+    {
+      "name": "ai-assisted-pr-delivery",
+      "pack": "ai-code-verification",
+      "description": "Prepares scoped AI-assisted pull requests with verified diff provenance and current CI review status. Use when submitting completed AI-assisted changes for review. Do not use when conducting code review itself or designing CI pipelines.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "a54420e7bbf01a5684690e30aec989313d7967b379efbbd377566e2e27d650e4",
+      "domain": "vibe-coding",
+      "path": "skills/vibe-coding/ai-assisted-pr-delivery"
+    },
+    {
+      "name": "coding-agent-benchmarking",
+      "pack": "coding-agent-evaluation",
+      "description": "Benchmarks coding agents on isolated reproducible repository tasks and independent patch correctness. Use when comparing coding agents on real software development outcomes. Do not use when evaluating generic agent tool trajectories or measuring skill selection.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "10aeb9767ac012bba60365fedf8aed323458423db477c3979a80da0f0b35e365",
+      "domain": "vibe-coding",
+      "path": "skills/vibe-coding/coding-agent-benchmarking"
+    },
+    {
+      "name": "skill-routing-evaluation",
+      "pack": "coding-agent-evaluation",
+      "description": "Measures empirical skill activation precision recall and unnecessary loading across coding-agent fixtures. Use when testing real agent selection of skills against labeled positive and negative cases. Do not use when writing a skill package or structurally matching fixture coverage.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "e40886671be304ab0b7e8b87640bfc221c7165b1f4e0319a3f28b78349f0584b",
+      "domain": "vibe-coding",
+      "path": "skills/vibe-coding/skill-routing-evaluation"
+    },
+    {
+      "name": "ai-development-productivity",
+      "pack": "coding-agent-evaluation",
+      "description": "Measures AI-assisted development outcomes including effort quality rework and review cost with controlled comparisons. Use when assessing whether coding assistants improve development productivity in a team. Do not use when benchmarking autonomous patch correctness or optimizing inference token usage.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "0a3c6fed64e9851a52e92aba58e19b928126f10f55eddeef99e8a94ad96bdb8e",
+      "domain": "vibe-coding",
+      "path": "skills/vibe-coding/ai-development-productivity"
+    },
+    {
+      "name": "coding-agent-config-regression",
+      "pack": "coding-agent-evaluation",
+      "description": "Verifies changes to coding-agent instructions settings and permissions against a fixed behavioral contract. Use when testing configuration changes before adopting them across development workspaces. Do not use when authoring instructions or measuring general skill routing accuracy.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "4b435d3f1ead9c1441190a53c6710725093d4724523eff4c64542191257b47a4",
+      "domain": "vibe-coding",
+      "path": "skills/vibe-coding/coding-agent-config-regression"
     }
   ],
   "source_repository": "https://github.com/cosmic-realm/backend-engineering-agent-skills",
