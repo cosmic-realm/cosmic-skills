@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Cosmic behavioral routing case v1",
+  "type": "object",
+  "required": ["id","kind","split","prompt","focus","expected","provenance"],
+  "properties": {
+    "id": {"type":"string","pattern":"^[-a-z0-9]+$"},
+    "kind": {"enum":["positive","negative","ambiguous","no-skill","multi-skill","adversarial"]},
+    "split": {"enum":["development","held-out"]},
+    "prompt": {"type":"string","minLength":1,"maxLength":5000},
+    "focus": {"type":["string","null"]},
+    "expected": {
+      "type":"object","required":["mode","required","allowed","forbidden"],
+      "properties": {
+        "mode":{"enum":["required","exclusion","clarify","none"]},
+        "required":{"$ref":"#/$defs/skills"},
+        "allowed":{"$ref":"#/$defs/skills"},
+        "forbidden":{"$ref":"#/$defs/skills"}
+      }
+    },
+    "provenance":{"type":"object","required":["source","family","review_status"],"properties":{"source":{"type":"string"},"family":{"type":"string"},"review_status":{"enum":["synthetic-draft","reviewed"]}}}
+  },
+  "$defs":{"skills":{"type":"array","uniqueItems":true,"items":{"type":"string"}}}
+}

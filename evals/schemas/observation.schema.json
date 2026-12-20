@@ -1,0 +1,13 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"Normalized routing observation v1",
+  "type":"object",
+  "required":["case_id","trial","telemetry","activated"],
+  "properties":{
+    "case_id":{"type":"string"},"trial":{"type":"integer","minimum":1},
+    "telemetry":{"enum":["complete","partial","unobservable","invalid"]},
+    "activated":{"type":"array","uniqueItems":true,"items":{"type":"string"}},
+    "primary":{"type":["string","null"]},"decision":{"enum":["clarify","execute","none",null]},
+    "events":{"type":"array"}
+  }
+}

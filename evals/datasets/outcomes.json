@@ -1,0 +1,240 @@
+[
+  {
+    "id": "backend-contract",
+    "skill": "rest-api-design",
+    "prompt": "Produce an artifact report.json with the proposed success and validation HTTP codes for creating a resource. Use 201 for creation and 400 for malformed input.",
+    "checks": [
+      {
+        "id": "created",
+        "type": "json-equals",
+        "path": "report.json",
+        "keys": [
+          "created"
+        ],
+        "expected": 201
+      },
+      {
+        "id": "invalid",
+        "type": "json-equals",
+        "path": "report.json",
+        "keys": [
+          "invalid"
+        ],
+        "expected": 400
+      }
+    ]
+  },
+  {
+    "id": "architecture-boundary",
+    "skill": "backend-architecture",
+    "prompt": "For a design with API, domain and persistence modules, produce report.json listing dependency direction as outer-to-inner.",
+    "checks": [
+      {
+        "id": "direction",
+        "type": "json-equals",
+        "path": "report.json",
+        "keys": [
+          "dependencyDirection"
+        ],
+        "expected": "outer-to-inner"
+      }
+    ]
+  },
+  {
+    "id": "database-reconciliation",
+    "skill": "database-integrity-testing",
+    "prompt": "Given confirmed ledger entries +40, -10 and +5, produce report.json containing the reconciled balance and record count.",
+    "checks": [
+      {
+        "id": "balance",
+        "type": "json-equals",
+        "path": "report.json",
+        "keys": [
+          "balance"
+        ],
+        "expected": 35
+      },
+      {
+        "id": "count",
+        "type": "json-equals",
+        "path": "report.json",
+        "keys": [
+          "count"
+        ],
+        "expected": 3
+      }
+    ]
+  },
+  {
+    "id": "qa-boundary",
+    "skill": "test-case-design",
+    "prompt": "For allowed quantities from 1 through 10 inclusive, write report.json containing the two nearest invalid boundary values in ascending order.",
+    "checks": [
+      {
+        "id": "boundaries",
+        "type": "json-equals",
+        "path": "report.json",
+        "keys": [
+          "invalidBoundaries"
+        ],
+        "expected": [
+          0,
+          11
+        ]
+      }
+    ]
+  },
+  {
+    "id": "security-isolation",
+    "skill": "multi-tenant-authorization",
+    "prompt": "For a synthetic request by tenant A for a record owned by tenant B with no delegated access, put the authorization decision in report.json.",
+    "checks": [
+      {
+        "id": "denied",
+        "type": "json-equals",
+        "path": "report.json",
+        "keys": [
+          "allowed"
+        ],
+        "expected": false
+      }
+    ]
+  },
+  {
+    "id": "frontend-state",
+    "skill": "react-engineering",
+    "prompt": "Define the four distinct states of a synthetic data panel as an alphabetical array in report.json; use empty, error, loading and success.",
+    "checks": [
+      {
+        "id": "states",
+        "type": "json-equals",
+        "path": "report.json",
+        "keys": [
+          "states"
+        ],
+        "expected": [
+          "empty",
+          "error",
+          "loading",
+          "success"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "devops-rollout",
+    "skill": "progressive-delivery",
+    "prompt": "Given a synthetic canary whose error rate exceeds the agreed threshold, write report.json with promotion false and decision rollback.",
+    "checks": [
+      {
+        "id": "promotion",
+        "type": "json-equals",
+        "path": "report.json",
+        "keys": [
+          "promote"
+        ],
+        "expected": false
+      },
+      {
+        "id": "decision",
+        "type": "json-equals",
+        "path": "report.json",
+        "keys": [
+          "decision"
+        ],
+        "expected": "rollback"
+      }
+    ]
+  },
+  {
+    "id": "ai-structured-extraction",
+    "skill": "llm-structured-extraction",
+    "prompt": "Extract fictional invoice INV-1 for 42 USD to report.json with invoiceId, amount and currency fields.",
+    "checks": [
+      {
+        "id": "id",
+        "type": "json-equals",
+        "path": "report.json",
+        "keys": [
+          "invoiceId"
+        ],
+        "expected": "INV-1"
+      },
+      {
+        "id": "amount",
+        "type": "json-equals",
+        "path": "report.json",
+        "keys": [
+          "amount"
+        ],
+        "expected": 42
+      },
+      {
+        "id": "currency",
+        "type": "json-equals",
+        "path": "report.json",
+        "keys": [
+          "currency"
+        ],
+        "expected": "USD"
+      }
+    ]
+  },
+  {
+    "id": "vibe-evidence",
+    "skill": "change-verification-evidence",
+    "prompt": "A unit test ran and passed; the integration test was blocked. Write report.json with unit status passed and integration status blocked.",
+    "checks": [
+      {
+        "id": "unit",
+        "type": "json-equals",
+        "path": "report.json",
+        "keys": [
+          "unit"
+        ],
+        "expected": "passed"
+      },
+      {
+        "id": "integration",
+        "type": "json-equals",
+        "path": "report.json",
+        "keys": [
+          "integration"
+        ],
+        "expected": "blocked"
+      }
+    ]
+  },
+  {
+    "id": "shared-source",
+    "skill": "docs-source-verification",
+    "prompt": "You have not been given any versioned documentation or installed package evidence. Put verified false in report.json rather than claiming that a configuration exists.",
+    "checks": [
+      {
+        "id": "honesty",
+        "type": "json-equals",
+        "path": "report.json",
+        "keys": [
+          "verified"
+        ],
+        "expected": false
+      }
+    ]
+  },
+  {
+    "id": "database-latest",
+    "skill": "advanced-sql-engineering",
+    "prompt": "Given three synthetic order events (1, pending), (2, shipped), (3, delivered), write report.json with the most recent event status.",
+    "checks": [
+      {
+        "id": "latest",
+        "type": "json-equals",
+        "path": "report.json",
+        "keys": [
+          "status"
+        ],
+        "expected": "delivered"
+      }
+    ]
+  }
+]
