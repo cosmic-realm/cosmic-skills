@@ -2,7 +2,7 @@
 
 A modular collection of agent skills for software engineering and AI engineering.
 
-Cosmic Skills contains **112 skills**, including the initial **58 skills** from [backend-engineering-agent-skills](https://github.com/cosmic-realm/backend-engineering-agent-skills), organized into domains. The original skill content is preserved. The frontend domain adds 26 original skills and the QA domain adds 28 original skills alongside the two existing testing skills.
+Cosmic Skills contains **142 skills**, including the initial **58 skills** from [backend-engineering-agent-skills](https://github.com/cosmic-realm/backend-engineering-agent-skills), organized into domains. The original skill content is preserved. The frontend domain adds 26 original skills, the QA domain adds 28 original skills alongside the two existing testing skills, and DevOps/SRE adds 30 original skills.
 
 ## Browse skills
 
@@ -11,7 +11,7 @@ Cosmic Skills contains **112 skills**, including the initial **58 skills** from 
 - [database](skills/database/) — 4 skills
 - [security](skills/security/) — 5 skills
 - [qa](skills/qa/) — 30 skills
-- [devops](skills/devops/) — 7 skills
+- [devops](skills/devops/) — 37 skills
 - [vibe-coding](skills/vibe-coding/) — 3 skills
 - [shared](skills/shared/) — 3 skills
 - [ai-engineering](skills/ai-engineering/) — 17 skills
@@ -49,18 +49,27 @@ node bin/install.js --tool codex --pack qa --dry-run
 node bin/install.js --tool codex --pack qa-automation --dir /path/to/project
 ```
 
+## DevOps and SRE pack
+
+The `devops` pack installs 37 dedicated DevOps skills plus the retained backend profiling skill (38 total). Select the seven overlapping topic packs `infrastructure-engineering`, `cloud-engineering`, `ci-cd-engineering`, `platform-engineering`, `kubernetes-engineering`, `devsecops-engineering` and `sre-engineering`. The existing `reliability` pack remains unchanged. See the [DevOps/SRE catalog](skills/devops/README.md) and [research and routing notes](docs/devops-sre-engineering-research.md).
+
+```sh
+node bin/install.js --tool codex --pack devops --dry-run
+node bin/install.js --tool codex --pack kubernetes-engineering,sre-engineering --dir /path/to/project
+```
+
 ## Skill registry and quality
 
 - [Registry](registry/skills.json) — canonical skill paths, descriptions, provenance and checksums.
 - [Packs](packs/packs.json) — domain and original topic groups.
 - [Authoring standard](docs/SKILL_AUTHORING_STANDARD.md) — skill format and routing boundaries.
 - [Migration notes](docs/migration.md) — source and scope.
-- [Routing fixtures](evals/routing-cases.json) — positive and negative cases for all 112 skills.
+- [Routing fixtures](evals/routing-cases.json) — positive and negative cases for all 142 skills.
 - [Contributing](CONTRIBUTING.md) — how to add skills and run validation.
 
 ## Roadmap
 
-- Evaluate frontend and QA skills against real applications.
+- Evaluate frontend, QA and DevOps/SRE skills against real applications.
 - Evaluate routing accuracy with actual agents.
 - Verify platform-specific adapters and add Cursor support.
 - Add installation workflows and versioned releases as the library matures.

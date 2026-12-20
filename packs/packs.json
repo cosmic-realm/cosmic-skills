@@ -60,6 +60,18 @@
     "rate-limiting-quotas",
     "subscription-entitlements"
   ],
+  "ci-cd-engineering": [
+    "ci-cd-pipeline-engineering",
+    "artifact-registry-management",
+    "gitops-delivery",
+    "progressive-delivery"
+  ],
+  "cloud-engineering": [
+    "cloud-infrastructure-architecture",
+    "terraform-opentofu",
+    "cloud-cost-optimization",
+    "cloud-identity-access-management"
+  ],
   "core": [
     "debugging-root-cause",
     "code-review",
@@ -79,7 +91,43 @@
     "kubernetes-operations",
     "backend-performance-profiling",
     "chaos-engineering",
-    "sre-incident-response"
+    "sre-incident-response",
+    "linux-operations",
+    "shell-automation",
+    "networking-dns-tls",
+    "cloud-infrastructure-architecture",
+    "terraform-opentofu",
+    "configuration-management-ansible",
+    "cloud-cost-optimization",
+    "ci-cd-pipeline-engineering",
+    "artifact-registry-management",
+    "helm-packaging",
+    "gitops-delivery",
+    "progressive-delivery",
+    "platform-engineering",
+    "kubernetes-scaling-scheduling",
+    "kubernetes-networking",
+    "kubernetes-storage",
+    "kubernetes-cluster-lifecycle",
+    "kubernetes-security",
+    "cloud-identity-access-management",
+    "infrastructure-secrets-management",
+    "software-supply-chain-security",
+    "infrastructure-policy-as-code",
+    "sre-slo-error-budgets",
+    "prometheus-grafana-monitoring",
+    "centralized-logging",
+    "observability-platform-engineering",
+    "alerting-oncall-engineering",
+    "sre-capacity-planning",
+    "disaster-recovery-engineering",
+    "sre-toil-automation"
+  ],
+  "devsecops-engineering": [
+    "cloud-identity-access-management",
+    "infrastructure-secrets-management",
+    "software-supply-chain-security",
+    "infrastructure-policy-as-code"
   ],
   "dsa": [
     "dsa-java"
@@ -144,8 +192,28 @@
     "frontend-design",
     "design-system-engineering"
   ],
+  "infrastructure-engineering": [
+    "linux-operations",
+    "shell-automation",
+    "networking-dns-tls",
+    "cloud-infrastructure-architecture",
+    "terraform-opentofu",
+    "configuration-management-ansible"
+  ],
   "java": [
     "java-engineering"
+  ],
+  "kubernetes-engineering": [
+    "kubernetes-scaling-scheduling",
+    "kubernetes-networking",
+    "kubernetes-storage",
+    "kubernetes-cluster-lifecycle",
+    "kubernetes-security"
+  ],
+  "platform-engineering": [
+    "helm-packaging",
+    "gitops-delivery",
+    "platform-engineering"
   ],
   "qa": [
     "testing-testcontainers",
@@ -247,6 +315,16 @@
     "event-driven-backend",
     "api-contracts-openapi",
     "background-jobs-scheduling"
+  ],
+  "sre-engineering": [
+    "sre-slo-error-budgets",
+    "prometheus-grafana-monitoring",
+    "centralized-logging",
+    "observability-platform-engineering",
+    "alerting-oncall-engineering",
+    "sre-capacity-planning",
+    "disaster-recovery-engineering",
+    "sre-toil-automation"
   ],
   "testing": [
     "testing-testcontainers",

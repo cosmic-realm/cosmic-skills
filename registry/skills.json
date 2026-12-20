@@ -1121,6 +1121,306 @@
       "sha256": "d66e5c53f8ee636f64d7f09bea0b85ef3394b0339d48d95cb252e3cc5430b9ed",
       "domain": "qa",
       "path": "skills/qa/ai-assisted-testing"
+    },
+    {
+      "name": "linux-operations",
+      "pack": "infrastructure-engineering",
+      "description": "Diagnoses Linux service, process, filesystem and resource failures with read-only host evidence. Use when a Linux host or systemd service is unhealthy. Do not use when the fault is isolated to application code or cluster scheduling.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "37555033c900a6f9902a09f3191ad992deff54b612a1f61dac2d796081739059",
+      "domain": "devops",
+      "path": "skills/devops/linux-operations"
+    },
+    {
+      "name": "shell-automation",
+      "pack": "infrastructure-engineering",
+      "description": "Develops portable, input-validated, idempotent shell automation with explicit failure handling. Use when creating or reviewing Bash or POSIX operational scripts. Do not use when diagnosing a host service or authoring infrastructure modules.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "17e64618fb5694c9845579afb96fd84ec38545bb808b2520c5b3b061ca00653e",
+      "domain": "devops",
+      "path": "skills/devops/shell-automation"
+    },
+    {
+      "name": "networking-dns-tls",
+      "pack": "infrastructure-engineering",
+      "description": "Diagnoses host and cloud connectivity across routing, DNS, transport, TLS, reverse proxies and load balancers. Use when a service endpoint cannot be resolved or reached or has certificate errors. Do not use when the problem is Kubernetes-specific service routing or browser CORS.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "ccc52f192f687e6e58371db548a42f5061d760d3d77ec2db1b8bd5a94f36e753",
+      "domain": "devops",
+      "path": "skills/devops/networking-dns-tls"
+    },
+    {
+      "name": "cloud-infrastructure-architecture",
+      "pack": "infrastructure-engineering",
+      "description": "Designs cloud workload topology, managed services, network isolation, availability and operational tradeoffs. Use when choosing a cloud infrastructure design for an application. Do not use when writing a specific IaC module or optimizing an existing cost report.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "0f264695700cfbf1b242b28ab502f7f56be9b1321479b515d3b95faa2f265a28",
+      "domain": "devops",
+      "path": "skills/devops/cloud-infrastructure-architecture"
+    },
+    {
+      "name": "terraform-opentofu",
+      "pack": "infrastructure-engineering",
+      "description": "Builds and reviews declarative infrastructure modules, state handling, drift and safe execution plans. Use when authoring or changing Terraform or OpenTofu configuration. Do not use when designing cloud architecture or configuring server software.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "6faea64358e39d6856f07388cc40402e12513d1dc8176a4931b27f5196fdfbca",
+      "domain": "devops",
+      "path": "skills/devops/terraform-opentofu"
+    },
+    {
+      "name": "configuration-management-ansible",
+      "pack": "infrastructure-engineering",
+      "description": "Creates idempotent host configuration playbooks, roles, inventories and controlled rollout validation. Use when configuring fleets of existing servers with Ansible. Do not use when provisioning cloud infrastructure or debugging a single service.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "e12cddc1cbd2fc6c877dd36ab3d9d0c1c8ca8492cba34381a274e7a99f8c5dd0",
+      "domain": "devops",
+      "path": "skills/devops/configuration-management-ansible"
+    },
+    {
+      "name": "cloud-cost-optimization",
+      "pack": "cloud-engineering",
+      "description": "Analyzes cloud resource cost allocation, utilization, unit economics and rightsizing opportunities. Use when optimizing existing cloud spend using usage and billing evidence. Do not use when choosing infrastructure topology or forecasting capacity for reliability.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "e59762409e817062aec498c328c2a8c54888c1ea79b5684462617d66a89eb339",
+      "domain": "devops",
+      "path": "skills/devops/cloud-cost-optimization"
+    },
+    {
+      "name": "ci-cd-pipeline-engineering",
+      "pack": "ci-cd-engineering",
+      "description": "Designs platform-neutral build, test, artifact promotion and deploy pipeline architecture with secure execution boundaries. Use when designing a multi-stage delivery system across environments or CI platforms. Do not use when writing GitHub Actions-specific workflows or defining QA thresholds.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "19508252198c2b0d1d3d7e095ea391996d0c8411b7ed35496265b69e739eaa6e",
+      "domain": "devops",
+      "path": "skills/devops/ci-cd-pipeline-engineering"
+    },
+    {
+      "name": "artifact-registry-management",
+      "pack": "ci-cd-engineering",
+      "description": "Manages immutable artifact identities, registry permissions, promotion and retention for container and package artifacts. Use when designing or maintaining artifact repositories and lifecycle policy. Do not use when authoring Dockerfiles or verifying provenance policy.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "d38b38bb9f62bb5fb83e78c2ecd2ab78d02ad03f8b82240ce151ec9dcd57508c",
+      "domain": "devops",
+      "path": "skills/devops/artifact-registry-management"
+    },
+    {
+      "name": "helm-packaging",
+      "pack": "platform-engineering",
+      "description": "Authors versioned Helm charts and environment values with render, upgrade and rollback validation. Use when packaging Kubernetes manifests as a reusable Helm chart. Do not use when direct workload troubleshooting or GitOps controller reconciliation.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "eced2959d2ca6e861ac3ceec959b8c9b3ad5add2ff8f05334ca5c45adde06740",
+      "domain": "devops",
+      "path": "skills/devops/helm-packaging"
+    },
+    {
+      "name": "gitops-delivery",
+      "pack": "ci-cd-engineering",
+      "description": "Configures declarative GitOps reconciliation, environment promotion, drift handling and controller access for Kubernetes. Use when implementing Argo CD or Flux desired-state delivery. Do not use when creating Helm chart templates or progressive rollout analysis.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "b2f283479a387179840dc361bb894913a249d8e482d301280a3376ccdf59a0df",
+      "domain": "devops",
+      "path": "skills/devops/gitops-delivery"
+    },
+    {
+      "name": "progressive-delivery",
+      "pack": "ci-cd-engineering",
+      "description": "Designs canary and blue-green rollout strategies with traffic exposure, metric gates and abort policies. Use when defining or validating a staged production release strategy. Do not use when writing a build pipeline or ordinary deployment manifest.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "150fd5aa78cf8439e5fd323784ac2c4abe7743dc2babe11468c683ee745c8a1a",
+      "domain": "devops",
+      "path": "skills/devops/progressive-delivery"
+    },
+    {
+      "name": "platform-engineering",
+      "pack": "platform-engineering",
+      "description": "Designs internal developer platforms, service catalogs, golden paths and governed self-service infrastructure. Use when building reusable developer capabilities across teams. Do not use when configuring a single application pipeline or cluster.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "1cb899f6316feac9062b26c34d2d506dd10944ec353882080c2ccf623129e2bd",
+      "domain": "devops",
+      "path": "skills/devops/platform-engineering"
+    },
+    {
+      "name": "kubernetes-scaling-scheduling",
+      "pack": "kubernetes-engineering",
+      "description": "Diagnoses and configures Kubernetes resource sizing, autoscaling, placement and disruption constraints. Use when workloads are pending, evicted, underprovisioned or need autoscaling. Do not use when forecasting overall service demand or debugging network routing.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "4c7bfcd7161a189d0a5117d3e6eb092f59b02bd75ce874598457c3872cb8fae8",
+      "domain": "devops",
+      "path": "skills/devops/kubernetes-scaling-scheduling"
+    },
+    {
+      "name": "kubernetes-networking",
+      "pack": "kubernetes-engineering",
+      "description": "Diagnoses Kubernetes service discovery, CNI connectivity, ingress and Gateway API routing with network policy boundaries. Use when a Kubernetes workload has a DNS, routing, service exposure or policy failure. Do not use when the fault is general host TLS or ordinary workload deployment.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "b8ef45bdf82dfcb9f55aefb5ec8a72a672f1657b9e799a89fdcb04695a0073e1",
+      "domain": "devops",
+      "path": "skills/devops/kubernetes-networking"
+    },
+    {
+      "name": "kubernetes-storage",
+      "pack": "kubernetes-engineering",
+      "description": "Designs and troubleshoots persistent volume claims, CSI storage, StatefulSet data lifecycle and snapshot recovery. Use when a Kubernetes workload needs durable storage or has volume attach, mount or capacity issues. Do not use when designing application database schema or organization-wide recovery strategy.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "be16a30593827b14e6e7be5e277e01bec9129e7d713088a373dc67ae8668be82",
+      "domain": "devops",
+      "path": "skills/devops/kubernetes-storage"
+    },
+    {
+      "name": "kubernetes-cluster-lifecycle",
+      "pack": "kubernetes-engineering",
+      "description": "Plans Kubernetes control-plane and node-pool maintenance, version upgrades and recovery with provider constraints. Use when creating or upgrading a cluster or maintaining nodes and shared add-ons. Do not use when deploying a single workload or tuning its autoscaling.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "4c673c65d073b556bcadbfdee45891f359a0aef95450a3f088833efa94ac3a53",
+      "domain": "devops",
+      "path": "skills/devops/kubernetes-cluster-lifecycle"
+    },
+    {
+      "name": "kubernetes-security",
+      "pack": "kubernetes-engineering",
+      "description": "Hardens Kubernetes workload and control-plane access using RBAC, Pod Security Standards, admission and isolation. Use when reviewing Kubernetes permissions, workload identities or runtime security controls. Do not use when designing cloud IAM or writing general infrastructure policy tests.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "a2634164f7d697871104501d1f1cf3d99d76f51705c3c833b25f5321208c033c",
+      "domain": "devops",
+      "path": "skills/devops/kubernetes-security"
+    },
+    {
+      "name": "cloud-identity-access-management",
+      "pack": "devsecops-engineering",
+      "description": "Designs and reviews cloud role, workload federation, temporary credential and least-privilege access boundaries. Use when configuring or auditing cloud identities and resource permissions. Do not use when implementing application login or Kubernetes-only RBAC.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "5adb6af86393177f9552b2c3fc8215b3be8fd04e049ee43d616b29d781255478",
+      "domain": "devops",
+      "path": "skills/devops/cloud-identity-access-management"
+    },
+    {
+      "name": "infrastructure-secrets-management",
+      "pack": "devsecops-engineering",
+      "description": "Designs secret storage, delivery, rotation, revocation and audit for infrastructure and deployment identities. Use when integrating a secret manager or rotating workload credentials. Do not use when implementing application authorization or managing cloud permission policies.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "9fb1fe673194de763ce32720648eed86c85894e25c66a95aaf81f0ebb57d2d98",
+      "domain": "devops",
+      "path": "skills/devops/infrastructure-secrets-management"
+    },
+    {
+      "name": "software-supply-chain-security",
+      "pack": "devsecops-engineering",
+      "description": "Secures ordinary software builds and artifact admission with SBOMs, provenance, signing and verification policies. Use when reviewing build integrity or implementing artifact admission gates. Do not use when evaluating AI model provenance or managing registry retention.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "f68a5ddb98ca6e78b0d79d32ec301cac77f5dfe1105c1f411b3bd1fe1bce18c4",
+      "domain": "devops",
+      "path": "skills/devops/software-supply-chain-security"
+    },
+    {
+      "name": "infrastructure-policy-as-code",
+      "pack": "devsecops-engineering",
+      "description": "Implements versioned infrastructure guardrails and allow/deny evaluation with tested exception handling. Use when writing reusable policies for IaC or deployment configuration. Do not use when hardening a single Kubernetes workload or defining QA test gates.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "8a7cff4a7571dbaa163878b7b719a87f2b2d2bae20458d7e195a15caf76c5dfb",
+      "domain": "devops",
+      "path": "skills/devops/infrastructure-policy-as-code"
+    },
+    {
+      "name": "sre-slo-error-budgets",
+      "pack": "sre-engineering",
+      "description": "Defines customer-facing SLIs, service objectives, measurement windows and error-budget policies. Use when establishing or reviewing reliability targets and budget consumption. Do not use when implementing monitoring dashboards or responding to an active outage.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "b6a7f8dcb97da899e61d7f8a8632f939c5f9a9719a58e26a576b055399fa4423",
+      "domain": "devops",
+      "path": "skills/devops/sre-slo-error-budgets"
+    },
+    {
+      "name": "prometheus-grafana-monitoring",
+      "pack": "sre-engineering",
+      "description": "Builds and validates infrastructure and service metrics, PromQL rules and operational dashboards. Use when creating Prometheus scraping, query or Grafana monitoring configuration. Do not use when instrumenting application traces or defining on-call alert routing.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "64821bfc8c9f331c2124e52da9f3b03008cdfcfaa7359953d40d87abe986a69f",
+      "domain": "devops",
+      "path": "skills/devops/prometheus-grafana-monitoring"
+    },
+    {
+      "name": "centralized-logging",
+      "pack": "sre-engineering",
+      "description": "Designs centralized log capture, parsing, enrichment, search, access and retention for operational evidence. Use when configuring Loki, OpenSearch or log shipping infrastructure. Do not use when adding application log statements or tracing instrumentation.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "a75b2af9421b362bc20f3d6ccf674e881e9d1cdfe7134639645f85ed72164070",
+      "domain": "devops",
+      "path": "skills/devops/centralized-logging"
+    },
+    {
+      "name": "observability-platform-engineering",
+      "pack": "sre-engineering",
+      "description": "Designs OpenTelemetry Collector topology and resilient telemetry pipelines with processing, sampling and export controls. Use when deploying or troubleshooting shared collectors or telemetry transport. Do not use when instrumenting application code or building specific dashboards.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "f49d57d2d9d11b728e833b9f554b1e30880ad4d5daf0bfa09064d0e750b646e5",
+      "domain": "devops",
+      "path": "skills/devops/observability-platform-engineering"
+    },
+    {
+      "name": "alerting-oncall-engineering",
+      "pack": "sre-engineering",
+      "description": "Designs actionable alert rules, routing, deduplication, escalation and runbook ownership. Use when configuring on-call notifications or reducing alert fatigue. Do not use when defining service reliability objectives or coordinating an active incident.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "038dc0157256d47a65e6b137cb251350cfb150ccfd84bdc65ea995e439bae274",
+      "domain": "devops",
+      "path": "skills/devops/alerting-oncall-engineering"
+    },
+    {
+      "name": "sre-capacity-planning",
+      "pack": "sre-engineering",
+      "description": "Estimates service capacity, demand growth, saturation and headroom against reliability objectives. Use when planning production resource capacity or forecasting demand and bottlenecks. Do not use when running a load test or configuring a Kubernetes HPA.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "69938ac505bf450b97e4432ebb8e4c4786c74b5e739b96c537b3d12c4aa73adb",
+      "domain": "devops",
+      "path": "skills/devops/sre-capacity-planning"
+    },
+    {
+      "name": "disaster-recovery-engineering",
+      "pack": "sre-engineering",
+      "description": "Plans and verifies backups, restore, failover and failback against business RTO and RPO objectives. Use when designing or rehearsing recovery from data loss or regional failure. Do not use when mitigating an active incident or injecting faults for a resilience hypothesis.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "3a34f6ce9f99b7d4b08adcddf3d6499bc307a384cdd69433a96265c1ad9c3597",
+      "domain": "devops",
+      "path": "skills/devops/disaster-recovery-engineering"
+    },
+    {
+      "name": "sre-toil-automation",
+      "pack": "sre-engineering",
+      "description": "Identifies repetitive operational work and designs safe, auditable remediation automation with outcome measurement. Use when reducing recurring manual operations or automating a known recovery runbook. Do not use when responding to an active incident or writing a standalone shell script.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "c744b456ca2ee855258fdc5684ce42dd26d86da5c43d7d031c9535b4543b7256",
+      "domain": "devops",
+      "path": "skills/devops/sre-toil-automation"
     }
   ],
   "source_repository": "https://github.com/cosmic-realm/backend-engineering-agent-skills",

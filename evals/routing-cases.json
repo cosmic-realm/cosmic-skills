@@ -1174,6 +1174,336 @@
         "Measure tool trajectories and final outcomes for an autonomous agent.",
         "Score retrieval relevance and grounded answers on labeled questions."
       ]
+    },
+    {
+      "skill": "linux-operations",
+      "positive": [
+        "Investigate why the Spring Boot systemd unit restarts on a Linux VM.",
+        "Determine why disk pressure is causing host services to fail."
+      ],
+      "negative": [
+        "Write a portable backup shell script.",
+        "Find a Java heap retention bug."
+      ]
+    },
+    {
+      "skill": "shell-automation",
+      "positive": [
+        "Write a safe script that rotates application-owned archives under a specified directory.",
+        "Make an operations script rerunnable without duplicating setup."
+      ],
+      "negative": [
+        "Troubleshoot a failing systemd service.",
+        "Provision cloud networking with Terraform."
+      ]
+    },
+    {
+      "skill": "networking-dns-tls",
+      "positive": [
+        "Diagnose intermittent TLS failures between an API gateway and a service.",
+        "Identify whether a failing private endpoint is DNS, routing, firewall or listener related."
+      ],
+      "negative": [
+        "Debug CoreDNS and pod NetworkPolicy.",
+        "Fix frontend cross-origin request handling."
+      ]
+    },
+    {
+      "skill": "cloud-infrastructure-architecture",
+      "positive": [
+        "Design a multi-zone cloud topology for React, Spring Boot and a managed database.",
+        "Choose between managed containers and Kubernetes for a tenant-aware SaaS workload."
+      ],
+      "negative": [
+        "Implement the approved topology in Terraform.",
+        "Reduce idle cloud resources based on billing evidence."
+      ]
+    },
+    {
+      "skill": "terraform-opentofu",
+      "positive": [
+        "Create a reusable private-network module with an isolated remote state backend.",
+        "Review a plan that replaces a managed database unexpectedly."
+      ],
+      "negative": [
+        "Choose the cloud network topology from requirements.",
+        "Configure packages on an existing VM using Ansible."
+      ]
+    },
+    {
+      "skill": "configuration-management-ansible",
+      "positive": [
+        "Build a role that installs and configures a reverse proxy across staging hosts.",
+        "Check whether a package and service playbook is idempotent."
+      ],
+      "negative": [
+        "Create a VPC and managed database.",
+        "Investigate a single failed systemd unit."
+      ]
+    },
+    {
+      "skill": "cloud-cost-optimization",
+      "positive": [
+        "Attribute monthly cloud spend to SaaS environments and propose savings without violating SLOs.",
+        "Find idle non-production resources and quantify a cleanup proposal."
+      ],
+      "negative": [
+        "Choose an initial cloud architecture.",
+        "Forecast throughput headroom for a seasonal peak."
+      ]
+    },
+    {
+      "skill": "ci-cd-pipeline-engineering",
+      "positive": [
+        "Design a repeatable Jenkins or GitLab delivery pipeline from commit to production.",
+        "Migrate a monolithic build pipeline to reusable stages and immutable artifact promotion."
+      ],
+      "negative": [
+        "Write a GitHub Actions workflow for Maven tests.",
+        "Decide which QA checks block release."
+      ]
+    },
+    {
+      "skill": "artifact-registry-management",
+      "positive": [
+        "Design registry retention and promotion for versioned container images.",
+        "Audit which digest is deployed and protect it from garbage collection."
+      ],
+      "negative": [
+        "Create a multi-stage Dockerfile.",
+        "Verify a build attestation and SBOM policy."
+      ]
+    },
+    {
+      "skill": "helm-packaging",
+      "positive": [
+        "Package a Spring Boot API as a reusable Helm chart with environment-specific values.",
+        "Review a chart upgrade that changes a StatefulSet or CRD."
+      ],
+      "negative": [
+        "Debug a pod readiness failure.",
+        "Resolve Argo CD drift."
+      ]
+    },
+    {
+      "skill": "gitops-delivery",
+      "positive": [
+        "Configure a staging GitOps application and reviewed promotion to production.",
+        "Investigate an out-of-sync Argo CD application without overwriting live state blindly."
+      ],
+      "negative": [
+        "Author Helm chart templates.",
+        "Define canary metric thresholds and traffic weights."
+      ]
+    },
+    {
+      "skill": "progressive-delivery",
+      "positive": [
+        "Define a canary release for an API with latency and error-rate gates.",
+        "Plan blue-green cutover with schema compatibility and rollback."
+      ],
+      "negative": [
+        "Create reusable CI build stages.",
+        "Deploy ordinary Kubernetes workloads."
+      ]
+    },
+    {
+      "skill": "platform-engineering",
+      "positive": [
+        "Design a self-service Spring Boot service template with ownership and deployment defaults.",
+        "Define a platform API and measure adoption and developer friction."
+      ],
+      "negative": [
+        "Create build stages for one repository.",
+        "Upgrade the Kubernetes control plane."
+      ]
+    },
+    {
+      "skill": "kubernetes-scaling-scheduling",
+      "positive": [
+        "Investigate pods pending after a node pool scales down.",
+        "Tune HPA targets and resource requests for a latency-sensitive API."
+      ],
+      "negative": [
+        "Forecast seasonal service demand across systems.",
+        "Debug a pod-to-service DNS failure."
+      ]
+    },
+    {
+      "skill": "kubernetes-networking",
+      "positive": [
+        "Trace why a service in one namespace cannot reach another namespace service.",
+        "Design Gateway API routing and namespace network isolation for two SaaS services."
+      ],
+      "negative": [
+        "Debug a VM certificate chain.",
+        "Fix deployment readiness probes."
+      ]
+    },
+    {
+      "skill": "kubernetes-storage",
+      "positive": [
+        "Diagnose a Pending PVC after changing a StorageClass.",
+        "Plan a StatefulSet volume expansion and verified snapshot restore."
+      ],
+      "negative": [
+        "Design a relational schema.",
+        "Plan disaster recovery for all services."
+      ]
+    },
+    {
+      "skill": "kubernetes-cluster-lifecycle",
+      "positive": [
+        "Plan an EKS cluster upgrade including add-on compatibility and node rotation.",
+        "Prepare a maintenance plan for a self-managed cluster with tested etcd recovery."
+      ],
+      "negative": [
+        "Deploy one Java API to an existing cluster.",
+        "Tune a workload HPA."
+      ]
+    },
+    {
+      "skill": "kubernetes-security",
+      "positive": [
+        "Audit namespace RBAC and restrict a deployment service account.",
+        "Implement workload Pod Security Standards and verify violation handling."
+      ],
+      "negative": [
+        "Design cloud account role federation.",
+        "Write reusable Rego rules for Terraform configuration."
+      ]
+    },
+    {
+      "skill": "cloud-identity-access-management",
+      "positive": [
+        "Design OIDC-based CI access to a cloud deployment role without static secrets.",
+        "Review excessive permissions of a cloud workload identity."
+      ],
+      "negative": [
+        "Implement SaaS user SSO login.",
+        "Restrict Kubernetes namespace RBAC."
+      ]
+    },
+    {
+      "skill": "infrastructure-secrets-management",
+      "positive": [
+        "Design short-lived database credentials for a Spring Boot workload using Vault.",
+        "Plan Kubernetes secret rotation without printing secret values."
+      ],
+      "negative": [
+        "Review application endpoint authorization.",
+        "Design cloud deployment role permissions."
+      ]
+    },
+    {
+      "skill": "software-supply-chain-security",
+      "positive": [
+        "Require trusted build provenance and signed container digests before deployment.",
+        "Add SBOM and vulnerability review to a Java build release."
+      ],
+      "negative": [
+        "Review provenance of a downloadable model or agent plugin.",
+        "Set retention rules for a package registry."
+      ]
+    },
+    {
+      "skill": "infrastructure-policy-as-code",
+      "positive": [
+        "Write Conftest policies that reject public storage and missing environment tags.",
+        "Design a Kyverno or OPA policy rollout with audit mode and expiring exceptions."
+      ],
+      "negative": [
+        "Harden a specific pod service account and security context.",
+        "Define PR regression test thresholds."
+      ]
+    },
+    {
+      "skill": "sre-slo-error-budgets",
+      "positive": [
+        "Define a request-based availability SLO for a tenant-facing API.",
+        "Create an error-budget policy for a release team."
+      ],
+      "negative": [
+        "Create a Grafana resource metrics dashboard.",
+        "Coordinate an active outage."
+      ]
+    },
+    {
+      "skill": "prometheus-grafana-monitoring",
+      "positive": [
+        "Create a dashboard for request latency, error rate, saturation and node health.",
+        "Diagnose why a recording rule gives misleading rates after a restart."
+      ],
+      "negative": [
+        "Instrument Spring Boot application traces.",
+        "Define escalation and paging policy."
+      ]
+    },
+    {
+      "skill": "centralized-logging",
+      "positive": [
+        "Design Fluent Bit collection and Loki retention for multi-tenant application logs.",
+        "Troubleshoot duplicate or missing logs after changing a shipping configuration."
+      ],
+      "negative": [
+        "Add structured log statements and trace IDs to Java code.",
+        "Design a general-purpose telemetry collector pipeline."
+      ]
+    },
+    {
+      "skill": "observability-platform-engineering",
+      "positive": [
+        "Design agent and gateway OpenTelemetry collectors with bounded queues and retries.",
+        "Investigate dropped spans when the telemetry backend is temporarily unavailable."
+      ],
+      "negative": [
+        "Add tracing to Spring Boot HTTP handlers.",
+        "Create PromQL monitoring dashboards."
+      ]
+    },
+    {
+      "skill": "alerting-oncall-engineering",
+      "positive": [
+        "Reduce duplicate pages while preserving actionable user-impact alerts.",
+        "Configure an Alertmanager routing policy with tested escalation and runbook links."
+      ],
+      "negative": [
+        "Set the availability SLO target.",
+        "Lead active incident mitigation."
+      ]
+    },
+    {
+      "skill": "sre-capacity-planning",
+      "positive": [
+        "Forecast resource headroom for a SaaS seasonal traffic spike.",
+        "Estimate database and worker capacity from observed throughput and queue latency."
+      ],
+      "negative": [
+        "Execute a k6 stress test.",
+        "Configure an HPA for an existing workload."
+      ]
+    },
+    {
+      "skill": "disaster-recovery-engineering",
+      "positive": [
+        "Design and rehearse database and object-store recovery for a tenant-aware SaaS system.",
+        "Compare backup-and-restore with warm standby against agreed recovery targets."
+      ],
+      "negative": [
+        "Coordinate immediate outage containment.",
+        "Inject a controlled dependency fault to test resilience."
+      ]
+    },
+    {
+      "skill": "sre-toil-automation",
+      "positive": [
+        "Automate recurring queue cleanup with dry-run, scope limits and approval gates.",
+        "Prioritize manual operations and track time saved by automating approved runbooks."
+      ],
+      "negative": [
+        "Coordinate an active outage.",
+        "Implement a standalone portable shell utility."
+      ]
     }
   ]
 }
