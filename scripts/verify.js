@@ -2,16 +2,13 @@
 'use strict';
 const fs=require('node:fs');
 const path=require('node:path');
-const crypto=require('node:crypto');
+const { hashDir }=require('../bin/integrity');
+const { parseFrontmatter }=require('./frontmatter');
 const ROOT=path.resolve(__dirname,'..');
 const file=path.join(ROOT,'registry','skills.json');
 const data=JSON.parse(fs.readFileSync(file,'utf8'));
 const update=process.argv.includes('--update');
 const errors=[];
-function hashDir(dir) {
- const files=[]; function walk(d) { for(const e of fs.readdirSync(d,{withFileTypes:true})) { const p=path.join(d,e.name); if(e.isSymbolicLink()) throw new Error(`symlink: ${p}`); if(e.isDirectory()) walk(p); else files.push(path.relative(dir,p).split(path.sep).join('/')); } }
- walk(dir); const h=crypto.createHash('sha256'); for(const f of files.sort()){h.update(f+'\0');h.update(crypto.createHash('sha256').update(fs.readFileSync(path.join(dir,f))).digest());} return h.digest('hex');
-}
 const discovered=[];
 function walkSkills(dir) {
  for(const e of fs.readdirSync(dir,{withFileTypes:true})) {
@@ -41,9 +38,8 @@ for(const skill of data.skills){
  if(!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(skill.name) || skill.name.length>64) bad('invalid skill name');
  if(!fs.existsSync(path.join(dir,'SKILL.md'))){bad('missing SKILL.md');continue;}
  const content=fs.readFileSync(path.join(dir,'SKILL.md'),'utf8');
- const fm=(content.match(/^---\r?\n([\s\S]*?)\r?\n---/)||[])[1]||'';
- const name=(fm.match(/^name:\s*(.+)$/m)||[])[1]?.trim();
- const desc=(fm.match(/^description:\s*(.+)$/m)||[])[1]?.trim()||'';
+ let name, desc;
+ try { ({name, description:desc}=parseFrontmatter(content)); } catch(e) { bad('invalid YAML: '+e.message); continue; }
  if(desc!==skill.description) bad('registry description mismatch');
  if(name!==skill.name) bad(`frontmatter name mismatch: ${name}`);
  if(!desc || desc.length>1024 || /[<>]/.test(desc)) bad('description must be 1-1024 chars and contain no angle brackets');

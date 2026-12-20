@@ -1,6 +1,6 @@
 ---
 name: vibe-coding
-description: Uses AI-assisted coding without sacrificing correctness: explore, plan, implement incrementally, test, review, and verify every change. Use for AI-driven feature development. Do not use when the task is unsafe autonomous changes or specialist multi-agent delegation.
+description: "Uses AI-assisted coding without sacrificing correctness: explore, plan, implement incrementally, test, review, and verify every change. Use for AI-driven feature development. Do not use when the task is unsafe autonomous changes or specialist multi-agent delegation."
 ---
 
 # Vibe Coding

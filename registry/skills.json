@@ -258,7 +258,7 @@
       "description": "Uses AI-assisted coding without sacrificing correctness: explore, plan, implement incrementally, test, review, and verify every change. Use for AI-driven feature development. Do not use when the task is unsafe autonomous changes or specialist multi-agent delegation.",
       "source": "original",
       "license": "MIT",
-      "sha256": "18682b5da7b5da81b556de00bbc9cb2cd2a7a823426f9e7bf79ae9aff8535641",
+      "sha256": "eb58b88de903c2db27d8b929342734033627cdddfa591c5eb392538b03b6b4f3",
       "domain": "vibe-coding",
       "path": "skills/vibe-coding/vibe-coding"
     },

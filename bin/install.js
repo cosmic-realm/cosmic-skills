@@ -3,11 +3,11 @@
 const fs = require('node:fs');
 const os = require('node:os');
 const path = require('node:path');
-const crypto = require('node:crypto');
+const {stat,safePath,fingerprint,validateCatalog,verifySource}=require('./integrity');
+const {parseManifest,readRaw,manifestText,assertIdle,recover,applyTransaction}=require('./transaction');
 const { parseArgs } = require('node:util');
 const { skills: CATALOG } = require('../registry/skills.json');
-const ROOT = path.resolve(__dirname, '..');
-const MANIFEST = '.backend-engineering-agent-skills.json';
+const ROOT = fs.realpathSync(path.resolve(__dirname, '..'));
 const TOOLS = {
   claude: { project: ['.claude','skills'], global: ['.claude','skills'] },
   codex: { project: ['.agents','skills'], global: ['.agents','skills'] },
@@ -16,22 +16,8 @@ const TOOLS = {
 };
 const PACK_MEMBERS = require('../packs/packs.json');
 const PACKS = Object.keys(PACK_MEMBERS);
-const HELP = `Cosmic Skills installer\n\nUsage: node bin/install.js [options]\n\n  --tool <list>    all, antigravity, codex, claude, gemini (default: all)\n  --pack <list>    comma-separated skill packs\n  --skill <list>   comma-separated skill names\n  --global         install into the user's home directory\n  --dir <path>     project directory (default: current directory)\n  --dry-run        preview without writing\n  --check-updates  preview changes to installed skills only\n  --update         refresh unchanged installed skills only\n  --force          replace skills that are not owned or were edited\n  --uninstall      remove unchanged skills installed by this tool\n  --list           list skills by pack\n  --help           show this help`;
+const HELP = `Cosmic Skills installer\n\nUsage: node bin/install.js [options]\n\n  --tool <list>    all, antigravity, codex, claude, gemini (default: all)\n  --pack <list>    comma-separated skill packs\n  --skill <list>   comma-separated skill names\n  --global         install into the user's home directory\n  --dir <path>     project directory (default: current directory)\n  --dry-run        preview without writing\n  --check-updates  preview changes to installed skills only\n  --update         refresh unchanged installed skills only\n  --force          replace skills that are not owned or were edited\n  --uninstall      remove unchanged skills installed by this tool\n  --recover        recover an interrupted transaction (stop other installers first)\n  --list           list skills by pack\n  --help           show this help`;
 function fail(message) { console.error(`Error: ${message}`); process.exit(1); }
-function hashDir(dir) {
-  const files=[];
-  function walk(folder) {
-    for (const e of fs.readdirSync(folder,{withFileTypes:true})) {
-      const p=path.join(folder,e.name);
-      if (e.isSymbolicLink()) throw new Error(`symlink not allowed: ${p}`);
-      if (e.isDirectory()) walk(p); else if (e.isFile()) files.push(path.relative(dir,p).split(path.sep).join('/'));
-    }
-  }
-  walk(dir);
-  const h=crypto.createHash('sha256');
-  for (const f of files.sort()) { h.update(f+'\0'); h.update(crypto.createHash('sha256').update(fs.readFileSync(path.join(dir,f))).digest()); }
-  return h.digest('hex');
-}
 function pick(value, allowed, label) {
   const items=[...new Set(value.split(',').map(x=>x.trim()).filter(Boolean))];
   if (!items.length) fail(`--${label} cannot be empty`);
@@ -39,29 +25,9 @@ function pick(value, allowed, label) {
   if (bad.length) fail(`unknown ${label}: ${bad.join(', ')}. Allowed: ${allowed.join(', ')}`);
   return items;
 }
-function readManifest(dir) {
-  const file=path.join(dir,MANIFEST);
-  if (!fs.existsSync(file)) return {};
-  try {
-    const data=JSON.parse(fs.readFileSync(file,'utf8'));
-    if (!data || typeof data.skills!=='object' || Array.isArray(data.skills)) throw new Error('invalid manifest');
-    return Object.fromEntries(CATALOG.filter(s=>typeof data.skills[s.name]==='string').map(s=>[s.name,data.skills[s.name]]));
-  } catch { fail(`cannot read ${file}; fix or remove the manifest before continuing`); }
-}
-function writeManifest(dir,skills) {
-  const file=path.join(dir,MANIFEST);
-  if (Object.keys(skills).length) fs.writeFileSync(file,JSON.stringify({skills},null,2)+'\n');
-  else fs.rmSync(file,{force:true});
-}
-function stateOf(target, recorded) {
-  const st=fs.lstatSync(target,{throwIfNoEntry:false});
-  if (!st) return 'missing';
-  if (!st.isDirectory() || !recorded) return 'foreign';
-  try { return hashDir(target)===recorded ? 'ours' : 'edited'; } catch { return 'foreign'; }
-}
 function main() {
   let opts;
-  try { opts=parseArgs({options:{tool:{type:'string',default:'all'},pack:{type:'string'},skill:{type:'string'},dir:{type:'string'},global:{type:'boolean'},'dry-run':{type:'boolean'},update:{type:'boolean'},'check-updates':{type:'boolean'},force:{type:'boolean'},uninstall:{type:'boolean'},list:{type:'boolean'},help:{type:'boolean'}}}).values; }
+  try { opts=parseArgs({options:{tool:{type:'string',default:'all'},pack:{type:'string'},skill:{type:'string'},dir:{type:'string'},global:{type:'boolean'},'dry-run':{type:'boolean'},update:{type:'boolean'},'check-updates':{type:'boolean'},force:{type:'boolean'},uninstall:{type:'boolean'},recover:{type:'boolean'},list:{type:'boolean'},help:{type:'boolean'}}}).values; }
   catch(e) { fail(`${e.message}\n\n${HELP}`); }
   const updating = opts.update || opts['check-updates'];
   if (updating && (opts.force || opts.uninstall)) fail('updates cannot use --force or --uninstall');
@@ -73,45 +39,68 @@ function main() {
   let chosen=CATALOG;
   if (opts.pack) { const packs=pick(opts.pack,PACKS,'pack'); chosen=chosen.filter(s=>packs.some(p => PACK_MEMBERS[p].includes(s.name))); }
   if (opts.skill) { const names=pick(opts.skill,chosen.map(s=>s.name),'skill'); chosen=chosen.filter(s=>names.includes(s.name)); }
-  const base=opts.global ? os.homedir() : path.resolve(opts.dir || '.');
-  if (!fs.existsSync(base) || !fs.statSync(base).isDirectory()) fail(`target directory does not exist: ${base}`);
+  validateCatalog(CATALOG);
+  const requestedBase=path.resolve(opts.global ? os.homedir() : opts.dir || '.');
+  if (!stat(requestedBase)?.isDirectory()) fail(`target directory must be a real directory: ${requestedBase}`);
+  const base=fs.realpathSync(requestedBase);
   const targets=new Map();
-  for (const t of selectedTools) { const dir=path.join(base,...TOOLS[t][opts.global?'global':'project']); targets.set(dir,[...(targets.get(dir)||[]),t]); }
+  for (const t of selectedTools) {
+    const dir=safePath(base,path.join(base,...TOOLS[t][opts.global?'global':'project']));
+    if (stat(dir) && !stat(dir).isDirectory()) fail('not a directory: '+dir);
+    targets.set(dir,[...(targets.get(dir)||[]),t]);
+  }
+  if (opts.recover) {
+    if (opts.pack || opts.skill || opts.force || opts.uninstall || updating || opts['dry-run'])
+      fail('--recover cannot be combined with filters or other actions');
+    for (const dir of targets.keys()) console.log(dir+': '+(recover(dir)?'recovered':'no pending transaction'));
+    return;
+  }
+  // Verify every selected source and every target before changing any destination.
+  const sources=new Map();
+  if (!opts.uninstall) for (const skill of chosen) sources.set(skill.name,verifySource(ROOT,skill));
+  const plans=[];
   let skipped=0;
   for (const [dir,toolNames] of targets) {
+    assertIdle(dir);
     console.log(`\n${dir}  [${toolNames.join(', ')}]`);
-    const manifest=readManifest(dir);
+    const before=readRaw(dir), manifest=parseManifest(before), ops=[];
+    let manifestChanged=false;
     for (const skill of chosen) {
-      const target=path.join(dir,skill.name);
-      const state=stateOf(target,manifest[skill.name]);
-      if (updating) {
-        if (state === 'missing') continue;
-        if (state === 'ours' && manifest[skill.name] === skill.sha256) {
-          console.log('  current  ' + skill.name);
+      const target=safePath(dir,path.join(dir,skill.name));
+      const old=fingerprint(target);
+      const state=old===null?'missing':!manifest[skill.name]?'foreign':old==='dir:'+manifest[skill.name]?'ours':'edited';
+      if (updating && state==='missing') continue;
+      if (opts.uninstall) {
+        if (state==='missing') {
+          if (Object.hasOwn(manifest,skill.name)) {delete manifest[skill.name];manifestChanged=true;}
           continue;
         }
-        if (state === 'ours' && hashDir(path.join(ROOT,skill.path)) !== skill.sha256)
-          fail('source checksum mismatch for ' + skill.name);
-      }
-      if (opts.uninstall) {
-        if (state==='missing') { delete manifest[skill.name]; continue; }
         if (state!=='ours') { console.log(`  keep     ${skill.name} (${state}; not removing user-owned/edited files)`); skipped++; continue; }
         console.log(`  ${opts['dry-run']?'would remove':'remove   '} ${skill.name}`);
-        if (!opts['dry-run']) { fs.rmSync(target,{recursive:true,force:true}); delete manifest[skill.name]; }
+        ops.push({name:skill.name,old,next:null});
+        delete manifest[skill.name];manifestChanged=true;
         continue;
       }
-      if (state!=='missing' && state!=='ours' && !opts.force) { console.log(`  skip     ${skill.name} (${state}; use --force only after review)`); skipped++; continue; }
+      if (state!=='missing' && state!=='ours' && !opts.force) {console.log(`  skip     ${skill.name} (${state}; use --force only after review)`);skipped++;continue;}
+      if (state==='ours' && manifest[skill.name]===skill.sha256) {
+        console.log('  current  '+skill.name);continue;
+      }
       const action=updating?'update':state==='missing'?'add':'replace';
       console.log(`  ${opts['dry-run']?'would '+action:action.padEnd(8)} ${skill.name}`);
-      if (opts['dry-run']) continue;
-      fs.mkdirSync(dir,{recursive:true});
-      fs.rmSync(target,{recursive:true,force:true});
-      fs.cpSync(path.join(ROOT,skill.path),target,{recursive:true,errorOnExist:true});
-      manifest[skill.name]=hashDir(target);
+      ops.push({name:skill.name,old,next:'dir:'+skill.sha256,source:sources.get(skill.name)});
+      manifest[skill.name]=skill.sha256;manifestChanged=true;
     }
-    if (!opts['dry-run']) writeManifest(dir,manifest);
+    plans.push({dir,before,after:manifestChanged?manifestText(manifest):before,ops});
+  }
+  if (!opts['dry-run']) for (const plan of plans) {
+    const {dir,before,after,ops}=plan;
+    if (!ops.length && before===after) continue;
+    safePath(base,dir);
+    fs.mkdirSync(dir,{recursive:true});
+    safePath(base,dir);
+    applyTransaction(dir,before,after,ops);
   }
   if (skipped) console.log(`\n${skipped} skill folders were left untouched.`);
   if (!opts['dry-run']) console.log(opts.uninstall?'\nUninstall complete.':'\nInstall complete. Restart your coding agent if the skills do not appear.');
 }
-main();
+try { main(); } catch(e) { fail(e.message); }

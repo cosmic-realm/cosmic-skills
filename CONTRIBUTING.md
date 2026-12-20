@@ -12,7 +12,7 @@ Thanks for improving Cosmic Skills.
 6. Add at least three binary, evidence-based success criteria.
 7. Keep the file below 1,200 estimated tokens. Move deep references/examples into separate files and load them only when needed.
 8. Update `evals/routing-cases.json` when activation boundaries change.
-9. Run `npm test`; also run the routing fixtures against supported agent/model versions before proposing a release.
+9. Run `npm ci --ignore-scripts` and `npm test`; also run the routing fixtures against supported agent/model versions before proposing a release.
 10. Update `registry/skills.json` entries and `packs/packs.json` membership. Update hashes by running `node scripts/verify.js --update` after reviewing the changes.
 
 ## Pull request checklist
