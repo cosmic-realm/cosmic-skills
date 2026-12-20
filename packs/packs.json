@@ -84,6 +84,66 @@
   "dsa": [
     "dsa-java"
   ],
+  "frontend": [
+    "html-engineering",
+    "css-engineering",
+    "javascript-engineering",
+    "typescript-engineering",
+    "react-engineering",
+    "react-hooks",
+    "frontend-state-management",
+    "nextjs-engineering",
+    "frontend-rendering",
+    "tailwindcss-engineering",
+    "frontend-architecture",
+    "frontend-build-tooling",
+    "frontend-api-integration",
+    "frontend-data-fetching",
+    "frontend-forms",
+    "frontend-authentication",
+    "frontend-security",
+    "web-accessibility",
+    "frontend-design",
+    "design-system-engineering",
+    "frontend-performance",
+    "enterprise-data-tables",
+    "frontend-seo",
+    "frontend-internationalization",
+    "frontend-file-handling",
+    "frontend-realtime"
+  ],
+  "frontend-advanced": [
+    "frontend-performance",
+    "enterprise-data-tables",
+    "frontend-seo",
+    "frontend-internationalization",
+    "frontend-file-handling",
+    "frontend-realtime"
+  ],
+  "frontend-core": [
+    "html-engineering",
+    "css-engineering",
+    "javascript-engineering",
+    "typescript-engineering",
+    "react-engineering",
+    "react-hooks",
+    "frontend-state-management",
+    "nextjs-engineering",
+    "frontend-rendering",
+    "tailwindcss-engineering",
+    "frontend-architecture",
+    "frontend-build-tooling"
+  ],
+  "frontend-production": [
+    "frontend-api-integration",
+    "frontend-data-fetching",
+    "frontend-forms",
+    "frontend-authentication",
+    "frontend-security",
+    "web-accessibility",
+    "frontend-design",
+    "design-system-engineering"
+  ],
   "java": [
     "java-engineering"
   ],
