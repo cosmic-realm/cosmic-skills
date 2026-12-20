@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "researched_on": "2026-12-20",
+  "legacy_all": ["claude", "codex", "gemini", "antigravity"],
+  "agents": {
+    "claude": {
+      "label": "Claude Code", "surfaces": ["local CLI"],
+      "project": ".claude/skills", "global": ".claude/skills",
+      "project_aliases": [], "global_aliases": [],
+      "executables": ["claude"], "precedence": "Personal skills can override project skills; managed and plugin scopes are outside this installer.",
+      "source": "https://code.claude.com/docs/en/skills", "activation": "unverified"
+    },
+    "codex": {
+      "label": "Codex", "surfaces": ["local CLI"],
+      "project": ".agents/skills", "global": ".agents/skills",
+      "project_aliases": [], "global_aliases": [],
+      "executables": ["codex"], "precedence": "Parent workspace roots may also be scanned; duplicates may be listed. CLI 0.176.0+ omits descriptions from the initial list by default.",
+      "source": "https://developers.openai.com/codex/skills", "activation": "unverified"
+    },
+    "gemini": {
+      "label": "Gemini CLI", "surfaces": ["local CLI"],
+      "project": ".agents/skills", "global": ".agents/skills",
+      "project_aliases": [".gemini/skills"], "global_aliases": [".gemini/skills"],
+      "executables": ["gemini"], "precedence": "Workspace overrides user; .agents/skills wins within a scope.",
+      "source": "https://geminicli.com/docs/cli/skills/", "activation": "unverified"
+    },
+    "antigravity": {
+      "label": "Google Antigravity", "surfaces": ["local IDE", "local App", "local CLI"],
+      "project": ".agents/skills", "global": ".gemini/config/skills",
+      "project_aliases": [], "global_aliases": [".agents/skills", ".gemini/antigravity/skills"],
+      "executables": ["agy", "antigravity"], "precedence": "App/CLI prefer .gemini/config/skills to shared global skills; legacy global path is IDE-specific.",
+      "source": "https://antigravity.google/docs/skills/", "activation": "unverified"
+    },
+    "cursor": {
+      "label": "Cursor / Grok Build Agents Window", "surfaces": ["local Agents Window"],
+      "project": ".agents/skills", "global": ".agents/skills",
+      "project_aliases": [".cursor/skills", ".claude/skills", ".codex/skills"], "global_aliases": [".cursor/skills", ".claude/skills", ".codex/skills"],
+      "executables": ["cursor"], "precedence": "Surface and version dependent; local paths are not automatically uploaded or forwarded to remote sessions.",
+      "source": "https://cursor.com/docs/context/skills", "activation": "unverified"
+    },
+    "copilot": {
+      "label": "GitHub Copilot", "surfaces": ["local CLI", "VS Code agent mode"],
+      "project": ".github/skills", "global": ".copilot/skills",
+      "project_aliases": [".agents/skills", ".claude/skills"], "global_aliases": [".agents/skills"],
+      "executables": ["copilot"], "precedence": "CLI project .github/skills precedes .agents/skills then .claude/skills; aliases are not promised for every surface.",
+      "source": "https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/add-skills", "activation": "unverified"
+    }
+  }
+}

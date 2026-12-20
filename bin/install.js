@@ -8,15 +8,11 @@ const {parseManifest,readRaw,manifestText,assertIdle,recover,applyTransaction}=r
 const { parseArgs } = require('node:util');
 const { skills: CATALOG } = require('../registry/skills.json');
 const ROOT = fs.realpathSync(path.resolve(__dirname, '..'));
-const TOOLS = {
-  claude: { project: ['.claude','skills'], global: ['.claude','skills'] },
-  codex: { project: ['.agents','skills'], global: ['.agents','skills'] },
-  gemini: { project: ['.agents','skills'], global: ['.agents','skills'] },
-  antigravity: { project: ['.agents','skills'], global: ['.gemini','config','skills'] },
-};
+const {registry,ids,selectTools,targets:resolveTargets,consumers,relativeRoot}=require('./adapters');
+const {diagnose,format}=require('./doctor');
 const PACK_MEMBERS = require('../packs/packs.json');
 const PACKS = Object.keys(PACK_MEMBERS);
-const HELP = `Cosmic Skills installer\n\nUsage: node bin/install.js [options]\n\n  --tool <list>    all, antigravity, codex, claude, gemini (default: all)\n  --pack <list>    comma-separated skill packs\n  --skill <list>   comma-separated skill names\n  --global         install into the user's home directory\n  --dir <path>     project directory (default: current directory)\n  --dry-run        preview without writing\n  --check-updates  preview changes to installed skills only\n  --update         refresh unchanged installed skills only\n  --force          replace skills that are not owned or were edited\n  --uninstall      remove unchanged skills installed by this tool\n  --recover        recover an interrupted transaction (stop other installers first)\n  --list           list skills by pack\n  --help           show this help`;
+const HELP = `Cosmic Skills installer\n\nUsage: node bin/install.js [options]\n\n  --tool <list>    all (legacy four), all-supported (six), or comma-separated agent IDs\n  --pack <list>    comma-separated skill packs\n  --skill <list>   comma-separated skill names\n  --global         install into the user's home directory\n  --dir <path>     project directory (default: current directory)\n  --dry-run        preview without writing\n  --check-updates  preview changes to installed skills only\n  --update         refresh unchanged installed skills only\n  --force          replace skills that are not owned or were edited\n  --uninstall      remove unchanged skills installed by this tool\n  --recover        recover an interrupted transaction (stop other installers first)\n  --list-tools     list supported agents\n  --doctor         read-only diagnostics (all six by default)\n  --json           JSON output for --doctor or --list-tools\n  --confirm-shared-removal  permit removal from a directory used by multiple agents\n  --list           list skills by pack\n  --help           show this help`;
 function fail(message) { console.error(`Error: ${message}`); process.exit(1); }
 function pick(value, allowed, label) {
   const items=[...new Set(value.split(',').map(x=>x.trim()).filter(Boolean))];
@@ -27,15 +23,25 @@ function pick(value, allowed, label) {
 }
 function main() {
   let opts;
-  try { opts=parseArgs({options:{tool:{type:'string',default:'all'},pack:{type:'string'},skill:{type:'string'},dir:{type:'string'},global:{type:'boolean'},'dry-run':{type:'boolean'},update:{type:'boolean'},'check-updates':{type:'boolean'},force:{type:'boolean'},uninstall:{type:'boolean'},recover:{type:'boolean'},list:{type:'boolean'},help:{type:'boolean'}}}).values; }
+  try { opts=parseArgs({options:{tool:{type:'string'},pack:{type:'string'},skill:{type:'string'},dir:{type:'string'},global:{type:'boolean'},'dry-run':{type:'boolean'},update:{type:'boolean'},'check-updates':{type:'boolean'},force:{type:'boolean'},uninstall:{type:'boolean'},recover:{type:'boolean'},list:{type:'boolean'},'list-tools':{type:'boolean'},doctor:{type:'boolean'},json:{type:'boolean'},'confirm-shared-removal':{type:'boolean'},help:{type:'boolean'}}}).values; }
   catch(e) { fail(`${e.message}\n\n${HELP}`); }
   const updating = opts.update || opts['check-updates'];
   if (updating && (opts.force || opts.uninstall)) fail('updates cannot use --force or --uninstall');
   if (opts['check-updates']) opts['dry-run'] = true;
   if (opts.help) { console.log(HELP); return; }
+  if (opts.json && !opts.doctor && !opts['list-tools']) fail('--json requires --doctor or --list-tools');
+  if (opts['confirm-shared-removal'] && !opts.uninstall) fail('--confirm-shared-removal requires --uninstall');
+  if (opts.doctor || opts['list-tools']) {
+    if (opts.update || opts['check-updates'] || opts.force || opts.uninstall || opts.recover || opts['dry-run'] || opts.list || (opts.doctor && opts['list-tools'])) fail('diagnostics cannot be combined with installation actions');
+  }
+  if (opts['list-tools']) {
+    if(opts.tool || opts.pack || opts.skill || opts.dir || opts.global) fail('--list-tools does not take filters');
+    console.log(opts.json?JSON.stringify(registry,null,2):ids.map(id=>id+' — '+registry.agents[id].label).join('\n'));
+    return;
+  }
   if (opts.list) { for (const p of PACKS) { console.log(`\n${p}`); for (const s of CATALOG.filter(x=>PACK_MEMBERS[p].includes(x.name))) console.log(`  ${s.name.padEnd(32)} ${s.description}`); } return; }
   if (opts.global && opts.dir) fail('use --global or --dir, not both');
-  const selectedTools=opts.tool==='all' ? Object.keys(TOOLS) : pick(opts.tool,Object.keys(TOOLS),'tool');
+  const selectedTools=selectTools(opts.tool || (opts.doctor?'all-supported':'all'));
   let chosen=CATALOG;
   if (opts.pack) { const packs=pick(opts.pack,PACKS,'pack'); chosen=chosen.filter(s=>packs.some(p => PACK_MEMBERS[p].includes(s.name))); }
   if (opts.skill) { const names=pick(opts.skill,chosen.map(s=>s.name),'skill'); chosen=chosen.filter(s=>names.includes(s.name)); }
@@ -43,12 +49,14 @@ function main() {
   const requestedBase=path.resolve(opts.global ? os.homedir() : opts.dir || '.');
   if (!stat(requestedBase)?.isDirectory()) fail(`target directory must be a real directory: ${requestedBase}`);
   const base=fs.realpathSync(requestedBase);
-  const targets=new Map();
-  for (const t of selectedTools) {
-    const dir=safePath(base,path.join(base,...TOOLS[t][opts.global?'global':'project']));
-    if (stat(dir) && !stat(dir).isDirectory()) fail('not a directory: '+dir);
-    targets.set(dir,[...(targets.get(dir)||[]),t]);
+  const scope=opts.global?'global':'project';
+  if(opts.doctor) {
+    const report=diagnose({root:ROOT,base,scope,selected:selectedTools,catalog:CATALOG,chosen:opts.pack||opts.skill?new Set(chosen.map(s=>s.name)):null});
+    console.log(opts.json?JSON.stringify(report,null,2):format(report));
+    if(report.status==='unsafe')process.exitCode=1;
+    return;
   }
+  const targets=resolveTargets(base,scope,selectedTools);
   if (opts.recover) {
     if (opts.pack || opts.skill || opts.force || opts.uninstall || updating || opts['dry-run'])
       fail('--recover cannot be combined with filters or other actions');
@@ -68,7 +76,7 @@ function main() {
     for (const skill of chosen) {
       const target=safePath(dir,path.join(dir,skill.name));
       const old=fingerprint(target);
-      const state=old===null?'missing':!manifest[skill.name]?'foreign':old==='dir:'+manifest[skill.name]?'ours':'edited';
+      const state=old===null?'missing':!Object.hasOwn(manifest,skill.name)?'foreign':old==='dir:'+manifest[skill.name]?'ours':'edited';
       if (updating && state==='missing') continue;
       if (opts.uninstall) {
         if (state==='missing') {
@@ -89,6 +97,13 @@ function main() {
       console.log(`  ${opts['dry-run']?'would '+action:action.padEnd(8)} ${skill.name}`);
       ops.push({name:skill.name,old,next:'dir:'+skill.sha256,source:sources.get(skill.name)});
       manifest[skill.name]=skill.sha256;manifestChanged=true;
+    }
+    if(opts.uninstall && ops.length) {
+      const affected=consumers(relativeRoot(base,dir),scope);
+      if(affected.length>1) {
+        console.log('  shared removal affects potential consumers: '+affected.join(', '));
+        if(!opts['dry-run']&&!opts['confirm-shared-removal']) fail('shared removal requires --confirm-shared-removal after reviewing --dry-run');
+      }
     }
     plans.push({dir,before,after:manifestChanged?manifestText(manifest):before,ops});
   }

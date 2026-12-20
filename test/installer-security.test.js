@@ -178,7 +178,7 @@ test('uninstall failure restores the removed skill and manifest',t=>{
   assert.equal(run(d,args).status,0);
   const m=manifest(target(d)),before=fs.readFileSync(m,'utf8');
   const p=patch(t,"const fs=require('node:fs'),path=require('node:path');const real=fs.unlinkSync;fs.unlinkSync=p=>{if(path.basename(p)==='"+MANIFEST+"')throw Error('injected unlink failure');return real(p)}");
-  checkFailure(run(d,[...args,'--uninstall'],ROOT,p),/injected unlink failure/);
+  checkFailure(run(d,[...args,'--uninstall','--confirm-shared-removal'],ROOT,p),/injected unlink failure/);
   assert.equal(hashDir(path.join(target(d),'tdd')),tdd.sha256);
   assert.equal(fs.readFileSync(m,'utf8'),before);
   assert.ok(!fs.existsSync(path.join(target(d),TX)));

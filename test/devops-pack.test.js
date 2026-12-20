@@ -95,7 +95,7 @@ test('legacy reliability pack and a customized skill survive DevOps install and 
   fs.appendFileSync(file,'\nLocal customization\n');
   assert.match(install(dir,'--pack','devops'),/skip\s+sre-incident-response/);
   assert.deepEqual(installed(dir),[...packs.devops].sort());
-  install(dir,'--pack','devops','--uninstall');
+  install(dir,'--pack','devops','--uninstall','--confirm-shared-removal');
   assert.deepEqual(installed(dir),['sre-incident-response']);
   assert.match(fs.readFileSync(file,'utf8'),/Local customization/);
 });

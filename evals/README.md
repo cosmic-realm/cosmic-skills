@@ -55,12 +55,18 @@ node evals/cli.js compare --baseline /tmp/baseline.json --candidate /tmp/candida
 
 The modeled trace contracts are fixture-tested independently of vendor execution.
 Gemini/Claude correlate native tool requests with results; successful Codex plain
-file reads remain file-read evidence, not confirmed native activation. Antigravity
-and other unavailable clients use operator-reviewed import with an evidence reference.
+file reads remain file-read evidence, not confirmed native activation. Antigravity, Cursor/Grok Build and Copilot
+use operator-reviewed import with an evidence reference.
 Without an explicit `--complete-coverage` operator attestation, negative absence
 and all-cases success cannot be inferred. Incomplete attempts, errors and missing
 telemetry have explicit statuses. Unknown provider schemas require adaptation and
 validation against actual traces before coverage can be attested.
+
+Inspect the agent evidence contract with `node evals/cli.js capabilities --agent copilot`.
+Cursor and Copilot accept only explicitly reviewed observations, not unverified
+vendor event formats. Record agent version, model, surface, scope and fixture/settings
+fingerprints for any independently authorized live pilot. Offline mock traces
+cannot establish native discovery or activation.
 
 ## Evaluation method
 

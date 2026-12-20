@@ -1,7 +1,7 @@
 'use strict';
 const fs = require('node:fs');
 const path = require('node:path');
-const { stat, safePath, fingerprint, DIGEST, SLUG } = require('./integrity');
+const { stat, safePath, fingerprint, DIGEST, portableSlug } = require('./integrity');
 const MANIFEST = '.backend-engineering-agent-skills.json';
 const TX = '.cosmic-skills-transaction';
 const FP = /^(?:dir|file):[a-f0-9]{64}$/;
@@ -12,7 +12,7 @@ function parseManifest(raw) {
       !data.skills || typeof data.skills !== 'object' || Array.isArray(data.skills) ||
       Object.keys(data).some(k => k !== 'skills')) throw new Error('invalid manifest structure');
   for (const [name, digest] of Object.entries(data.skills)) {
-    if (!SLUG.test(name) || name.length > 64 || typeof digest !== 'string' || !DIGEST.test(digest))
+    if (!portableSlug(name) || typeof digest !== 'string' || !DIGEST.test(digest))
       throw new Error('invalid manifest entry: ' + name);
   }
   return data.skills;
@@ -52,7 +52,7 @@ function validateJournal(journal) {
   }
   const seen = new Set();
   for (const op of journal.ops) {
-    if (!op || typeof op.name !== 'string' || !SLUG.test(op.name) || op.name.length > 64 || seen.has(op.name) ||
+    if (!op || !portableSlug(op.name) || seen.has(op.name) ||
         (op.old !== null && (typeof op.old !== 'string' || !FP.test(op.old))) ||
         (op.next !== null && (typeof op.next !== 'string' || !/^dir:[a-f0-9]{64}$/.test(op.next))) ||
         (op.old === null && op.next === null)) throw new Error('invalid transaction operation');

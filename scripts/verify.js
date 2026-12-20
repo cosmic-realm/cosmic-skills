@@ -2,12 +2,14 @@
 'use strict';
 const fs=require('node:fs');
 const path=require('node:path');
-const { hashDir }=require('../bin/integrity');
+const { hashDir, validateCatalog }=require('../bin/integrity');
 const { parseFrontmatter }=require('./frontmatter');
 const ROOT=path.resolve(__dirname,'..');
 const file=path.join(ROOT,'registry','skills.json');
 const data=JSON.parse(fs.readFileSync(file,'utf8'));
 const update=process.argv.includes('--update');
+if(!update) validateCatalog(data.skills);
+require('../bin/adapters').validateRegistry();
 const errors=[];
 const discovered=[];
 function walkSkills(dir) {

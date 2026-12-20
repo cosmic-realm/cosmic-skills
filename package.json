@@ -21,11 +21,12 @@
     "templates"
   ],
   "engines": {
-    "node": ">=18"
+    "node": ">=22"
   },
   "scripts": {
     "verify": "node scripts/verify.js",
     "test": "node scripts/verify.js && node --test test/*.test.js",
+    "package:smoke": "node scripts/package-smoke.js",
     "eval:validate": "node evals/cli.js validate",
     "eval:diagnose": "node evals/cli.js diagnose",
     "eval:plan": "node evals/cli.js plan"
