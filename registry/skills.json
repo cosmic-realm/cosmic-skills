@@ -1,0 +1,588 @@
+{
+  "schema_version": 2,
+  "project": "cosmic-skills",
+  "skills": [
+    {
+      "name": "backend-architecture",
+      "pack": "architecture",
+      "description": "Designs maintainable Java backend architecture, module boundaries, dependency direction, and production trade-offs. Use when creating or refactoring backend services, modules, or system boundaries. Do not use when the task is single-defect debugging or end-to-end distributed system design.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "6e4a26918d7e99f36146c6f41d8c1e4fc8ad46bf58e7a9a0a028c108d457fe4b",
+      "domain": "architecture",
+      "path": "skills/architecture/backend-architecture"
+    },
+    {
+      "name": "java-engineering",
+      "pack": "java",
+      "description": "Applies modern Java language, concurrency, collections, JVM, and maintainability practices. Use when writing, reviewing, or optimizing Java application code. Do not use when the task is Spring framework configuration or ORM persistence mapping.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "d56fda2bf5e91c543be3df611fa7727e09264104bf3e9bf461ab7c5e8116b9d8",
+      "domain": "backend",
+      "path": "skills/backend/java-engineering"
+    },
+    {
+      "name": "spring-boot-engineering",
+      "pack": "spring",
+      "description": "Builds and reviews Spring Boot services using supported project versions, configuration, dependency injection, Actuator, and production conventions. Use for Spring Boot application implementation or upgrades. Do not use when the task is core Java language questions or dedicated Spring Security configuration.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "3a3d0a23a09ecdcfb46804fdd67d6784fad95383703281dec70148a5bf2b9202",
+      "domain": "backend",
+      "path": "skills/backend/spring-boot-engineering"
+    },
+    {
+      "name": "spring-data-jpa",
+      "pack": "spring",
+      "description": "Implements Spring Data JPA and Hibernate persistence safely, including entity modelling, transactions, fetching, pagination, and query performance. Use when changing ORM mappings or database access code. Do not use when the task is standalone SQL performance tuning or general Spring Boot configuration.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "988582ef1869a83db097ec2987623b48d858bc22ea998aa2f5bca0447ce4f9e1",
+      "domain": "backend",
+      "path": "skills/backend/spring-data-jpa"
+    },
+    {
+      "name": "rest-api-design",
+      "pack": "spring",
+      "description": "Designs versionable, secure, consistent REST APIs with validation, pagination, problem details, idempotency, and OpenAPI contracts. Use when adding or changing HTTP endpoints. Do not use when the task is API vulnerability assessment or contract-only documentation work.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "4151779091b92e0a2d8325668163b89772cc1b8d087bdf4fe263d6af18550e1a",
+      "domain": "backend",
+      "path": "skills/backend/rest-api-design"
+    },
+    {
+      "name": "transaction-design",
+      "pack": "spring",
+      "description": "Defines correct transaction boundaries, isolation, locking, retries, and consistency for Spring and relational database workflows. Use when implementing multi-step writes or concurrent business operations. Do not use when the task is read-only query tuning or event-consumer architecture.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "561f926853fe7adcd922bfebfcbd5f0180d1fb2d05a2487bb0726dbe865c5600",
+      "domain": "backend",
+      "path": "skills/backend/transaction-design"
+    },
+    {
+      "name": "mysql-schema-design",
+      "pack": "database",
+      "description": "Designs MySQL schemas, constraints, indexes, data types, normalization, and migrations for reliable production workloads. Use when creating or changing relational tables. Do not use when the task is existing query performance tuning or deployment migration execution.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "3b7558e8e34e70c311b493d73e8458631e576665e34dbf3fd1cc79e1cc58e28b",
+      "domain": "database",
+      "path": "skills/database/mysql-schema-design"
+    },
+    {
+      "name": "mysql-query-optimization",
+      "pack": "database",
+      "description": "Diagnoses and tunes MySQL queries using EXPLAIN, indexes, execution plans, cardinality, and workload measurement. Use when queries are slow or database load is high. Do not use when the task is new relational schema design or migration scripting.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "a10db0a085455d83bc966dd2b537f26b053d95a52b7a2563122b13d9c20ababd",
+      "domain": "database",
+      "path": "skills/database/mysql-query-optimization"
+    },
+    {
+      "name": "redis-engineering",
+      "pack": "database",
+      "description": "Uses Redis data structures, TTLs, eviction, atomic operations, security, and operational controls appropriately. Use when adding Redis-backed caching, counters, sessions, or coordination. Do not use when the task is durable relational schema design or MySQL execution-plan tuning.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "334546cd70915b31a033c0e40961c7d0b56c3e7001973f683d117eb8e44ae3df",
+      "domain": "database",
+      "path": "skills/database/redis-engineering"
+    },
+    {
+      "name": "saas-multi-tenancy",
+      "pack": "saas",
+      "description": "Designs tenant-aware SaaS data isolation, organization membership, context propagation, quotas, provisioning, and lifecycle operations. Use for B2B SaaS or multi-organization features. Do not use when the task is single-tenant application design or subscription entitlement modelling alone.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "603bf71479d8eb78be7aa3ba517bc1907264598233951e7173806c18364d84b0",
+      "domain": "backend",
+      "path": "skills/backend/saas-multi-tenancy"
+    },
+    {
+      "name": "saas-cms-builder",
+      "pack": "saas",
+      "description": "Plans a configurable multi-tenant CMS builder with content schemas, revisions, publishing workflows, media, permissions, and extensibility. Use when designing a CMS or no-code page/content platform. Do not use when the task is static website implementation or isolated upload/storage security.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "c16f7b15be2d39141a170e8068f1ce7956f16f81652f31d745092e0cbee1bfb3",
+      "domain": "backend",
+      "path": "skills/backend/saas-cms-builder"
+    },
+    {
+      "name": "authentication-sso",
+      "pack": "security",
+      "description": "Implements authentication and enterprise identity integration with Spring Security, OAuth 2.0, OpenID Connect, SSO, and social login. Use when building sign-in, account linking, or identity-provider integration. Do not use when the task is tenant authorization or general Spring request authorization.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "2cf52991def8b0185bedea50760767885405d1f8672c460052a6a93354aaaf70",
+      "domain": "security",
+      "path": "skills/security/authentication-sso"
+    },
+    {
+      "name": "application-security",
+      "pack": "security",
+      "description": "Applies secure coding, secrets handling, input validation, output encoding, dependency hygiene, and least privilege to backend applications. Use during implementation or a security review. Do not use when the task is API-specific threat assessment or Spring authorization configuration.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "3c85b801a34e9da515b31dae3ffab78fceec86b153150cfd0eebc397b17369e5",
+      "domain": "security",
+      "path": "skills/security/application-security"
+    },
+    {
+      "name": "api-security-review",
+      "pack": "security",
+      "description": "Reviews APIs for broken object-level authorization, authentication failures, excessive data exposure, injection, SSRF, and abuse controls. Use before exposing or changing API endpoints. Do not use when the task is general code-quality review or identity-provider integration implementation.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "d0c07a53060fd1f941924a3d087970923f8bf6cf6afc237c7664d185e3093ad2",
+      "domain": "security",
+      "path": "skills/security/api-security-review"
+    },
+    {
+      "name": "integration-resilience",
+      "pack": "spring",
+      "description": "Integrates third-party APIs with timeouts, retries, circuit breakers, idempotency, bulkheads, and error mapping. Use for payment, identity, notification, scheduling, or external service integrations. Do not use when the task is event-broker architecture or API contract design without an external dependency.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "40cefa42457d98b61c298f97c5a32a56f48fd69f71deb001c8bf9ebbc299e511",
+      "domain": "backend",
+      "path": "skills/backend/integration-resilience"
+    },
+    {
+      "name": "event-driven-backend",
+      "pack": "spring",
+      "description": "Designs asynchronous backend workflows with event contracts, outbox, idempotent consumers, ordering, retries, and dead-letter handling. Use when adding queues, streams, or event-driven integrations. Do not use when the task is cron-style jobs or synchronous external API calls.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "c4625cf646f9424c091d0c2534dc899097641e177eff9771a43a0798e6f3f375",
+      "domain": "backend",
+      "path": "skills/backend/event-driven-backend"
+    },
+    {
+      "name": "testing-testcontainers",
+      "pack": "testing",
+      "description": "Builds layered Java backend tests with JUnit, Spring test slices, Testcontainers, contract tests, and realistic database/cache dependencies. Use when adding or reviewing tests. Do not use when the task is unit-level TDD loop or release-readiness audit.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "89cb948dd2eb7f7a93b82781b5fd9e2c57e27ff67723faae2d51577256d8b5f4",
+      "domain": "qa",
+      "path": "skills/qa/testing-testcontainers"
+    },
+    {
+      "name": "devops-docker",
+      "pack": "devops",
+      "description": "Containerizes Java backend services using reproducible multi-stage builds, non-root runtime, health checks, and secure image practices. Use when creating or reviewing Dockerfiles and Compose environments. Do not use when the task is Kubernetes cluster operations or CI pipeline design.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "d751a2b624185eae4503a44b5334fc920e45269a5a0ba0512dda5aed01b311b3",
+      "domain": "devops",
+      "path": "skills/devops/devops-docker"
+    },
+    {
+      "name": "ci-cd-github-actions",
+      "pack": "devops",
+      "description": "Creates secure GitHub Actions workflows for Java builds, tests, code quality, containers, and deployment gates. Use when building or reviewing CI/CD pipelines. Do not use when the task is Docker image authoring alone or Kubernetes runtime operations.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "b248ca0eadc681043717861c64fedafbb417afbe9afac182985f711ccacb9512",
+      "domain": "devops",
+      "path": "skills/devops/ci-cd-github-actions"
+    },
+    {
+      "name": "observability-opentelemetry",
+      "pack": "devops",
+      "description": "Adds useful logs, metrics, and distributed traces to Java/Spring services with OpenTelemetry and production-safe telemetry design. Use when instrumenting or debugging service health. Do not use when the task is JVM profiling or full release-readiness audit.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "86a8edb8a9b125066b747d8c5ef7df53676d2479fa32acf336f2e1cfcff01b3c",
+      "domain": "devops",
+      "path": "skills/devops/observability-opentelemetry"
+    },
+    {
+      "name": "production-readiness",
+      "pack": "devops",
+      "description": "Audits a backend service before production for reliability, security, performance, operational readiness, and safe rollout. Use before release or launch. Do not use when the task is single feature implementation or active incident root-cause debugging.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "243e7bf3d06faa3354146665867d93941f01bdeb35b8477f04e7249aeb67d34f",
+      "domain": "devops",
+      "path": "skills/devops/production-readiness"
+    },
+    {
+      "name": "dsa-java",
+      "pack": "dsa",
+      "description": "Solves and explains data structures and algorithms in Java with complexity analysis, edge cases, and test-driven verification. Use for DSA practice, interviews, or algorithm implementation. Do not use when the task is database modelling or ordinary backend feature implementation.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "e3b9c0472b7521d429ec21cc0d39ddbb2c3679121fb348f55fc2342acf85a0d0",
+      "domain": "backend",
+      "path": "skills/backend/dsa-java"
+    },
+    {
+      "name": "system-design",
+      "pack": "architecture",
+      "description": "Designs scalable backend systems by analysing capacity, APIs, storage, caching, queues, consistency, and failure modes. Use for system design interviews or real architecture proposals. Do not use when the task is local code edits or algorithm practice.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "3ddb5ee43da0f52cd7abfc35adc281f7774cfd8d36488b5ef601ac1e5898f1ca",
+      "domain": "architecture",
+      "path": "skills/architecture/system-design"
+    },
+    {
+      "name": "spec-driven-planning",
+      "pack": "vibe",
+      "description": "Turns a vague feature request into testable product and technical specifications with scope, acceptance criteria, risks, and open questions. Use before implementing a non-trivial change. Do not use when the task is post-spec implementation task sequencing or direct feature coding.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "246cfe6016105114223f1d1fe5f92274b9c9d786ce1bae741ae0d0df53a13f10",
+      "domain": "vibe-coding",
+      "path": "skills/vibe-coding/spec-driven-planning"
+    },
+    {
+      "name": "task-breakdown",
+      "pack": "vibe",
+      "description": "Breaks approved backend work into small, dependency-aware implementation tasks with test gates and checkpoints. Use after requirements are understood and before multi-step implementation. Do not use when the task is initial requirements discovery or direct implementation of a small task.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "203ff04c6fd140b254ecd6f0fc83cb3ce5ad3901205f3ac66a230ab9a90d1a3b",
+      "domain": "vibe-coding",
+      "path": "skills/vibe-coding/task-breakdown"
+    },
+    {
+      "name": "vibe-coding",
+      "pack": "vibe",
+      "description": "Uses AI-assisted coding without sacrificing correctness: explore, plan, implement incrementally, test, review, and verify every change. Use for AI-driven feature development. Do not use when the task is unsafe autonomous changes or specialist multi-agent delegation.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "18682b5da7b5da81b556de00bbc9cb2cd2a7a823426f9e7bf79ae9aff8535641",
+      "domain": "vibe-coding",
+      "path": "skills/vibe-coding/vibe-coding"
+    },
+    {
+      "name": "tdd",
+      "pack": "testing",
+      "description": "Applies test-driven development using a focused red-green-refactor loop for Java and Spring backend features. Use when implementing business rules, bug fixes, or behaviour changes. Do not use when the task is test-environment architecture or DSA problem solving.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "55ff436dcbe998586883f0a588065eae283a10739962f094cfe42d7b81877c46",
+      "domain": "qa",
+      "path": "skills/qa/tdd"
+    },
+    {
+      "name": "debugging-root-cause",
+      "pack": "core",
+      "description": "Finds root causes of backend defects through reproducible evidence, hypothesis testing, logs, traces, and minimal fixes. Use when a bug, regression, flaky test, or production incident occurs. Do not use when the task is greenfield architecture planning or pre-release readiness auditing.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "d21ff3d1afea5435e39fa20e72490bd7dacc662dad39f8fef46da160d6583c48",
+      "domain": "shared",
+      "path": "skills/shared/debugging-root-cause"
+    },
+    {
+      "name": "code-review",
+      "pack": "core",
+      "description": "Reviews backend code changes for correctness, security, data integrity, performance, maintainability, and test quality. Use before merging or releasing changes. Do not use when the task is feature implementation or specialist API security assessment.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "7baaeb160bbd36710dece8d4ec9f96e1c57b7eb69f8833c15cb85f8890877008",
+      "domain": "shared",
+      "path": "skills/shared/code-review"
+    },
+    {
+      "name": "agent-context-engineering",
+      "pack": "agent-ai",
+      "description": "Optimizes coding-agent context with progressive disclosure, repository maps, relevant file selection, task state, and source-grounded instructions. Use when agent sessions are slow, confused, repetitive, or context-heavy. Do not use when the task is multi-agent delegation strategy or feature ticket breakdown.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "14abc5accb623b4e4d9c3f51b6b1b86d5adf88c892d964cf2f22b0e98fd17367",
+      "domain": "ai-engineering",
+      "path": "skills/ai-engineering/agent-context-engineering"
+    },
+    {
+      "name": "ai-token-optimization",
+      "pack": "agent-ai",
+      "description": "Reduces LLM token consumption and latency through prompt caching, context selection, compact outputs, model routing, and measurement. Use when optimizing AI coding or product-agent cost without degrading quality. Do not use when the task is database query tuning or JVM performance investigations.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "80745bdd06ffc94153937e01ce3df442fdb33258e32a7e7dee72ae25af8f2709",
+      "domain": "ai-engineering",
+      "path": "skills/ai-engineering/ai-token-optimization"
+    },
+    {
+      "name": "ai-agent-orchestration",
+      "pack": "agent-ai",
+      "description": "Plans reliable multi-agent workflows with task decomposition, bounded delegation, tool permissions, state handoff, and verification. Use when a coding task benefits from independent subagents or repeated agent workflows. Do not use when the task is single-agent edits or ordinary task checklists.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "15ca6dd8d31eeabea2129a53ca22c7ca1300ca2341fdac7a9e8f4764473d7c17",
+      "domain": "ai-engineering",
+      "path": "skills/ai-engineering/ai-agent-orchestration"
+    },
+    {
+      "name": "docs-source-verification",
+      "pack": "core",
+      "description": "Verifies technical decisions against current official documentation and version-specific release notes. Use when APIs, framework versions, security guidance, or cloud behaviour may have changed. Do not use when the task is general product planning or tasks with no external/version-sensitive claims.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "441bc687b9fada0933b87e0c37355422bb78e80684ecea31e5f8871e6d7f4b90",
+      "domain": "shared",
+      "path": "skills/shared/docs-source-verification"
+    },
+    {
+      "name": "spring-security-engineering",
+      "pack": "security",
+      "description": "Configures Spring Security filter chains, request authorization, method security, JWT resource servers, session and CSRF protections. Use when implementing or reviewing Spring application security. Do not use when the task is social login provider integration or tenant data-isolation modelling.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "d917edf69e81488516cdc3480ebc70fb9ebc0d9b8494fe5a6f13148f7bf84259",
+      "domain": "security",
+      "path": "skills/security/spring-security-engineering"
+    },
+    {
+      "name": "database-migrations",
+      "pack": "database",
+      "description": "Creates safe, versioned MySQL schema migrations with Flyway or Liquibase, rollback planning, expand-contract deployment, and data backfills. Use when changing schemas or deploying database changes. Do not use when the task is initial schema modelling or SQL execution-plan tuning.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "80a18e71533faa96471e8be4bb2d13570d48ea65b6f8b5c7e1f330c666ea0d62",
+      "domain": "database",
+      "path": "skills/database/database-migrations"
+    },
+    {
+      "name": "kubernetes-operations",
+      "pack": "devops",
+      "description": "Deploys and operates Java backend workloads on Kubernetes with probes, resources, rollout strategy, secrets, autoscaling and network controls. Use when creating or reviewing Kubernetes manifests. Do not use when the task is container image build instructions or CI workflow authoring.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "81529458a408aca2371a7561d5bb2e683d0afddf7214a14f126e4d230caff3da",
+      "domain": "devops",
+      "path": "skills/devops/kubernetes-operations"
+    },
+    {
+      "name": "api-contracts-openapi",
+      "pack": "spring",
+      "description": "Defines and validates OpenAPI contracts for backend REST APIs, including schemas, security schemes, error responses and compatibility. Use when publishing or evolving APIs. Do not use when the task is database schema design or API vulnerability assessment.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "ccd0805abce35396597e6e24c8b41fc1ceed89c3874cf9ae3b8400cafd65a850",
+      "domain": "backend",
+      "path": "skills/backend/api-contracts-openapi"
+    },
+    {
+      "name": "backend-performance-profiling",
+      "pack": "devops",
+      "description": "Profiles Java backend CPU, memory, GC, threads, database access and latency using reproducible load and measurement. Use when investigating slow or resource-heavy services. Do not use when the task is isolated SQL query tuning or LLM token-cost optimization.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "2c7a3d8c1ffaae4b841f6cfacdb5c7972caf507337cc2a147e645be63d707ba3",
+      "domain": "backend",
+      "path": "skills/backend/backend-performance-profiling"
+    },
+    {
+      "name": "file-storage-security",
+      "pack": "saas",
+      "description": "Implements secure SaaS file and media uploads, object storage access, validation, signed URLs, tenant isolation, and lifecycle controls. Use for CMS assets, documents, exports, or user uploads. Do not use when the task is relational data modelling or CMS workflow design without file handling.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "3a2ca2433d070dfbd240a0955f36d79fc769b0b0b201b61651a137ab61baee66",
+      "domain": "security",
+      "path": "skills/security/file-storage-security"
+    },
+    {
+      "name": "background-jobs-scheduling",
+      "pack": "spring",
+      "description": "Designs reliable scheduled and background jobs in Spring with locking, retries, idempotency, time zones, job state and observability. Use for scheduled integrations, CMS publishing, billing runs, cleanup, or async processing. Do not use when the task is event-stream architecture or ordinary synchronous request handling.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "44b37869f2260faa56f5f0d727ad1ebf775b412bfd52c487cfff5476d7f1320d",
+      "domain": "backend",
+      "path": "skills/backend/background-jobs-scheduling"
+    },
+    {
+      "name": "rate-limiting-quotas",
+      "pack": "saas",
+      "description": "Designs secure API rate limits and per-tenant SaaS quotas using Redis atomic counters, token buckets, burst handling, and fair usage controls. Use for public APIs, multi-tenant backends, and paid plans. Do not use when the task is authentication flows or tenant data-isolation architecture.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "9113c3288f36c409599ffe2890b0043e766ee913b4fd4e158ef121b4c1b8db04",
+      "domain": "backend",
+      "path": "skills/backend/rate-limiting-quotas"
+    },
+    {
+      "name": "subscription-entitlements",
+      "pack": "saas",
+      "description": "Models SaaS plans, subscriptions, trials, billing state, entitlements, feature limits, and webhook-driven lifecycle changes. Use when implementing subscription-based SaaS access control. Do not use when the task is authentication implementation or rate limits unrelated to plans.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "aba66867ac9e8b4583d7b950ea9650911e48ee69e3909bb462987574653b5555",
+      "domain": "backend",
+      "path": "skills/backend/subscription-entitlements"
+    },
+    {
+      "name": "agent-harness-engineering",
+      "pack": "agent-engineering",
+      "description": "Design a bounded execution loop. Use when an agent needs checkpoints or recovery. Do not use when splitting work among agents.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "ff4d466fc5e7b37c84d65ca0edec120ef0429fa96258dbabcfd0164a2d320cf1",
+      "domain": "ai-engineering",
+      "path": "skills/ai-engineering/agent-harness-engineering"
+    },
+    {
+      "name": "agentic-ai-security",
+      "pack": "agent-engineering",
+      "description": "Review agent authority and data flow. Use when untrusted input can trigger privileged tools. Do not use when only validating output shape.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "9095f407d3293d73649d62669abb901e73927fc47759b12e0684c1189f45b76a",
+      "domain": "ai-engineering",
+      "path": "skills/ai-engineering/agentic-ai-security"
+    },
+    {
+      "name": "agent-evaluation",
+      "pack": "agent-engineering",
+      "description": "Build a regression suite for agent behavior. Use when comparing tool trajectories or task outcomes. Do not use when only scoring retrieval.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "bfefb316d8c871dc95fa850ca526eab6334456a352774f24debbe14f273bd755",
+      "domain": "ai-engineering",
+      "path": "skills/ai-engineering/agent-evaluation"
+    },
+    {
+      "name": "mcp-engineering",
+      "pack": "agent-engineering",
+      "description": "Implement a scoped MCP tool contract. Use when integrating MCP clients or servers. Do not use when delegating tasks between agents.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "4b42fae454679e4d3c8bf92dbda4b93b663ff23e446732339f3052cb8a86b3ed",
+      "domain": "ai-engineering",
+      "path": "skills/ai-engineering/mcp-engineering"
+    },
+    {
+      "name": "genai-observability",
+      "pack": "agent-engineering",
+      "description": "Trace model and tool execution. Use when diagnosing AI latency or token spend. Do not use when instrumenting only HTTP endpoints.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "50a4be078a97cf922a9c32b77ae0c63ef466dba4058edd597103103677f77a32",
+      "domain": "ai-engineering",
+      "path": "skills/ai-engineering/genai-observability"
+    },
+    {
+      "name": "rag-evaluation",
+      "pack": "agent-engineering",
+      "description": "Score retrieval and answer grounding. Use when measuring RAG quality on labeled questions. Do not use when building the index.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "57e65030d5b3ae5ba5345b6a79849a07856b450b8b5f3cb578672501b472f204",
+      "domain": "ai-engineering",
+      "path": "skills/ai-engineering/rag-evaluation"
+    },
+    {
+      "name": "agent-memory-architecture",
+      "pack": "agent-engineering",
+      "description": "Define scoped persistent agent memory. Use when facts must survive sessions with expiry and deletion. Do not use when trimming a single prompt.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "47f649d150e3c2d83b78b2cba98ef12df9e0a03a8809f0f6bb1810cb1bc269c8",
+      "domain": "ai-engineering",
+      "path": "skills/ai-engineering/agent-memory-architecture"
+    },
+    {
+      "name": "a2a-agent-communication",
+      "pack": "agent-engineering",
+      "description": "Design interoperable remote task handoffs. Use when connecting independent agents via A2A. Do not use when calling an MCP tool.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "9a635322d8cad2ad2d7ab5b8161282bd505ed687b4445abc74863aef3d92077b",
+      "domain": "ai-engineering",
+      "path": "skills/ai-engineering/a2a-agent-communication"
+    },
+    {
+      "name": "agent-hooks-policy",
+      "pack": "agent-engineering",
+      "description": "Enforce policy at tool boundaries. Use when adding pre-call checks or post-call auditing. Do not use when designing an entire runtime.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "ad7188b7bbd67754fc8f46d9400790b2981d404a5da9a824de20996818dfc9b9",
+      "domain": "ai-engineering",
+      "path": "skills/ai-engineering/agent-hooks-policy"
+    },
+    {
+      "name": "rag-engineering",
+      "pack": "agent-engineering",
+      "description": "Build a permission-aware retrieval pipeline. Use when indexing and citing private documents. Do not use when benchmarking existing retrievers.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "421587f1b10554addb917863e10f484827bca2c50aa1ac6ec2a4df116103be72",
+      "domain": "ai-engineering",
+      "path": "skills/ai-engineering/rag-engineering"
+    },
+    {
+      "name": "agentic-workflows",
+      "pack": "agent-engineering",
+      "description": "Map business processes to durable steps. Use when a workflow needs approvals and compensation. Do not use when implementing a model execution loop.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "e7191e9ac5214d901ce791cdb2fbe246cff916d832680dbd3465bab69d5428ae",
+      "domain": "ai-engineering",
+      "path": "skills/ai-engineering/agentic-workflows"
+    },
+    {
+      "name": "ai-supply-chain-security",
+      "pack": "agent-engineering",
+      "description": "Review provenance of AI artifacts. Use when admitting models, plugins or datasets. Do not use when reviewing runtime tool grants.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "8285da154e2fc609a9d15bc64a38d6171a07b25468e798da19324f5177223a86",
+      "domain": "ai-engineering",
+      "path": "skills/ai-engineering/ai-supply-chain-security"
+    },
+    {
+      "name": "llm-guardrails",
+      "pack": "agent-engineering",
+      "description": "Validate model outputs before use. Use when enforcing structured output or redaction. Do not use when authorizing tool access.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "d19a4e372db6f5de104cf5645796cf82cce71efb51623d1e04ac04a10c17beb6",
+      "domain": "ai-engineering",
+      "path": "skills/ai-engineering/llm-guardrails"
+    },
+    {
+      "name": "llm-model-routing",
+      "pack": "agent-engineering",
+      "description": "Choose models under cost and quality limits. Use when routing tasks across model tiers. Do not use when reducing prompt size only.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "9657fcd100b8442d8923827a980bfcefe5717968bb9b40878fe9121397b09d48",
+      "domain": "ai-engineering",
+      "path": "skills/ai-engineering/llm-model-routing"
+    },
+    {
+      "name": "chaos-engineering",
+      "pack": "reliability",
+      "description": "Design a bounded resilience experiment. Use when testing a specific failure hypothesis. Do not use when responding to an active outage.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "3a651d481c9c9d45e18383b93506608b92cb81b4f8ed0d8c5f612598254aa4b4",
+      "domain": "devops",
+      "path": "skills/devops/chaos-engineering"
+    },
+    {
+      "name": "sre-incident-response",
+      "pack": "reliability",
+      "description": "Coordinate impact assessment and recovery. Use when an active outage needs mitigation. Do not use when planning a resilience drill.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "df4c14e568d8e9215871345e468e80454a55cc7f17e97d9da1e07b799dec9e02",
+      "domain": "devops",
+      "path": "skills/devops/sre-incident-response"
+    }
+  ],
+  "source_repository": "https://github.com/cosmic-realm/backend-engineering-agent-skills",
+  "source_commit": "100a624a0742e1f79feabc46efa1e15940661fd3"
+}

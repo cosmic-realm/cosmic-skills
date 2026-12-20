@@ -1,0 +1,30 @@
+{
+  "name": "cosmic-skills",
+  "version": "0.1.0",
+  "description": "Modular agent skills for software and AI engineering.",
+  "license": "MIT",
+  "type": "commonjs",
+  "bin": {
+    "cosmic-skills": "bin/install.js"
+  },
+  "files": [
+    "bin",
+    "skills",
+    "registry",
+    "packs",
+    "README.md",
+    "docs",
+    "scripts",
+    "test",
+    "LICENSE",
+    "evals",
+    "templates"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "verify": "node scripts/verify.js",
+    "test": "node scripts/verify.js && node --test test/*.test.js"
+  }
+}
