@@ -866,6 +866,314 @@
         "Design durable backend messaging, delivery and retry infrastructure.",
         "Design a multi-agent execution workflow and its handoffs."
       ]
+    },
+    {
+      "skill": "qa-test-strategy",
+      "positive": [
+        "Plan QA coverage for a multi-tenant CRM release spanning login, billing, migration and scheduling.",
+        "Define a risk-based test strategy for a new sprint management module with a two-week delivery window."
+      ],
+      "negative": [
+        "Derive boundary and decision-table cases for an invoice discount rule.",
+        "Configure the CI matrix and required test results for a pull request."
+      ]
+    },
+    {
+      "skill": "test-case-design",
+      "positive": [
+        "Create boundary and decision-table tests for billing discounts, invalid quantities and role-based approval.",
+        "Design state-transition cases for sprint task status changes and forbidden transitions."
+      ],
+      "negative": [
+        "Choose test levels and release exit criteria for a SaaS delivery.",
+        "Investigate a document viewer with incomplete requirements using time-boxed charters."
+      ]
+    },
+    {
+      "skill": "exploratory-testing",
+      "positive": [
+        "Explore a new document preview feature for interrupted uploads, invalid files and unexpected navigation.",
+        "Investigate a CRM search workflow using a charter and capture reproducible findings."
+      ],
+      "negative": [
+        "Create a complete boundary-value table for a specified numeric input.",
+        "Prioritize an already reproduced customer data-loss bug."
+      ]
+    },
+    {
+      "skill": "defect-triage",
+      "positive": [
+        "Write a reproducible bug report for a duplicated store transaction, including severity and priority rationale.",
+        "Triage several reported CRM failures into confirmed, duplicate, blocked and needs-information findings."
+      ],
+      "negative": [
+        "Trace a Java exception to its implementation cause and repair it.",
+        "Select release regression cases based on a changed payment workflow."
+      ]
+    },
+    {
+      "skill": "regression-testing",
+      "positive": [
+        "Select smoke and regression tests for a change to subscription billing and login.",
+        "Create a traceable regression set after fixing a customer profile save defect."
+      ],
+      "negative": [
+        "Configure PR, nightly and release jobs for the test suites.",
+        "Investigate a browser test that fails intermittently without a code change."
+      ]
+    },
+    {
+      "skill": "test-data-management",
+      "positive": [
+        "Create deterministic synthetic CRM accounts, two tenants and role-based fixtures for parallel tests.",
+        "Replace shared hard-coded transaction data with repeatable factories and safe cleanup."
+      ],
+      "negative": [
+        "Verify unique constraints and transactional rollback after a rejected write.",
+        "Provision isolated application instances and infrastructure dependencies."
+      ]
+    },
+    {
+      "skill": "test-environment-management",
+      "positive": [
+        "Make a staging-like QA environment reproducible for the Spring Boot and React application.",
+        "Repair test failures caused by incompatible database versions and missing service health checks."
+      ],
+      "negative": [
+        "Build anonymized or synthetic datasets with factories and cleanup.",
+        "Implement Java integration tests using real containerized MySQL and Redis."
+      ]
+    },
+    {
+      "skill": "acceptance-testing",
+      "positive": [
+        "Define Given When Then acceptance tests for an organization approving a sprint release.",
+        "Prepare a user acceptance checklist for a billing workflow with agreed business rules."
+      ],
+      "negative": [
+        "Generate all feasible decision-table and boundary cases for a validation rule.",
+        "Implement a browser test with Playwright locators and fixtures."
+      ]
+    },
+    {
+      "skill": "test-automation-architecture",
+      "positive": [
+        "Design an extensible QA automation framework for React UI and Spring Boot APIs.",
+        "Refactor a brittle automation suite to separate data builders, transport adapters and business assertions."
+      ],
+      "negative": [
+        "Write a Playwright test for the CRM customer form.",
+        "Set required test jobs and publish CI artifacts."
+      ]
+    },
+    {
+      "skill": "playwright-testing",
+      "positive": [
+        "Write a Playwright regression test for customer creation including validation error and successful save.",
+        "Repair a flaky Playwright test using role locators, isolated browser contexts and traces."
+      ],
+      "negative": [
+        "Define cross-service invoice approval and persistence scenarios independent of browser runner.",
+        "Fix Cypress intercept and retry behavior in an existing test."
+      ]
+    },
+    {
+      "skill": "cypress-testing",
+      "positive": [
+        "Write a Cypress test that waits for the actual customer update and checks error recovery.",
+        "Repair Cypress tests that depend on previous test state and arbitrary waits."
+      ],
+      "negative": [
+        "Implement navigation and assertions using Playwright.",
+        "Test React component states with the existing Vitest and Testing Library setup."
+      ]
+    },
+    {
+      "skill": "frontend-component-testing",
+      "positive": [
+        "Test a React invoice form for validation, disabled submit and error feedback using Vitest and Testing Library.",
+        "Verify a reusable React component renders empty, loading and error states."
+      ],
+      "negative": [
+        "Implement a reusable React component and its local props.",
+        "Write a real browser test for navigation through the application."
+      ]
+    },
+    {
+      "skill": "end-to-end-testing",
+      "positive": [
+        "Verify customer onboarding from account creation through invitation, acceptance and persisted permissions.",
+        "Test a store transaction from submission through confirmation, ledger reconciliation and export."
+      ],
+      "negative": [
+        "Implement browser locators and fixtures for one Playwright screen.",
+        "Validate individual HTTP endpoint status and response contracts."
+      ]
+    },
+    {
+      "skill": "visual-regression-testing",
+      "positive": [
+        "Create stable comparison baselines for light and dark CRM dashboards and component error states.",
+        "Investigate screenshot differences introduced by a CSS change and document approved baseline updates."
+      ],
+      "negative": [
+        "Design a new dashboard visual identity and layout.",
+        "Verify functional compatibility across different browser engines."
+      ]
+    },
+    {
+      "skill": "cross-browser-testing",
+      "positive": [
+        "Verify CRM forms, file downloads and navigation on Chromium, Firefox and WebKit.",
+        "Build a risk-based mobile and desktop browser matrix for a SaaS portal."
+      ],
+      "negative": [
+        "Compare screenshot baselines under a fixed rendering environment.",
+        "Repair a specific overflowing grid with CSS changes."
+      ]
+    },
+    {
+      "skill": "test-suite-reliability",
+      "positive": [
+        "Investigate a browser test that fails only under parallel CI workers.",
+        "Identify whether an intermittent integration failure is caused by test data, timing or a product race."
+      ],
+      "negative": [
+        "Choose which workflows must be retested after an application release.",
+        "Diagnose a reproducible production-side exception and implement the fix."
+      ]
+    },
+    {
+      "skill": "api-functional-testing",
+      "positive": [
+        "Test customer APIs for correct status, schema, pagination, invalid inputs and persisted changes.",
+        "Build a reproducible Postman or REST Assured suite for a scheduled integration endpoint."
+      ],
+      "negative": [
+        "Define new API endpoint schemas and request contracts.",
+        "Assess public endpoints for broken authorization, abuse and injection risks."
+      ]
+    },
+    {
+      "skill": "contract-testing",
+      "positive": [
+        "Verify that a Spring Boot provider still satisfies React BFF consumer contracts before release.",
+        "Add a provider verification gate for an integration whose response fields evolve independently."
+      ],
+      "negative": [
+        "Exercise real API validation, status and persistence behavior across endpoints.",
+        "Design and document the initial API schema and compatibility policy."
+      ]
+    },
+    {
+      "skill": "service-virtualization",
+      "positive": [
+        "Use WireMock to simulate a payment provider timeout, invalid response and retryable error without charging a real account.",
+        "Stub a third-party scheduling API with stateful responses and verify retry behavior."
+      ],
+      "negative": [
+        "Verify that the real provider conforms to the consumer contract.",
+        "Inject a bounded fault into authorized staging infrastructure to measure recovery."
+      ]
+    },
+    {
+      "skill": "database-integrity-testing",
+      "positive": [
+        "Verify duplicate order rejection, rollback and ledger reconciliation after concurrent store transactions.",
+        "Check that migration from the previous released schema preserves tenant records and required constraints."
+      ],
+      "negative": [
+        "Design indexes, keys and relational schema for a new module.",
+        "Configure the Java integration test harness and database containers."
+      ]
+    },
+    {
+      "skill": "saas-tenant-isolation-testing",
+      "positive": [
+        "Verify two organizations cannot read each other's records, cached responses, file links or scheduled job results.",
+        "Build a tenant and role matrix for CRM search, exports, notifications and direct API access."
+      ],
+      "negative": [
+        "Design database tenancy strategy and backend isolation architecture.",
+        "Conduct an API threat assessment for exposed endpoints and abuse controls."
+      ]
+    },
+    {
+      "skill": "performance-load-testing",
+      "positive": [
+        "Measure transaction API latency and errors under agreed normal and peak traffic in a dedicated QA environment.",
+        "Design a bounded soak test for a scheduled integration service with defined resource and error thresholds."
+      ],
+      "negative": [
+        "Investigate JVM CPU, memory and database bottlenecks in a Java service.",
+        "Inject a controlled infrastructure fault to test recovery."
+      ]
+    },
+    {
+      "skill": "security-regression-testing",
+      "positive": [
+        "Add regression checks for a previously fixed authorization defect using two synthetic accounts.",
+        "Verify a repaired browser injection issue stays fixed and normal input remains usable."
+      ],
+      "negative": [
+        "Assess an application's exposed API attack surface for unknown weaknesses.",
+        "Design or remediate frontend browser trust boundaries and sanitization controls."
+      ]
+    },
+    {
+      "skill": "accessibility-testing",
+      "positive": [
+        "Create axe, keyboard and screen-reader regression checks for a CRM onboarding form and modal.",
+        "Verify a dialog restores focus and that status updates are announced after a recorded fix."
+      ],
+      "negative": [
+        "Implement correct accessible semantics and repair a modal's focus management.",
+        "Compare screenshots for unintended layout changes."
+      ]
+    },
+    {
+      "skill": "property-based-testing",
+      "positive": [
+        "Use generated transactions to verify balances remain consistent across valid and invalid operation sequences.",
+        "Check that serialization and parsing preserve supported values using generated edge cases."
+      ],
+      "negative": [
+        "Create individual boundary-value and decision-table test cases.",
+        "Measure whether tests detect small deliberate implementation changes."
+      ]
+    },
+    {
+      "skill": "mutation-testing",
+      "positive": [
+        "Run mutation tests against Java billing rules and add assertions that kill meaningful surviving mutants.",
+        "Use Stryker on TypeScript validation behavior and report equivalent or unsupported mutations separately."
+      ],
+      "negative": [
+        "Generate many valid and invalid transaction sequences to check invariants.",
+        "Implement one business rule using a focused red-green-refactor loop."
+      ]
+    },
+    {
+      "skill": "ci-test-quality-gates",
+      "positive": [
+        "Define PR smoke, nightly regression and release acceptance gates for a SaaS repository.",
+        "Configure test reporting so skipped tests, flaky retries and failed quality thresholds are visible."
+      ],
+      "negative": [
+        "Configure deployment workflows, runner permissions and secret management.",
+        "Select regression cases for changed business rules."
+      ]
+    },
+    {
+      "skill": "ai-assisted-testing",
+      "positive": [
+        "Use an AI coding assistant to propose missing CRM acceptance cases and implement independently verified tests.",
+        "Review AI-generated Playwright tests for invented selectors, shallow assertions and sensitive test data."
+      ],
+      "negative": [
+        "Measure tool trajectories and final outcomes for an autonomous agent.",
+        "Score retrieval relevance and grounded answers on labeled questions."
+      ]
     }
   ]
 }
