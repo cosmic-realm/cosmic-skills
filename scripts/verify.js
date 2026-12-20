@@ -10,6 +10,7 @@ const data=JSON.parse(fs.readFileSync(file,'utf8'));
 const update=process.argv.includes('--update');
 if(!update) validateCatalog(data.skills);
 require('../bin/adapters').validateRegistry();
+require('../bin/profiles').validateProfiles();
 const errors=[];
 const discovered=[];
 function walkSkills(dir) {

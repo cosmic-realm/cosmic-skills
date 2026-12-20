@@ -70,3 +70,13 @@ When evaluating a supported agent/version, record the version and run every posi
 - Context size: each individual skill body remains below 1,200 estimated tokens.
 
 Do not compare agents using different prompts, tool permissions, model settings, or repository snapshots. Record false positives and missed activations as regression cases.
+
+## Context measurements and optimization reviews
+
+The [P3 context registry and guide](context-engineering.md) separate exact source
+sizes from approximate token estimates, which do not establish provider billing.
+Regenerate the derived context registry after an authorized canonical skill change
+and validate it in CI. Keep core safety and routing boundaries self-contained;
+section repetition or lexical similarity is not enough evidence to delete or merge
+instructions. Optional profiles and advisory candidates must never narrow native
+discovery without an explicit user choice.

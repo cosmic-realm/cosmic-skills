@@ -135,3 +135,20 @@ MIT license.
 ## Skill routing evaluation (offline)
 
 The [routing evaluation framework](evals/README.md) adds an advisory routing registry, 2,064 synthetic-draft behavioral cases, trace normalization, deterministic scoring and budgeted pilot planning. The original 1,030 prompts remain intact. Run `npm run eval:validate` or `npm run eval:diagnose`; neither invokes an AI provider. Live performance is not yet measured.
+
+## Context optimization (P3)
+
+See [context engineering](docs/context-engineering.md) for deterministic offline
+footprint measurements, additive workspace profiles, advisory planning and
+optimization reviews. The complete catalogue and original installation defaults
+are unchanged. All measurements are estimates unless independently imported;
+no live model evaluation is performed.
+
+```sh
+npm run context:validate
+npm run context:audit
+node bin/install.js --list-profiles
+node bin/install.js --tool codex --profile java-saas --dry-run
+npm run context:plan -- --task "Implement tenant isolation" --profile java-saas
+npm run context:benchmark
+```
