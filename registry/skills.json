@@ -1721,6 +1721,366 @@
       "sha256": "42264c3b1f5c7a2d230c52778e48da57778cad0851e73b3da3d87bec593df5f4",
       "domain": "security",
       "path": "skills/security/vulnerability-disclosure-management"
+    },
+    {
+      "name": "relational-data-modeling",
+      "pack": "relational-database-engineering",
+      "description": "Designs vendor-neutral logical relational models, entity relationships and enforceable data invariants. Use when turning domain requirements into a logical relational schema. Do not use when choosing engine-specific types or optimizing existing queries.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "5f297f93bf1996924facf9f7381e2b862c4f85698fa8f81d678ad38d737626e4",
+      "domain": "database",
+      "path": "skills/database/relational-data-modeling"
+    },
+    {
+      "name": "postgresql-schema-design",
+      "pack": "relational-database-engineering",
+      "description": "Implements PostgreSQL-specific tables, types, constraints, schemas and indexes from application requirements. Use when creating or reviewing PostgreSQL physical schemas. Do not use when performing online migration or diagnosing existing query plans.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "9a88164ba02fb5d83de532a424c0b1cce5b8270bfef3f1231f8b84bca98b1ede",
+      "domain": "database",
+      "path": "skills/database/postgresql-schema-design"
+    },
+    {
+      "name": "postgresql-query-optimization",
+      "pack": "relational-database-engineering",
+      "description": "Diagnoses PostgreSQL query bottlenecks using plan evidence, statistics and workload-aware indexes. Use when a PostgreSQL query or database workload has measured performance issues. Do not use when creating a new schema or tuning application connection pools.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "e79cfb3f1ddb4c0da434893401cfe83d70bdda23f721610a648afa5ffe695691",
+      "domain": "database",
+      "path": "skills/database/postgresql-query-optimization"
+    },
+    {
+      "name": "postgresql-migrations",
+      "pack": "relational-database-engineering",
+      "description": "Plans and verifies versioned PostgreSQL schema evolution with compatibility, lock and backfill controls. Use when changing a live or existing PostgreSQL schema safely. Do not use when designing greenfield tables or migrating between database engines.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "31cd8d0a9ae22e0031e80bf66faf4e98db1a958423e6297e823c8fa2351932b9",
+      "domain": "database",
+      "path": "skills/database/postgresql-migrations"
+    },
+    {
+      "name": "advanced-sql-engineering",
+      "pack": "relational-database-engineering",
+      "description": "Authors correct complex SQL using joins, CTEs, window functions, aggregates and deterministic pagination. Use when implementing analytical or operational SQL expressions. Do not use when tuning a measured engine-specific query bottleneck.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "be26d9a54c728bc1e114487cc5160d9d131d5e94e4662245c4630f270ed7c5ea",
+      "domain": "database",
+      "path": "skills/database/advanced-sql-engineering"
+    },
+    {
+      "name": "database-concurrency-control",
+      "pack": "relational-database-engineering",
+      "description": "Diagnoses database-level isolation anomalies, lock waits, deadlocks and concurrent write invariants. Use when investigating database transaction contention or choosing isolation and locking mechanisms. Do not use when designing application business transaction boundaries.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "3d491bbccecfbdfc44c3eaeb10e4ae171a588294b0399e0f2e1c39618c1f717c",
+      "domain": "database",
+      "path": "skills/database/database-concurrency-control"
+    },
+    {
+      "name": "database-connection-pooling",
+      "pack": "relational-database-engineering",
+      "description": "Sizes and configures application and database connection pools with timeout, compatibility and saturation evidence. Use when investigating connection exhaustion or configuring HikariCP or PgBouncer. Do not use when optimizing query execution plans or forecasting general infrastructure capacity.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "767aa8862fb4c881a4004ae9229cacd1b2edb98c5e3da06b4ece771252e3b76c",
+      "domain": "database",
+      "path": "skills/database/database-connection-pooling"
+    },
+    {
+      "name": "database-multi-tenancy",
+      "pack": "relational-database-engineering",
+      "description": "Designs physical and logical tenant database placement, provisioning, scaling and recovery boundaries. Use when choosing shared tables, schema-per-tenant or database-per-tenant layouts. Do not use when implementing membership authorization or broad SaaS lifecycle.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "1a8943253f9f5f0289df6f5558961fe38e9848a9b84c91a2ce37927e5246ecb6",
+      "domain": "database",
+      "path": "skills/database/database-multi-tenancy"
+    },
+    {
+      "name": "mongodb-data-modeling",
+      "pack": "nosql-search-engineering",
+      "description": "Designs MongoDB document schemas, aggregate boundaries, validation and access-pattern-driven indexes. Use when creating or changing MongoDB collection structures. Do not use when diagnosing existing MongoDB query performance or choosing relational schemas.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "21630e01d34446b54e89ff447ba964281acb7a7d285643b0c46efce276f20698",
+      "domain": "database",
+      "path": "skills/database/mongodb-data-modeling"
+    },
+    {
+      "name": "mongodb-query-optimization",
+      "pack": "nosql-search-engineering",
+      "description": "Improves MongoDB find and aggregation workloads using explain statistics, index selectivity and measured execution. Use when diagnosing slow MongoDB queries or aggregations. Do not use when choosing initial document schema or operating shard topology.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "cfae023f300923fa983a4c3a3d9df53cb0b8868612565e308510b318bb0dff84",
+      "domain": "database",
+      "path": "skills/database/mongodb-query-optimization"
+    },
+    {
+      "name": "redis-cluster-operations",
+      "pack": "nosql-search-engineering",
+      "description": "Plans Redis topology, replication, failover, slot placement, persistence and safe cluster changes. Use when operating Redis Cluster or Sentinel deployments. Do not use when designing application cache keys and TTLs.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "f45efe6c022317c715d766ae1e3b55c1f6fbc56c44e629193851e1e4e3333d59",
+      "domain": "database",
+      "path": "skills/database/redis-cluster-operations"
+    },
+    {
+      "name": "search-index-engineering",
+      "pack": "nosql-search-engineering",
+      "description": "Designs text-search indexes, mappings, analyzers and reindex lifecycle with relevance and freshness checks. Use when implementing or operating Elasticsearch/OpenSearch full-text indexes. Do not use when building vector similarity indexes or RAG retrieval pipelines.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "fb9baf15adafc20709e66ad6ee4de13007ace47a468f3351225809856f8605ea",
+      "domain": "database",
+      "path": "skills/database/search-index-engineering"
+    },
+    {
+      "name": "distributed-nosql-modeling",
+      "pack": "nosql-search-engineering",
+      "description": "Designs access-pattern-specific wide-column and key-value models for Cassandra or DynamoDB with consistency and skew tradeoffs. Use when choosing keys and query layouts for a distributed NoSQL store. Do not use when designing MongoDB documents or distributed SQL transactions.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "920bd20ddd46d649a1c8b8f206b50dec72608bd55c7c465db054bb781518decc",
+      "domain": "database",
+      "path": "skills/database/distributed-nosql-modeling"
+    },
+    {
+      "name": "vector-database-engineering",
+      "pack": "nosql-search-engineering",
+      "description": "Designs and tunes vector storage, approximate similarity indexes, filtering and embedding lifecycle. Use when choosing or optimizing pgvector or a dedicated vector database. Do not use when designing RAG answer grounding or text-search analyzers.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "bc37a22ed7d8267866c15f5be5d3d589fdb885b7a456121510465417d0c09ff5",
+      "domain": "database",
+      "path": "skills/database/vector-database-engineering"
+    },
+    {
+      "name": "database-replication-ha",
+      "pack": "database-reliability-engineering",
+      "description": "Designs and verifies database replication topology, consistency, failover and recovery of replica health. Use when configuring primary-replica databases or diagnosing replication lag. Do not use when planning whole-system disaster recovery or database backup restores.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "ce4ace9e54d238982fc744d8972857fb1ca64508fb2434cb5c127c3f0ca8548e",
+      "domain": "database",
+      "path": "skills/database/database-replication-ha"
+    },
+    {
+      "name": "database-backup-recovery",
+      "pack": "database-reliability-engineering",
+      "description": "Plans and verifies engine-specific backups, point-in-time restoration and data integrity recovery. Use when designing or rehearsing database backup and restore procedures. Do not use when coordinating enterprise-wide disaster recovery or live replication failover.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "ef5d590ab396287552a713418219410d0805aaafa09f7b5425136f3c5c4a4a33",
+      "domain": "database",
+      "path": "skills/database/database-backup-recovery"
+    },
+    {
+      "name": "database-partitioning",
+      "pack": "database-reliability-engineering",
+      "description": "Designs table-level partition schemes, pruning and bounded partition lifecycle for relational workloads. Use when partitioning a large table or managing partition retention. Do not use when distributing records among independent database shards.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "ab8fc2f0a0899af72cc0f51f14473de07d0a770485e52235298fe3fa0e82732a",
+      "domain": "database",
+      "path": "skills/database/database-partitioning"
+    },
+    {
+      "name": "database-sharding",
+      "pack": "database-reliability-engineering",
+      "description": "Designs independent shard placement, routing, rebalancing and cross-shard consistency tradeoffs. Use when horizontally distributing database data across shards. Do not use when partitioning tables within one database or simply configuring replicas.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "e733c87aa857072baccfb70f2dff571253e08dbea9d6d4a47cf6ebfdd103ad74",
+      "domain": "database",
+      "path": "skills/database/database-sharding"
+    },
+    {
+      "name": "distributed-sql-engineering",
+      "pack": "database-reliability-engineering",
+      "description": "Evaluates and implements distributed relational workloads with topology, consensus, locality, transaction retry and failure tradeoffs. Use when choosing or operating distributed SQL for relational consistency across nodes. Do not use when designing application-managed shards or ordinary local transactions.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "8c2a931a2b5e07cef90338a7576e0c63f61d6425ab1573e3e35e39a18c558a76",
+      "domain": "database",
+      "path": "skills/database/distributed-sql-engineering"
+    },
+    {
+      "name": "database-observability",
+      "pack": "database-reliability-engineering",
+      "description": "Designs engine-specific database diagnostics and health signals for query, lock, connection, replication and storage behavior. Use when instrumenting database health dashboards or diagnosing database-wide resource issues. Do not use when optimizing a specific SQL query or configuring general telemetry transport.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "a72669ef9dafcc077f1e720a667c810bb65ed70ca79d90392994b5c127dddd4f",
+      "domain": "database",
+      "path": "skills/database/database-observability"
+    },
+    {
+      "name": "database-engine-migration",
+      "pack": "database-reliability-engineering",
+      "description": "Plans cross-engine data and application compatibility migrations with reconciliation and controlled cutover. Use when moving a database workload to a different engine or managed platform with data migration. Do not use when performing ordinary PostgreSQL schema evolution.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "5c9b990d932a42fea356d4acf61b097e70b901c45e0dfd344f7a7e808af709a5",
+      "domain": "database",
+      "path": "skills/database/database-engine-migration"
+    },
+    {
+      "name": "data-pipeline-architecture",
+      "pack": "data-pipeline-engineering",
+      "description": "Designs source-to-destination data flow with ingestion, processing, storage, ownership and reliability contracts. Use when planning a new analytical or operational data pipeline architecture. Do not use when implementing one ETL job or scheduling an existing pipeline.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "c3269ceb9b4ba1c464a2ee137c725688c0b4285fcbba1fd7d767769eca652d22",
+      "domain": "database",
+      "path": "skills/database/data-pipeline-architecture"
+    },
+    {
+      "name": "batch-etl-elt",
+      "pack": "data-pipeline-engineering",
+      "description": "Implements repeatable batch extraction, transformation and load with checkpoints, idempotence and reconciliation. Use when building or correcting a specific batch data ingestion/transform job. Do not use when designing whole data platform architecture or stream event-time windows.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "d7facf91daf3aeb300160cc6c6108bd1427a16895f9501b7bbd1c0a279cbdb4f",
+      "domain": "database",
+      "path": "skills/database/batch-etl-elt"
+    },
+    {
+      "name": "change-data-capture",
+      "pack": "data-pipeline-engineering",
+      "description": "Configures database log-based change capture with snapshot consistency, offsets, deletes and sink replay semantics. Use when building or diagnosing CDC connectors such as Debezium. Do not use when designing application event contracts or performing a one-time database migration.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "14ef43e2123b4863426b1d62d9bba6faf3fb0eea5ed31866fec7093a00d02307",
+      "domain": "database",
+      "path": "skills/database/change-data-capture"
+    },
+    {
+      "name": "stream-processing",
+      "pack": "data-pipeline-engineering",
+      "description": "Designs stateful event-time transformations, windows, watermark and checkpoint recovery for real-time data pipelines. Use when processing streaming data with Kafka Streams, Flink or Spark. Do not use when creating backend queue-driven business workflows or database CDC connectors.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "6744c25a8a5d8a9acab2e01439ed5e06229b1270a0fad7f29826a148e8353416",
+      "domain": "database",
+      "path": "skills/database/stream-processing"
+    },
+    {
+      "name": "data-orchestration",
+      "pack": "data-pipeline-engineering",
+      "description": "Defines dependency-aware data workflow scheduling, retries, interval semantics and controlled backfills. Use when implementing Airflow, Dagster or Prefect data orchestration. Do not use when designing data transformation logic or general application cron jobs.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "ebd1d8fa7f08f89df92e471b06d42cac697913dce72d6e59ef0be3fe8262a565",
+      "domain": "database",
+      "path": "skills/database/data-orchestration"
+    },
+    {
+      "name": "data-contracts-schema-evolution",
+      "pack": "data-pipeline-engineering",
+      "description": "Defines versioned dataset/event schemas, compatibility rules and producer-consumer rollout agreements. Use when changing shared data schemas or introducing pipeline data contracts. Do not use when changing physical database schema or HTTP API contracts.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "72c3eac393958502716b7390866b69410d09937ac1377d04eae4898bdb4bb1ed",
+      "domain": "database",
+      "path": "skills/database/data-contracts-schema-evolution"
+    },
+    {
+      "name": "data-quality-engineering",
+      "pack": "data-pipeline-engineering",
+      "description": "Defines and executes dataset quality checks, reconciliation and exception handling across pipeline boundaries. Use when validating analytics or pipeline datasets for completeness, freshness and correctness. Do not use when testing application database transaction integrity or observing pipeline runtime health.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "0749508875468a7a3bfc725d9bcc4a88a7f25fc357fb2f00854cf0a5547e9802",
+      "domain": "database",
+      "path": "skills/database/data-quality-engineering"
+    },
+    {
+      "name": "data-observability-lineage",
+      "pack": "data-pipeline-engineering",
+      "description": "Maps dataset dependencies and monitors freshness, volume, schema and pipeline run health for impact analysis. Use when adding data lineage instrumentation or diagnosing data pipeline health. Do not use when writing business data validation checks or database dashboards.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "1f84c4f7996c449211b8de90906156126534b515cd078b398b4c74ca8e780e08",
+      "domain": "database",
+      "path": "skills/database/data-observability-lineage"
+    },
+    {
+      "name": "data-governance-catalog",
+      "pack": "data-pipeline-engineering",
+      "description": "Designs dataset ownership, metadata, classification, business glossary and governed data discovery processes. Use when establishing a data catalog or stewardship and classification model. Do not use when implementing application deletion or configuring lineage collection.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "95e93f0219ad316a3a8cae73f71a1c0db67ed8ab997f27b485a3e7c797bcd833",
+      "domain": "database",
+      "path": "skills/database/data-governance-catalog"
+    },
+    {
+      "name": "dimensional-data-modeling",
+      "pack": "analytics-data-platform",
+      "description": "Designs analytical facts, dimensions, grains and history semantics for consistent business analysis. Use when creating star schemas or conformed analytical dimensions. Do not use when designing transactional tables or defining semantic metrics on existing models.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "471ab28c86ab2a5a1ecdf7df732b7fdb3d6b727864fe1126cfe73a985f2498eb",
+      "domain": "database",
+      "path": "skills/database/dimensional-data-modeling"
+    },
+    {
+      "name": "data-warehouse-engineering",
+      "pack": "analytics-data-platform",
+      "description": "Designs analytical warehouse workloads, storage layout, compute isolation and performance/cost controls. Use when architecting or optimizing BigQuery, Snowflake or Redshift warehouse workloads. Do not use when designing lakehouse table formats or dimensional business models.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "1fe10740ed4e69afefc330ed9e622f5a0bf45b5502325092ee894542918cc3a2",
+      "domain": "database",
+      "path": "skills/database/data-warehouse-engineering"
+    },
+    {
+      "name": "lakehouse-engineering",
+      "pack": "analytics-data-platform",
+      "description": "Designs Iceberg or Delta Lake table lifecycle with snapshots, schema evolution, file maintenance and catalog consistency. Use when implementing transactional lakehouse tables on object storage. Do not use when tuning physical columnar file encoding or designing a managed warehouse.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "d03f294425c7c7271f159f227954131d9aef79b123dcb57af1fc611fbb0b0744",
+      "domain": "database",
+      "path": "skills/database/lakehouse-engineering"
+    },
+    {
+      "name": "analytics-transformation-dbt",
+      "pack": "analytics-data-platform",
+      "description": "Develops tested dbt staging, intermediate and mart models with incremental and snapshot semantics. Use when building or optimizing transformations in a dbt project. Do not use when designing a whole ingestion pipeline or dashboard semantic layer.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "8d63913ffa153527354691052698ae0dda62f4a890a71f4bd72912828ec8efd1",
+      "domain": "database",
+      "path": "skills/database/analytics-transformation-dbt"
+    },
+    {
+      "name": "analytics-semantic-modeling",
+      "pack": "analytics-data-platform",
+      "description": "Defines reusable business metrics, entity relationships and aggregation semantics for governed reporting. Use when building a shared semantic layer or standardizing analytical metric definitions. Do not use when designing physical fact tables or implementing general frontend dashboards.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "292652b21a0eca3edab7a0a22a267ce7b32e9dc4b76d1e686e38b61177e0b083",
+      "domain": "database",
+      "path": "skills/database/analytics-semantic-modeling"
+    },
+    {
+      "name": "columnar-data-format-engineering",
+      "pack": "analytics-data-platform",
+      "description": "Chooses and tunes columnar file layout and in-memory interchange with schema and read/write benchmarks. Use when optimizing Parquet or Arrow data representation and file organization. Do not use when designing transactional lakehouse catalog/snapshot behavior.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "f20280f5326d6c259c355855b1927dfc53b3e7b4e4acaad5203efb5ae8ef1ad8",
+      "domain": "database",
+      "path": "skills/database/columnar-data-format-engineering"
     }
   ],
   "source_repository": "https://github.com/cosmic-realm/backend-engineering-agent-skills",
