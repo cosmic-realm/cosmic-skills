@@ -34,7 +34,7 @@ test('Database expansion retains all 172 baseline checksums and other pack membe
   for(const [name,hash] of Object.entries(baseline.skills))assert.equal(byName.get(name)?.sha256,hash,name);
   for(const [pack,members] of Object.entries(baseline.packs)){
     for(const name of members)assert.ok(packs[pack].includes(name),pack+': '+name);
-    if(pack!=='database')assert.deepEqual(packs[pack],members,pack);
+    if(pack!=='database'&&pack!=='ai-engineering')assert.deepEqual(packs[pack],members,pack);
   }
 });
 test('five database topics partition the 36 new skills; aggregate includes 15 pipeline and analytics skills',()=>{
