@@ -121,3 +121,7 @@ Repository tests verify content and installation integrity, not live client comp
 - Add installation workflows and versioned releases as the library matures.
 
 MIT license.
+
+## Skill routing evaluation (offline)
+
+The [routing evaluation framework](evals/README.md) adds an advisory routing registry, 2,064 synthetic-draft behavioral cases, trace normalization, deterministic scoring and budgeted pilot planning. The original 1,030 prompts remain intact. Run `npm run eval:validate` or `npm run eval:diagnose`; neither invokes an AI provider. Live performance is not yet measured.
