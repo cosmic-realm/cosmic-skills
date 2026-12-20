@@ -26,5 +26,8 @@
   "scripts": {
     "verify": "node scripts/verify.js",
     "test": "node scripts/verify.js && node --test test/*.test.js"
+  },
+  "devDependencies": {
+    "yaml": "2.9.1"
   }
 }

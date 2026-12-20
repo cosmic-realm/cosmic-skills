@@ -22,6 +22,7 @@ Cosmic Skills contains **272 skills**, including the initial **58 skills** from 
 Clone this repository and run these commands from its root with Node.js 18 or newer.
 
 ```sh
+npm ci --ignore-scripts
 npm test
 node bin/install.js --list
 node bin/install.js --tool codex --pack backend --dry-run
@@ -29,7 +30,7 @@ node bin/install.js --tool codex --pack backend --dir /path/to/project
 node bin/install.js --tool claude --skill agent-evaluation --dir /path/to/project
 ```
 
-Use an existing project directory. The installer supports individual skills, domain and topic packs, project or global scope, dry runs, check-updates, updates, and uninstall. Original supported target paths are listed in [agent locations](docs/agent-locations.md). Live compatibility with agent versions still requires evaluation. The installer retains the previous ownership manifest to support existing installations and protects user-edited folders by default.
+Use an existing project directory. The installer supports individual skills, domain and topic packs, project or global scope, dry runs, check-updates, updates, and uninstall. Original supported target paths are listed in [agent locations](docs/agent-locations.md). Live compatibility with agent versions still requires evaluation. The installer retains the previous ownership manifest to support existing installations and protects user-edited folders by default. Selected source checksums are verified before any install or update; unsafe paths and malformed manifests fail closed. See [installation security and recovery](docs/installation-security.md) before recovering an interrupted operation.
 
 ## Frontend pack
 

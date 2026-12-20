@@ -11,8 +11,7 @@ test('every catalogued skill has activation, exclusion, measurable criteria, and
   for (const skill of catalog.skills) {
     const file = path.join(root, skill.path, 'SKILL.md');
     const content = fs.readFileSync(file, 'utf8');
-    const frontmatter = (content.match(/^---\r?\n([\s\S]*?)\r?\n---/) || [])[1] || '';
-    const description = (frontmatter.match(/^description:\s*(.+)$/m) || [])[1] || '';
+    const { description } = require('../scripts/frontmatter').parseFrontmatter(content);
     assert.match(description, /Use (?:when|for|before|during|after) .*Do not use when/i, `${skill.name}: routing description`);
     for (const heading of ['## Activation','## When not to use','## Workflow','## Success criteria (measurable)','## Guardrails','## Context budget','## References']) {
       assert.ok(content.includes(heading), `${skill.name}: missing ${heading}`);

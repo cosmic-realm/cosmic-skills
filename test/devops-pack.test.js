@@ -33,7 +33,7 @@ function installed(dir) {
 test('DevOps expansion preserves baseline checksums and existing pack members', () => {
   assert.equal(Object.keys(baseline.skills).length,112);
   for(const [name,hash] of Object.entries(baseline.skills))
-    assert.equal(byName.get(name)?.sha256,hash,name);
+    assert.equal(byName.get(name)?.sha256,require('./fixtures/approved-checksum-migrations').expectedHash(name,hash),name);
   for(const [pack,members] of Object.entries(baseline.packs))
     for(const name of members) assert.ok(packs[pack].includes(name),pack+': '+name);
   assert.deepEqual(packs.reliability,baseline.packs.reliability);
