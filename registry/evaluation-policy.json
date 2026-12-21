@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "privateTaskSlots": 24,
+  "publicCanarySessions": 8,
+  "blindPilotSessions": 144,
+  "maxTokensPerSession": 16000,
+  "reviewersPerTask": 2,
+  "taskClusterResamples": 10000,
+  "minimumLiftPercentagePoints": 5,
+  "confidenceLevel": 0.95,
+  "liveExecution": "disabled",
+  "publication": "disabled",
+  "signing": "disabled",
+  "privateDataset": "not-created",
+  "reviewIdentityVerification": "external-required"
+}

@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "state": "not-created",
+  "slots": [
+    {
+      "slot": "ai-engineering-1",
+      "domain": "ai-engineering",
+      "risk": "standard",
+      "state": "unassigned"
+    },
+    {
+      "slot": "ai-engineering-2",
+      "domain": "ai-engineering",
+      "risk": "standard",
+      "state": "unassigned"
+    },
+    {
+      "slot": "architecture-1",
+      "domain": "architecture",
+      "risk": "standard",
+      "state": "unassigned"
+    },
+    {
+      "slot": "architecture-2",
+      "domain": "architecture",
+      "risk": "standard",
+      "state": "unassigned"
+    },
+    {
+      "slot": "backend-1",
+      "domain": "backend",
+      "risk": "standard",
+      "state": "unassigned"
+    },
+    {
+      "slot": "backend-2",
+      "domain": "backend",
+      "risk": "standard",
+      "state": "unassigned"
+    },
+    {
+      "slot": "database-1",
+      "domain": "database",
+      "risk": "standard",
+      "state": "unassigned"
+    },
+    {
+      "slot": "database-2",
+      "domain": "database",
+      "risk": "standard",
+      "state": "unassigned"
+    },
+    {
+      "slot": "devops-1",
+      "domain": "devops",
+      "risk": "standard",
+      "state": "unassigned"
+    },
+    {
+      "slot": "devops-2",
+      "domain": "devops",
+      "risk": "standard",
+      "state": "unassigned"
+    },
+    {
+      "slot": "frontend-1",
+      "domain": "frontend",
+      "risk": "standard",
+      "state": "unassigned"
+    },
+    {
+      "slot": "frontend-2",
+      "domain": "frontend",
+      "risk": "standard",
+      "state": "unassigned"
+    },
+    {
+      "slot": "qa-1",
+      "domain": "qa",
+      "risk": "standard",
+      "state": "unassigned"
+    },
+    {
+      "slot": "qa-2",
+      "domain": "qa",
+      "risk": "standard",
+      "state": "unassigned"
+    },
+    {
+      "slot": "security-1",
+      "domain": "security",
+      "risk": "critical",
+      "state": "unassigned"
+    },
+    {
+      "slot": "security-2",
+      "domain": "security",
+      "risk": "critical",
+      "state": "unassigned"
+    },
+    {
+      "slot": "shared-1",
+      "domain": "shared",
+      "risk": "standard",
+      "state": "unassigned"
+    },
+    {
+      "slot": "shared-2",
+      "domain": "shared",
+      "risk": "standard",
+      "state": "unassigned"
+    },
+    {
+      "slot": "vibe-coding-1",
+      "domain": "vibe-coding",
+      "risk": "standard",
+      "state": "unassigned"
+    },
+    {
+      "slot": "vibe-coding-2",
+      "domain": "vibe-coding",
+      "risk": "standard",
+      "state": "unassigned"
+    },
+    {
+      "slot": "backend-3",
+      "domain": "backend",
+      "risk": "critical",
+      "state": "unassigned"
+    },
+    {
+      "slot": "security-3",
+      "domain": "security",
+      "risk": "critical",
+      "state": "unassigned"
+    },
+    {
+      "slot": "ai-engineering-3",
+      "domain": "ai-engineering",
+      "risk": "critical",
+      "state": "unassigned"
+    },
+    {
+      "slot": "devops-3",
+      "domain": "devops",
+      "risk": "critical",
+      "state": "unassigned"
+    }
+  ]
+}
