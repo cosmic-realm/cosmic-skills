@@ -1,6 +1,6 @@
 ---
 name: rag-engineering
-description: Build a permission-aware retrieval pipeline. Use when indexing and citing private documents. Do not use when benchmarking existing retrievers.
+description: "Use for Build, permission-aware, pipeline, indexing, citing, private, documents. Do not use when benchmarking retrievers."
 ---
 
 # RAG Engineering

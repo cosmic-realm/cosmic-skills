@@ -1,6 +1,6 @@
 ---
 name: project-constitution-engineering
-description: Defines durable cross-feature engineering principles with enforceable quality requirements and exception ownership. Use when establishing shared development policy before feature-level planning. Do not use when writing one feature specification or configuring a particular agent client.
+description: "Use for durable, cross-feature, principles, enforceable, exception, ownership, establishing. Do not use when one feature specification or configuring particular agent."
 ---
 
 # Project Constitution Engineering

@@ -1,6 +1,6 @@
 ---
 name: kubernetes-networking
-description: Diagnoses Kubernetes service discovery, CNI connectivity, ingress and Gateway API routing with network policy boundaries. Use when a Kubernetes workload has a DNS, routing, service exposure or policy failure. Do not use when the fault is general host TLS or ordinary workload deployment.
+description: "Use for discovery, CNI, connectivity, ingress, Gateway, DNS, exposure. Do not use when fault is host or workload deployment."
 ---
 
 # Kubernetes Networking

@@ -1,6 +1,6 @@
 ---
 name: observability-opentelemetry
-description: Adds useful logs, metrics, and distributed traces to Java/Spring services with OpenTelemetry and production-safe telemetry design. Use when instrumenting or debugging service health. Do not use when the task is JVM profiling or full release-readiness audit.
+description: "Use for Adds, useful, logs, distributed, telemetry, instrumenting, health. Do not use when JVM profiling or release-readiness audit."
 ---
 
 # Observability Opentelemetry

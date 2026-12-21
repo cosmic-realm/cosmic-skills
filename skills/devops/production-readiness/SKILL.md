@@ -1,6 +1,6 @@
 ---
 name: production-readiness
-description: Audits a backend service before production for reliability, security, performance, operational readiness, and safe rollout. Use before release or launch. Do not use when the task is single feature implementation or active incident root-cause debugging.
+description: "Use for before, reliability, performance, operational, rollout, release, launch. Do not use when single feature implementation or active incident root-cause."
 ---
 
 # Production Readiness

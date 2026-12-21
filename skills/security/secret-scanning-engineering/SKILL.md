@@ -1,6 +1,6 @@
 ---
 name: secret-scanning-engineering
-description: Configures repository credential detection, push protection and safe exposure-remediation workflows. Use when detecting hardcoded keys in authorized repositories or tuning secret scanning gates. Do not use when deploying a secret manager or rotating infrastructure secrets.
+description: "Use for credential, push, protection, detecting, hardcoded, keys, repositories. Do not use when deploying secret manager or rotating infrastructure secrets."
 ---
 
 # Secret Scanning Engineering

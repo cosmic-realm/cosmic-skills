@@ -1,6 +1,6 @@
 ---
 name: prometheus-grafana-monitoring
-description: Builds and validates infrastructure and service metrics, PromQL rules and operational dashboards. Use when creating Prometheus scraping, query or Grafana monitoring configuration. Do not use when instrumenting application traces or defining on-call alert routing.
+description: "Use for metrics, PromQL, rules, operational, dashboards, scraping, query. Do not use when instrumenting traces or defining on-call alert."
 ---
 
 # Prometheus and Grafana Monitoring

@@ -1,6 +1,6 @@
 ---
 name: frontend-authentication
-description: Integrates browser sign-in, logout, session expiry, permission-aware navigation and authenticated user experience. Use when implementing frontend identity flows or tenant switching against an existing auth service. Do not use when designing identity protocols or backend authorization enforcement.
+description: "Use for logout, expiry, navigation, authenticated, experience, switching, auth. Do not use when identity protocols or backend authorization enforcement."
 ---
 
 # Frontend Authentication

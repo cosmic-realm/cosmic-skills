@@ -1,6 +1,6 @@
 ---
 name: gitops-delivery
-description: Configures declarative GitOps reconciliation, environment promotion, drift handling and controller access for Kubernetes. Use when implementing Argo CD or Flux desired-state delivery. Do not use when creating Helm chart templates or progressive rollout analysis.
+description: "Use for declarative, drift, controller, Argo, CD, Flux, desired-state. Do not use when creating Helm chart or progressive rollout analysis."
 ---
 
 # GitOps Delivery

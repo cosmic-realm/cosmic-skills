@@ -1,6 +1,6 @@
 ---
 name: spring-boot-engineering
-description: Builds and reviews Spring Boot services using supported project versions, configuration, dependency injection, Actuator, and production conventions. Use for Spring Boot application implementation or upgrades. Do not use when the task is core Java language questions or dedicated Spring Security configuration.
+description: "Use for configuration, dependency, injection, Actuator, upgrades. Do not use when Java language questions or Spring Security configuration."
 ---
 
 # Spring Boot Engineering

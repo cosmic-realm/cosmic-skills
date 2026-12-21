@@ -1,6 +1,6 @@
 ---
 name: frontend-security
-description: Reviews browser trust boundaries, DOM injection, client-visible secrets, storage, content security and cross-origin interactions. Use when implementing or remediating frontend browser security controls. Do not use when the primary task is the backend threat model or login UX.
+description: "Use for trust, DOM, client-visible, content, cross-origin, interactions, remediating. Do not use when backend threat model or login UX."
 ---
 
 # Frontend Security

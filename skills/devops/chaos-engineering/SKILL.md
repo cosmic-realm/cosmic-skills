@@ -1,6 +1,6 @@
 ---
 name: chaos-engineering
-description: Design a bounded resilience experiment. Use when testing a specific failure hypothesis. Do not use when responding to an active outage.
+description: "Use for Design, bounded, resilience, experiment, testing, failure, hypothesis. Do not use when responding to active outage."
 ---
 
 # Chaos Engineering

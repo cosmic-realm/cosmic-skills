@@ -1,6 +1,6 @@
 ---
 name: ai-assisted-refactoring
-description: Uses AI to perform bounded behavior-preserving transformations with regression evidence. Use when restructuring existing code without changing intended behavior. Do not use when fixing a specific defect or incrementally replacing a legacy subsystem.
+description: "Use for Uses, perform, behavior-preserving, transformations, regression, restructuring, intended. Do not use when fixing specific defect or incrementally replacing legacy."
 ---
 
 # Ai Assisted Refactoring

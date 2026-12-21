@@ -1,6 +1,6 @@
 ---
 name: linux-operations
-description: Diagnoses Linux service, process, filesystem and resource failures with read-only host evidence. Use when a Linux host or systemd service is unhealthy. Do not use when the fault is isolated to application code or cluster scheduling.
+description: "Use for process, filesystem, failures, read-only, host, systemd, unhealthy. Do not use when fault is to or cluster scheduling."
 ---
 
 # Linux Operations

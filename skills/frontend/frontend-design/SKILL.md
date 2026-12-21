@@ -1,6 +1,6 @@
 ---
 name: frontend-design
-description: Designs purposeful interfaces from user tasks, content hierarchy, visual composition and interaction requirements. Use when creating or revising product UI or a responsive visual direction. Do not use when the main goal is correcting layout mechanics or building reusable token infrastructure.
+description: "Use for purposeful, interfaces, content, hierarchy, composition, revising, responsive. Do not use when correcting layout mechanics or building reusable token."
 ---
 
 # Frontend Design

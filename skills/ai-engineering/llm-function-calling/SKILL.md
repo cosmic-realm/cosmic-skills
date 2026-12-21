@@ -1,6 +1,6 @@
 ---
 name: llm-function-calling
-description: Implements model function-call contracts and typed dispatch within an application. Use when connecting a model output to application functions. Do not use when integrating MCP transport or designing tool authorization policy.
+description: "Use for function-call, contracts, typed, dispatch, connecting, output, functions. Do not use when integrating MCP transport or designing tool authorization."
 ---
 
 # Llm Function Calling

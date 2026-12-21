@@ -1,6 +1,6 @@
 ---
 name: backend-architecture
-description: Designs maintainable Java backend architecture, module boundaries, dependency direction, and production trade-offs. Use when creating or refactoring backend services, modules, or system boundaries. Do not use when the task is single-defect debugging or end-to-end distributed system design.
+description: "Use for Java, dependency, trade-offs. Do not use when single-defect debugging or end-to-end distributed system."
 ---
 
 # Backend Architecture

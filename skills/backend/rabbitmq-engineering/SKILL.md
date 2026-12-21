@@ -1,6 +1,6 @@
 ---
 name: rabbitmq-engineering
-description: Implements RabbitMQ AMQP topology, queue delivery, publisher confirms, bounded consumers and retry policies. Use when configuring RabbitMQ or Spring AMQP. Do not use when designing broker-neutral event contracts or Kafka partition processing.
+description: "Use for queue, delivery, publisher, confirms, consumers, retry, AMQP. Do not use when broker-neutral event contracts or Kafka partition processing."
 ---
 
 # Rabbitmq Engineering

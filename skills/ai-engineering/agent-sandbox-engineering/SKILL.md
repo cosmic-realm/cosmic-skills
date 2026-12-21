@@ -1,6 +1,6 @@
 ---
 name: agent-sandbox-engineering
-description: Designs isolated execution environments for agent-generated code and files. Use when running agent commands with least-privileged compute and egress. Do not use when designing general infrastructure or model tool policy.
+description: "Use for agent-generated, files, running, commands, least-privileged, compute, egress. Do not use when infrastructure or model tool policy."
 ---
 
 # Agent Sandbox Engineering

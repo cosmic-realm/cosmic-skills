@@ -1,6 +1,6 @@
 ---
 name: tailwindcss-engineering
-description: Implements Tailwind utilities, theme tokens, responsive variants and class generation. Use when styling with Tailwind or diagnosing its generated CSS, theme or version migration. Do not use when raw CSS layout or overall visual design is the primary concern.
+description: "Use for utilities, tokens, variants, class, styling, Tailwind, theme. Do not use when raw CSS layout or overall visual design."
 ---
 
 # Tailwind CSS Engineering

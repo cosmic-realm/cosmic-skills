@@ -1,6 +1,6 @@
 ---
 name: coding-agent-config-regression
-description: Verifies changes to coding-agent instructions settings and permissions against a fixed behavioral contract. Use when testing configuration changes before adopting them across development workspaces. Do not use when authoring instructions or measuring general skill routing accuracy.
+description: "Use for instructions, settings, fixed, behavioral, adopting, them, workspaces. Do not use when authoring instructions or measuring skill routing."
 ---
 
 # Coding Agent Config Regression

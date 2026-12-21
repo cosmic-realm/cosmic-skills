@@ -1,6 +1,6 @@
 ---
 name: ci-test-quality-gates
-description: Designs risk-based test stages, pass and fail thresholds, reports and test evidence for continuous integration. Use when specifying required automated QA checks for pull requests, nightly runs or releases. Do not use when building general CI infrastructure or selecting individual regression test cases.
+description: "Use for stages, pass, fail, continuous, specifying, nightly, releases. Do not use when CI infrastructure or selecting individual regression."
 ---
 
 # CI Test Quality Gates

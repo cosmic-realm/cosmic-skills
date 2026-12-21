@@ -1,6 +1,6 @@
 ---
 name: api-functional-testing
-description: Verifies REST or HTTP endpoint functionality, schema, validation, errors and observable effects using existing API testing tools. Use when testing API behavior with Postman, REST Assured or an equivalent runner. Do not use when designing endpoint contracts or conducting a security assessment.
+description: "Use for functionality, errors, observable, effects, Postman, REST, Assured. Do not use when endpoint contracts or conducting security assessment."
 ---
 
 # API Functional Testing

@@ -1,6 +1,6 @@
 ---
 name: rag-knowledge-lifecycle
-description: Maintains retrieval corpora through revision-aware indexing, refresh and deletion. Use when operating an existing knowledge ingestion and retrieval corpus. Do not use when selecting chunking or designing generic data pipelines.
+description: "Use for Maintains, corpora, revision-aware, indexing, refresh, deletion, corpus. Do not use when selecting chunking or designing generic data."
 ---
 
 # Rag Knowledge Lifecycle

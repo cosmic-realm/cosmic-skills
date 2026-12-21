@@ -1,6 +1,6 @@
 ---
 name: llm-gateway-engineering
-description: Operates a shared inference gateway with quota, timeout and failure isolation. Use when enforcing model request reliability and tenant consumption policies. Do not use when choosing model tiers or integrating an individual provider SDK.
+description: "Use for Operates, quota, timeout, enforcing, request, reliability, consumption. Do not use when choosing model tiers or integrating individual provider."
 ---
 
 # Llm Gateway Engineering

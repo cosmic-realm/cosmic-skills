@@ -1,6 +1,6 @@
 ---
 name: database-security
-description: Hardens database identities, privileges, connectivity, encryption settings and audit boundaries. Use when reviewing database access and configuration security for an application. Do not use when optimizing queries or designing general schema and migrations.
+description: "Use for identities, privileges, connectivity, encryption, settings, audit, access. Do not use when optimizing queries or designing schema and."
 ---
 
 # Database Security

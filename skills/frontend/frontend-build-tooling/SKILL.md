@@ -1,6 +1,6 @@
 ---
 name: frontend-build-tooling
-description: Configures frontend bundlers, build scripts, browser targets, environment modes and assets. Use when repairing Vite or framework build output, dependency resolution or production configuration. Do not use when diagnosing measured browser runtime performance or deployment infrastructure.
+description: "Use for bundlers, targets, modes, assets, repairing, Vite, resolution. Do not use when diagnosing measured browser or deployment infrastructure."
 ---
 
 # Frontend Build Tooling

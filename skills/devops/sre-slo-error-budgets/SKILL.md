@@ -1,6 +1,6 @@
 ---
 name: sre-slo-error-budgets
-description: Defines customer-facing SLIs, service objectives, measurement windows and error-budget policies. Use when establishing or reviewing reliability targets and budget consumption. Do not use when implementing monitoring dashboards or responding to an active outage.
+description: "Use for customer-facing, SLIs, objectives, windows, targets, budget, consumption. Do not use when monitoring dashboards or responding to active."
 ---
 
 # SRE SLO and Error Budgets

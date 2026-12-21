@@ -1,6 +1,6 @@
 ---
 name: database-sharding
-description: Designs independent shard placement, routing, rebalancing and cross-shard consistency tradeoffs. Use when horizontally distributing database data across shards. Do not use when partitioning tables within one database or simply configuring replicas.
+description: "Use for shard, placement, rebalancing, cross-shard, horizontally, distributing, shards. Do not use when partitioning tables within or simply configuring replicas."
 ---
 
 # Database Sharding

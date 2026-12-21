@@ -1,6 +1,6 @@
 ---
 name: visual-regression-testing
-description: Creates controlled screenshot baselines, visual comparisons and review procedures for unintended UI changes. Use when detecting visual regressions in representative rendered states. Do not use when creating a new visual design or asserting general business behavior.
+description: "Use for screenshot, comparisons, unintended, detecting, representative, rendered, states. Do not use when creating visual design or asserting business behavior."
 ---
 
 # Visual Regression Testing

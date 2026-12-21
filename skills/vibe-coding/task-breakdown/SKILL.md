@@ -1,6 +1,6 @@
 ---
 name: task-breakdown
-description: Breaks approved backend work into small, dependency-aware implementation tasks with test gates and checkpoints. Use after requirements are understood and before multi-step implementation. Do not use when the task is initial requirements discovery or direct implementation of a small task.
+description: "Use for Breaks, approved, checkpoints, requirements, understood, before, multi-step. Do not use when initial requirements discovery or direct implementation of."
 ---
 
 # Task Breakdown

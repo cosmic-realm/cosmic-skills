@@ -1,6 +1,6 @@
 ---
 name: coding-agent-session-handoff
-description: Transfers a development session through a verifiable state manifest and explicit continuation boundary. Use when handing an interrupted or long-running coding task to another session or contributor. Do not use when compressing live prompt context or persisting application agent checkpoints.
+description: "Use for Transfers, verifiable, manifest, handing, interrupted, another, contributor. Do not use when compressing live prompt or persisting agent checkpoints."
 ---
 
 # Coding Agent Session Handoff

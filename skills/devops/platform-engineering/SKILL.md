@@ -1,6 +1,6 @@
 ---
 name: platform-engineering
-description: Designs internal developer platforms, service catalogs, golden paths and governed self-service infrastructure. Use when building reusable developer capabilities across teams. Do not use when configuring a single application pipeline or cluster.
+description: "Use for internal, platforms, catalogs, golden, paths, developer, teams. Do not use when single pipeline or cluster."
 ---
 
 # Platform Engineering

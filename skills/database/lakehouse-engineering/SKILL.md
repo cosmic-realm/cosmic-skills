@@ -1,6 +1,6 @@
 ---
 name: lakehouse-engineering
-description: Designs Iceberg or Delta Lake table lifecycle with snapshots, schema evolution, file maintenance and catalog consistency. Use when implementing transactional lakehouse tables on object storage. Do not use when tuning physical columnar file encoding or designing a managed warehouse.
+description: "Use for Iceberg, Delta, Lake, snapshots, evolution, maintenance, transactional. Do not use when tuning physical columnar or designing managed warehouse."
 ---
 
 # Lakehouse Engineering

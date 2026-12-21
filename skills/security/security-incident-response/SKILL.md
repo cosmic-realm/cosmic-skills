@@ -1,6 +1,6 @@
 ---
 name: security-incident-response
-description: Coordinates defensive incident triage, containment planning, evidence protection and verified recovery for suspected security events. Use when handling a suspected compromise or unauthorized access incident. Do not use when responding to an ordinary availability outage or managing an unexploited vulnerability backlog.
+description: "Use for defensive, triage, containment, protection, suspected, compromise, unauthorized. Do not use when responding to availability or managing unexploited vulnerability."
 ---
 
 # Security Incident Response

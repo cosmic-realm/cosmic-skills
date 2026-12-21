@@ -1,6 +1,6 @@
 ---
 name: appsec-requirements-asvs
-description: Turns versioned application security verification requirements into scoped acceptance criteria and evidence matrices. Use when defining or assessing product security controls against ASVS. Do not use when implementing a specific control or configuring automated scanners.
+description: "Use for Turns, scoped, acceptance, criteria, matrices, defining, assessing. Do not use when specific control or configuring automated scanners."
 ---
 
 # AppSec Requirements and ASVS

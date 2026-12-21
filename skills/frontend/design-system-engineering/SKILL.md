@@ -1,6 +1,6 @@
 ---
 name: design-system-engineering
-description: Creates design tokens, component contracts, variants, documentation and consistency checks for reusable UI. Use when establishing or extending a shared design system across screens. Do not use when designing one product page or fixing a single layout.
+description: "Use for tokens, component, variants, documentation, establishing, extending, screens. Do not use when one product page or fixing single layout."
 ---
 
 # Design System Engineering

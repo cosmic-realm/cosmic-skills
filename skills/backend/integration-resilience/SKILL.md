@@ -1,6 +1,6 @@
 ---
 name: integration-resilience
-description: Integrates third-party APIs with timeouts, retries, circuit breakers, idempotency, bulkheads, and error mapping. Use for payment, identity, notification, scheduling, or external service integrations. Do not use when the task is event-broker architecture or API contract design without an external dependency.
+description: "Use for timeouts, circuit, breakers, bulkheads, payment, notification, scheduling. Do not use when event-broker architecture or API contract design."
 ---
 
 # Integration Resilience

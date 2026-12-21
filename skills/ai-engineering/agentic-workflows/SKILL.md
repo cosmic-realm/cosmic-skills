@@ -1,6 +1,6 @@
 ---
 name: agentic-workflows
-description: Map business processes to durable steps. Use when a workflow needs approvals and compensation. Do not use when implementing a model execution loop.
+description: "Use for Map, processes, durable, steps, workflow, approvals, compensation. Do not use when model execution loop."
 ---
 
 # Agentic Workflows

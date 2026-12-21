@@ -1,6 +1,6 @@
 ---
 name: ai-agent-orchestration
-description: Plans reliable multi-agent workflows with task decomposition, bounded delegation, tool permissions, state handoff, and verification. Use when a coding task benefits from independent subagents or repeated agent workflows. Do not use when the task is single-agent edits or ordinary task checklists.
+description: "Use for decomposition, delegation, permissions, handoff, benefits, subagents, repeated. Do not use when single-agent edits or task checklists."
 ---
 
 # Ai Agent Orchestration

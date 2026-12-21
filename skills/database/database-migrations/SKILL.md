@@ -1,6 +1,6 @@
 ---
 name: database-migrations
-description: Creates safe, versioned MySQL schema migrations with Flyway or Liquibase, rollback planning, expand-contract deployment, and data backfills. Use when changing schemas or deploying database changes. Do not use when the task is initial schema modelling or SQL execution-plan tuning.
+description: "Use for MySQL, Flyway, Liquibase, rollback, expand-contract, backfills, deploying. Do not use when initial schema modelling or SQL execution-plan tuning."
 ---
 
 # Database Migrations

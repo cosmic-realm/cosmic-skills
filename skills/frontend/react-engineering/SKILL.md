@@ -1,6 +1,6 @@
 ---
 name: react-engineering
-description: Builds React component composition, props, rendering state and interaction flows. Use when implementing or refactoring React components or their local data flow. Do not use when the task chiefly concerns effect lifecycles, shared stores or rendering infrastructure.
+description: "Use for component, composition, props, rendering, interaction, components, local. Do not use when task chiefly concerns or rendering infrastructure."
 ---
 
 # React Engineering

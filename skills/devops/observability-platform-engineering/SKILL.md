@@ -1,6 +1,6 @@
 ---
 name: observability-platform-engineering
-description: Designs OpenTelemetry Collector topology and resilient telemetry pipelines with processing, sampling and export controls. Use when deploying or troubleshooting shared collectors or telemetry transport. Do not use when instrumenting application code or building specific dashboards.
+description: "Use for OpenTelemetry, Collector, resilient, sampling, export, troubleshooting, collectors. Do not use when instrumenting code or building specific dashboards."
 ---
 
 # Observability Platform Engineering

@@ -1,10 +1,1148 @@
 {
   "schemaVersion": 1,
   "baseCommit": "a8e7ecbbb6f6a2b1a6fb2cfc3e711b9678e21a36",
+  "skillHashes": {
+    "backend-architecture": {
+      "from": "8c3009795a20ce941f077c1ac8f7db07b79c3609ca07e76465288568cfcade59",
+      "to": "521c64423f7e69072fbdfc47e9411f83da67f68360549c9cc84b14672258c646"
+    },
+    "java-engineering": {
+      "from": "2ccc71216a0f0b55ece55dfac21a13a10b649fd9cc676f1f4b03b0c4b43e959c",
+      "to": "b9888eaea10b701883282a6edfc98604bd5869bf4c94386a110ed3ad9d2946b1"
+    },
+    "spring-boot-engineering": {
+      "from": "280456d032984f5a2b12c20d158ebd762e85663a2c2df816e2ed43275e20ffdb",
+      "to": "2f52f2b480320affad73fe46bef4ce214e3bef79463cff199d65648083c3c3a9"
+    },
+    "spring-data-jpa": {
+      "from": "38e125ae19e95fc7b188b9c70b23b4ef6d5c59f62e7f5c99231269defaedddac",
+      "to": "02c507aa6ed218a016f8a25c5cf47631b52c9cd4eaf638b0da5e9dd66d90e5aa"
+    },
+    "rest-api-design": {
+      "from": "48d9afd60f59de76fd623cf80a4525696b7e6fa2959089675d34cf38e9427e6d",
+      "to": "1805c01eee57a5011e92ba99ef6325613e5d64ec42077af9ebc8ca45bb82504b"
+    },
+    "transaction-design": {
+      "from": "28583a9a372908d57bc1f4c91bdc9fac339a4ba7902de5618b9f742cd614a349",
+      "to": "55ca17d56ac21c1231b8a2b451446677e07d84b3ed42429ffc8e648ed979cce0"
+    },
+    "mysql-schema-design": {
+      "from": "c0b0d7fb48621631c783cceda0b48fe98213b14fed47c07b586ecbe20801833a",
+      "to": "111adac09d8258c9cafde254e630b2c181ca25c4ec04f25b04077b88ec50bdfd"
+    },
+    "mysql-query-optimization": {
+      "from": "39e455e9b3cefd9ca6921c6b59c3dfaa26ad5a47af937442c73727abcb4145ea",
+      "to": "e4bd7af867418149c4d7cc7198c55c517ac686920fdd85a19a0ad0ebb0018b29"
+    },
+    "redis-engineering": {
+      "from": "3969fd4d252a90bb28ff2bedba0f02e3538b6ee765fa5d3513392eaeaeeaca2d",
+      "to": "95ac38b4751e3849e031ab3ed6b949f2682040b6b9f1590f6e72e6bc4ef7591f"
+    },
+    "saas-multi-tenancy": {
+      "from": "05d2381728186b57c97e6898cfba410b59526cce19ebe32945a5a7ce2fae7ed7",
+      "to": "bde1ad84c9def006b5e47b84c4f6e445d2f9d165b74c3476a89377135a6c28c9"
+    },
+    "saas-cms-builder": {
+      "from": "6196e29c31449363f5e8925d823b62e518728d2ebee265ba2b6d12c5f36b7741",
+      "to": "f47131069e1e6f387eaaec5ad92461f66348a48e084aa5b2b7e62c475a57371c"
+    },
+    "authentication-sso": {
+      "from": "ff37b7c4855b761da5cd9e6c12e940835fc167144ef2692d5fd7476097787e44",
+      "to": "8e4b76b6a911490dc81536f2581d94753398408cee73e96f744dd80054da3426"
+    },
+    "application-security": {
+      "from": "5ee07ae41487b46e64b509f90ddae4411576660bcbf5319c9904f3daf54d87d2",
+      "to": "04e1958c5d0e2c49131f9f2e623870cc3f668f46bbf921de9a49fd6c828d48e3"
+    },
+    "api-security-review": {
+      "from": "4adbbf59a78af8c55a3e6dabda9aa5e5aa9f2fcba9fced3dcc9dbab9f1aa160e",
+      "to": "dd855f4cf7e6bd086c8d896f4d03a646840895bb48fbf3d96859c183e7fd2ca3"
+    },
+    "integration-resilience": {
+      "from": "c4e2640efd55bc8083e07175e0199db1004ef71b4596a7986f40feb4832c2fdf",
+      "to": "5279223d4f415a035a33ea1813274bf611c03ebe9cbed131309de67b373f8a96"
+    },
+    "event-driven-backend": {
+      "from": "d4e4a7f6b12e5255a0e56fa4d6e2f92a30836c86ae07d4cab291f9a05739ce1b",
+      "to": "6ac0cdce80e44ccf8db0c519fad5c07f93acb9282dd35412461b9d587d04aecb"
+    },
+    "testing-testcontainers": {
+      "from": "f1f83edb761fb8b680ce927a65ff0d94fc488d37358aeff1056321935689855f",
+      "to": "82c91d9a6d2f150b3d94b6a8c206f4b8ee1aef62f1c68c698444ee738d464979"
+    },
+    "devops-docker": {
+      "from": "690233ab84faf410b3d0d3556b0d20c2f01f071d8386ddcff5e02d76f490b800",
+      "to": "0929cc4885dfc1cdfd87cebfe05c662ed35275dfea815e0c70004c7c87fea1f9"
+    },
+    "ci-cd-github-actions": {
+      "from": "e38a8723bf5238f725797d1d6b70ad2c6d2dd284b9af201d03024307687df28a",
+      "to": "14b647dc5b7a11d8fa0a19bb7950264912033dd2929d517df6047fcd804a5908"
+    },
+    "observability-opentelemetry": {
+      "from": "313ab604129d02c3d83c24c3bf77838ab9c9ab7f7b03777d84be43c4bdf00179",
+      "to": "3b37416c66994f4d45389978b4a0a73e2f1e6b1b3bf5ecf273acc80471781096"
+    },
+    "production-readiness": {
+      "from": "de7db5f4eee811950f249c1215f268524b886fcee534401b09d4a71ddee1119f",
+      "to": "580053989916267ccb4ac56553eda5a21fda8938c6ff1bced93c937921b86fb0"
+    },
+    "dsa-java": {
+      "from": "30de8b53dfb426acf31d670b33f70617a9d2c3fe1b481edffd05b101662f5970",
+      "to": "e326a7de16a9d4c9eda4d2a28bb4deaefe022397eceea33bf554f7a101d759f8"
+    },
+    "system-design": {
+      "from": "44e383ad3b8b20bdf70b14f12b9807bed1a1bed1a125d8d450f08d9a80343deb",
+      "to": "57ac7169ae1c59e7fc5f7df6bc79ae5271e698ff52e4b7efa7f3844609be80e0"
+    },
+    "spec-driven-planning": {
+      "from": "a3b2f3220958624014dc9abb8628f1482d1d50ff410a8e52a3ea1baaeda0b142",
+      "to": "fae4ad034878f0b07f557fdec4b0274ca58179a81adc244334463480c6e06926"
+    },
+    "task-breakdown": {
+      "from": "346d11a37c4c9a40c4ba14edd46f9a73b3afd2e40d524f128c40a9eda2830997",
+      "to": "9a4c1d9f5305b63d6d8da6d7c4e65a3a5ca341c3a6c1338d846e60a03111f5e8"
+    },
+    "tdd": {
+      "from": "8f5c47291f2b15ca60f45208b4fc5d29e63bc996bfb0995f0b79a6894e761f45",
+      "to": "e1b9dd8342d7a1c1b0ad87daee7e7a33bca1b3d43f700e686a0747776a84208b"
+    },
+    "debugging-root-cause": {
+      "from": "8a89cc7d1f47dc005268e6a92573f3bb4ff17809e64db4810e82673f84513809",
+      "to": "bd0acbbdcac73de7e0d37c1bdd1db31b658018a92e2459e66dcc852976b3ec0c"
+    },
+    "code-review": {
+      "from": "257039c2dbbc8940c6b8572871d3f69e98a91f0b5c2206e55c7ad346b93b140d",
+      "to": "c791303ecfd1421ec9fcb26dd23fe310d4faaf9673f6666816dfb326395bab97"
+    },
+    "agent-context-engineering": {
+      "from": "463c2e811d3037aef4c200d72954b9791254dbde00696eaff11a638909adc7ed",
+      "to": "64e2a916e2aec82612cd595d55b2c05aa59b6f8fff1ca16cb35d0c0bc17bc35f"
+    },
+    "ai-token-optimization": {
+      "from": "ed44d97e04d59d6be10dc63aeac39b7bc75e0acefbe34f011d4e186d5edaf488",
+      "to": "541183c560746836b8ca0f1d0b6efff1d50eeb7aa34f119a4cc42d92fa9bf56b"
+    },
+    "ai-agent-orchestration": {
+      "from": "bd9b83a94d964a57cfba69065e6c5edeb373e32c4a7e6151bc3fa1835cb8e80c",
+      "to": "1865907206b1579c5be0d11e6d782620c802eea50628c87c965f726586baa260"
+    },
+    "docs-source-verification": {
+      "from": "8b65668a0612c92ba4e2fd2be77fffb85b25c5249c003912449c32a9f4d91646",
+      "to": "5098af7b453aebb4388d433afd190c3c12f90d7b028847e01ea0d21bacc881e0"
+    },
+    "spring-security-engineering": {
+      "from": "1cffd7352cdca82231f22297af433b9ae3ff6578c5b4808ef8a0b68dd1d81a16",
+      "to": "a0acd521c395b54872b3fbb3b2c598a7b7f6dcbe963785028efb4dac18e2070c"
+    },
+    "database-migrations": {
+      "from": "f02c03a492071494a6f617bcbe2784fc91f3150df2725bb89554cb14488cdd9b",
+      "to": "15ba9b576263e7b9bc42a95ce8f4318e8c3b05d41ec2cf120c72b18346488a54"
+    },
+    "kubernetes-operations": {
+      "from": "bd60e5ed2c875504a83962060e0a1b4ce2382bd1b5c2bb4d11d866107a826579",
+      "to": "1817a7db235629838e854f54fb77252fdfec1cdfba24533b6fb86cbba3cfc4c6"
+    },
+    "api-contracts-openapi": {
+      "from": "9e88016ee7250d46feed0734292e48fa470caee3f3aa930dd575e2f2a46b7ab3",
+      "to": "41c2ed28b99625f17b29bd1a1fcd7f7c868222f48c1ca53328767b990442ef1f"
+    },
+    "backend-performance-profiling": {
+      "from": "0e33fcb883c82a1ba01ed779e26809d5d9bfbd316d7509e1ce3fbef49eebc5f8",
+      "to": "625bca9b4f6c6d1506e757b8c4a93003f1c78ceb4962f8c5370c145c84e042f4"
+    },
+    "file-storage-security": {
+      "from": "ab979eb080e03d634518adf290ee3dc6daa5c8daa303fc662e568981060facba",
+      "to": "78df59477c519ca0b387e3f5f900f674fa8ee19223622f0fbdcbe7a0b84293ec"
+    },
+    "background-jobs-scheduling": {
+      "from": "5aec714cc59b746a4bc081ea6a9dbd11d82226de3bfb2114dff8ffd21dfb2492",
+      "to": "353bb463dad6d3dc159b56d55c678fd8a38f10309cd24ab50d4e6148e01c9385"
+    },
+    "rate-limiting-quotas": {
+      "from": "c6295e573a818b764b473f9cda717db2d934bb3e9e4e3670f10e53457e6b4679",
+      "to": "6439a6fdb66a0cbbb0cc047185d2c56d999294be2820f455a49fb62beae2a814"
+    },
+    "subscription-entitlements": {
+      "from": "4a0fc035908f777441e4c1f40a0c7e004a0ea268151c1903fd926196ad0ee09a",
+      "to": "d70bb932a3bbc594446ee5cbb224a8a3869726559251b11c791485a35aba1a4b"
+    },
+    "agent-harness-engineering": {
+      "from": "ff4d466fc5e7b37c84d65ca0edec120ef0429fa96258dbabcfd0164a2d320cf1",
+      "to": "9aee2cf1280d0aae8d1a04e26e809ff70998d7aeebac31140240f578a3dbee4d"
+    },
+    "agentic-ai-security": {
+      "from": "9095f407d3293d73649d62669abb901e73927fc47759b12e0684c1189f45b76a",
+      "to": "d7477fb4858d0cff7df9b4e62ea601dc839d257de5fa99b57793e1843cae7c1b"
+    },
+    "agent-evaluation": {
+      "from": "bfefb316d8c871dc95fa850ca526eab6334456a352774f24debbe14f273bd755",
+      "to": "9dddc08b4d7de7e575f7f1dd29bdd81005d0ee32a9e6072622c839916eaddfe9"
+    },
+    "mcp-engineering": {
+      "from": "4b42fae454679e4d3c8bf92dbda4b93b663ff23e446732339f3052cb8a86b3ed",
+      "to": "15cce82226e276dbe31241ab9312c95e1747a3b74e9f731bac9eede0e96f9c84"
+    },
+    "genai-observability": {
+      "from": "50a4be078a97cf922a9c32b77ae0c63ef466dba4058edd597103103677f77a32",
+      "to": "a3de0d76a76c669f7853d578e9e2ce45f723e3f5d09412c454aec4334d1ad2aa"
+    },
+    "rag-evaluation": {
+      "from": "57e65030d5b3ae5ba5345b6a79849a07856b450b8b5f3cb578672501b472f204",
+      "to": "f9edd49209c0b9ec21d75044e44ef4a399575931db8928dc0e9b8f6b58f0f8e4"
+    },
+    "agent-memory-architecture": {
+      "from": "47f649d150e3c2d83b78b2cba98ef12df9e0a03a8809f0f6bb1810cb1bc269c8",
+      "to": "0ae4c94e86937a1e33c46ef2c3db0a7644e9ff664b9503c110e13ca7813190b4"
+    },
+    "a2a-agent-communication": {
+      "from": "9a635322d8cad2ad2d7ab5b8161282bd505ed687b4445abc74863aef3d92077b",
+      "to": "a5df33505e8f697438de02e2b47401f3718a73e1efd44799b1ba8ba39ba50fc1"
+    },
+    "agent-hooks-policy": {
+      "from": "ad7188b7bbd67754fc8f46d9400790b2981d404a5da9a824de20996818dfc9b9",
+      "to": "634f96e806b440287b92efec83ff52b6e655ced4b0615599ffffff446bab4cc4"
+    },
+    "rag-engineering": {
+      "from": "421587f1b10554addb917863e10f484827bca2c50aa1ac6ec2a4df116103be72",
+      "to": "45196f708f60c27d1c8e94cffaf875d63ebd8cc3a409219a40ee02af84630ab2"
+    },
+    "agentic-workflows": {
+      "from": "e7191e9ac5214d901ce791cdb2fbe246cff916d832680dbd3465bab69d5428ae",
+      "to": "2f9a39828d5ba15d0c6ec0247ad30fdb8458cbb6fa75d6ded89d0112f2478778"
+    },
+    "ai-supply-chain-security": {
+      "from": "8285da154e2fc609a9d15bc64a38d6171a07b25468e798da19324f5177223a86",
+      "to": "184b1d1071f3cf22de31ee6d0eda207efe889a2edfbd2e57837e5696604695be"
+    },
+    "llm-guardrails": {
+      "from": "d19a4e372db6f5de104cf5645796cf82cce71efb51623d1e04ac04a10c17beb6",
+      "to": "960423085e83478bb6a5a33a37cb5e57e55db999cca933e0e6268cb35732517c"
+    },
+    "llm-model-routing": {
+      "from": "9657fcd100b8442d8923827a980bfcefe5717968bb9b40878fe9121397b09d48",
+      "to": "9f2fc5b6927f46e8ce418d8a09c6c5d2022f4cfb1c116740a47007ff474b506c"
+    },
+    "chaos-engineering": {
+      "from": "3a651d481c9c9d45e18383b93506608b92cb81b4f8ed0d8c5f612598254aa4b4",
+      "to": "6819571bba0d741359e87ddc7e82c9bb86ad20fdd2a5799137636fb83c2b6fd0"
+    },
+    "sre-incident-response": {
+      "from": "df4c14e568d8e9215871345e468e80454a55cc7f17e97d9da1e07b799dec9e02",
+      "to": "e4a04a8df0ed6a94e17005e5319cb163dd0315291d74367153bf5b1d86ca6b99"
+    },
+    "html-engineering": {
+      "from": "574579493d17923078e1efaea216632be255dab1b716bfe7f000a66d2384c311",
+      "to": "0ed49b164129fba238467d6eef204ee9f324e167fedff23849ebc129ebd2d437"
+    },
+    "css-engineering": {
+      "from": "2af8ade2b5a5174d8a45e536e10fca66c00d4bce3a394d27e10499527c3dd4a0",
+      "to": "109a41cc46015b6e8a24f5fc7aabf7e3c21aefbb76e0dd716cdc833b3175aa7d"
+    },
+    "javascript-engineering": {
+      "from": "bb4e47b296398bcd6f7365fe79e2c518c8a78e60dec6ac5492791d5de3d5c3d7",
+      "to": "5d5bb51fb35b463843f51c9d4b5bce05f1c2c81158b48e142afd3b67117cf3ce"
+    },
+    "typescript-engineering": {
+      "from": "67ae8373105e75153c05d73b7467b83dd68691d3dc213057f7dd2aac60b619ed",
+      "to": "a46e8f75f6261215982546e8bc0f6ad48d0c3a659dc314e3dd1f1b31d8d52960"
+    },
+    "react-engineering": {
+      "from": "71bfaac83d8aaf666a5d2c4968e37c13483054fb8fe92d17cbb75f08ce4ca68c",
+      "to": "b74fed874f1fd7fcc1a2a484c9a4c91f2fc062eca39e447e7edccd62bf0cdd59"
+    },
+    "react-hooks": {
+      "from": "ee389cd8f036fb1e3d4515582ec889e2e89baace9d30e130365c5e958f5530c8",
+      "to": "da21d2d14c8203e4f0d414b2c65ed1d1cd581ae62a4143b1cd1f959dd2b19944"
+    },
+    "frontend-state-management": {
+      "from": "434656addf98dc9cbb0d30a4beb604846765e7dc0d41362e68c12081f389c363",
+      "to": "9ec8553ecc74a05465c12032293aacd3d1063f24ab24f1b9a2151c1a1f9e34e1"
+    },
+    "nextjs-engineering": {
+      "from": "38ac01a1a0260362e82fdef573c4f6756b2008fbb92720831144d9625161864f",
+      "to": "67ea1bc11c3843a6346d6d4953908c1b01c8408a310203ed18a1de1bf8a89d16"
+    },
+    "frontend-rendering": {
+      "from": "e3c0a0fc5946eae421f1f08ccab61a659a815e55f9a6007290135a32558dfa79",
+      "to": "cf5dcc22110c47cd804f2f594fdc65de2d24988b1aaaf7f377e4802c3a094be8"
+    },
+    "tailwindcss-engineering": {
+      "from": "ac17b86e96c7527ac493f51e9f03b38f68ce957e7be090cb45369c3eea521ff1",
+      "to": "b59666e7acb0fdbcdb90317a3a0690c28efdcc330389e3ebaf51eb3e28ddb110"
+    },
+    "frontend-architecture": {
+      "from": "890ec791f4b1e150c85e03a49ef8436ea0fe14dc3412b18e4def3e0a70299d1f",
+      "to": "1a87e8c87bbc871ef7865237708b62fca5b985965ceff685efe3160dbba80724"
+    },
+    "frontend-build-tooling": {
+      "from": "a08a955bfa0c38446468390e43a6a2b3103fdb38f3c3614eb7af0aa1dd142aa4",
+      "to": "167a8836a5269c05b7f422baac3218f0f80dea28f7c810f353107c459cfc3f2c"
+    },
+    "frontend-api-integration": {
+      "from": "3b72881a671df711ffbc279527fd79a1b40d3288d1bca54d3044317bb00f5824",
+      "to": "341b6f712ce0f1a61b5e46543aeb722c0b0985d5234928d1857b55674d65b81b"
+    },
+    "frontend-data-fetching": {
+      "from": "6f8db0f2d9768d12eff5ad734e54fcd6ee789dd668578a1fabbccf716044b45a",
+      "to": "f40d356fadd2868c78f27a294e4bb9ce2295f36fcaeb30fe0fcae2ee625533b4"
+    },
+    "frontend-forms": {
+      "from": "a49ce653df6d16724961628fc01c3199c50de6ef9cd1e7e8978ac8ddafcd7e7c",
+      "to": "0eeab2abf7a86d415d562ad50b643f072739ca42fa01f0caca225575ad2715ab"
+    },
+    "frontend-authentication": {
+      "from": "cfcc4e2c4c055a50855f1472b64207955bc91eb2745c534c3bc447b9622fc474",
+      "to": "cb22debf5006ea2d1f5fe00d72eaba524f290a9eac1f97a2e7fe00556e664946"
+    },
+    "frontend-security": {
+      "from": "0524bd036ada600d0b36e64e4d7432264928b81071778e3a282c4db20072e398",
+      "to": "eec0c1c35e677bbceb1cd79f5a0ff663d0147185171182292886c78657851558"
+    },
+    "web-accessibility": {
+      "from": "df9e0a504abb3291861bbc428af489280a292a011aa1a100008fa00a740a2308",
+      "to": "1eefa88171da4560c8794292611fe4af0bbce2d79b47537c65f8bd42e3273555"
+    },
+    "frontend-design": {
+      "from": "5423ffc9f88a0d5553149de81026437f3e2a394cc83f9aaa0618882a73e9e142",
+      "to": "0b0310bf548c13a00632a01095fd7aa776f7d30bfadc89d62abf36374f8ee030"
+    },
+    "design-system-engineering": {
+      "from": "901ca027061daea9ed7d9bb251b77a473b25e1d8397988709e06ad13767e200d",
+      "to": "bb48087f3273cdf0b582ebf31e6a78597dcd2624d22ab13cee4868b1d73d0dd7"
+    },
+    "frontend-performance": {
+      "from": "1ac236f1556a7438a4f71dcb8b2358b35d521b2688c43d2adaa345a05f1ae97e",
+      "to": "9fc9bed1a8804eafea9aca5c9d880f7edf6acb484066f6017710da77ff3ad467"
+    },
+    "enterprise-data-tables": {
+      "from": "8c2b1690dba21fbd3f918ab5b1e3a035c48723145551c795039e2301315ff2f3",
+      "to": "b7904e3f2ee0ef3be933ed8be27ae1f6d1955e7379b28b1ece004df2079af580"
+    },
+    "frontend-seo": {
+      "from": "5327daeb604e644bfc37f73b7895042ed7c7b986ab8e8028e7496a6c6cee79c6",
+      "to": "6c940bcfc30e69920a3d4d9d9de8679f418ad868e0ee7fbeb0df6a7cdc424d03"
+    },
+    "frontend-internationalization": {
+      "from": "5a61596bcea5674655c88c2507cbb5279ee492ce44be7d3a64dfa8418fc8cef6",
+      "to": "bfcae7312b2baa612c1387c15557a0a0048afc927e1d062ce551dae0a0dab0e8"
+    },
+    "frontend-file-handling": {
+      "from": "04e37de25bc58653ff38f552e15f89a6e013c93e7f80f9e24480fc331097dfcd",
+      "to": "cc1faaa69ac6c50080ebca42cba25ad256b7fd9e9f4c52097d40584b8eb68e86"
+    },
+    "frontend-realtime": {
+      "from": "7ec482a1227c1e79e37f20c068ceb2da7c2effc9115585c6b437fac661a81671",
+      "to": "90a6cfa61de58773ae927f0323558516ace5c4b021e47be06ee4555c5401742f"
+    },
+    "qa-test-strategy": {
+      "from": "d5595ae92cb60aef85026209c34705534d3d3891f8e225ddc6b7cf4ce3f50901",
+      "to": "e847913f111103f717be328aeeef993d9a4f623d2c785e4e87e415d1c286c46e"
+    },
+    "test-case-design": {
+      "from": "566f6b81141e2bc127b6a5d5cc59def6bd7d3739ed32bcbdc544f48a45db6db0",
+      "to": "d6336ace1cb73cd16fa323c40f0b53de22f6a557cb6853e9fbf51e4f04fc5f12"
+    },
+    "exploratory-testing": {
+      "from": "d9365355f8b21d0ee95a7881f15848fdf65c6f69cdd1f270f0334e32bbf7e583",
+      "to": "b780511b820f221ecf0558e1897db6edb82b37f46425049c889ac61d71128c11"
+    },
+    "defect-triage": {
+      "from": "d02af403f0da02b3d12f965529684a29b816b4a641cc6acbd9a6dee7c59f1f13",
+      "to": "f93c4b477e2e617ad442d6d28a5326ada1cac69a7748f5d2deece4c31b1c5c6f"
+    },
+    "regression-testing": {
+      "from": "2a51c6e91a4fcc38db12a9908843fcb907e4ea9aee972f1b6fe55e4913b8ff20",
+      "to": "9cbc91cb3546c2d032a3902d8de363e6b9deab37d9e34a013243e7999ba4407c"
+    },
+    "test-data-management": {
+      "from": "66ac00978ade93c9e0137788dc1274b72a3664ef9093d2501fe2e3ddbfd7a11e",
+      "to": "07eb8c035f004d239cc52b6c0594359164f2374cfb8af209b71e3a66784e21a8"
+    },
+    "test-environment-management": {
+      "from": "46c4cdb5b8a04ba751926e4a3f76982e5e432e5f7dc88b8580dffd0649e28192",
+      "to": "b7e9a19e539d9918990358f27c07ac64613f035f8a2d13de7b3b42d518945682"
+    },
+    "acceptance-testing": {
+      "from": "7156bbcd2feab37e81bae2fcd60bbcfebebf94d6c152c22ae5d7ce76caf569a7",
+      "to": "ea5425d5c9f8edd33506ca33181b16f469fbdfac292c41900feea001437fc161"
+    },
+    "test-automation-architecture": {
+      "from": "14cd92e0b314d652e3ed468ba959cba92884ec8b43cba15795b450a0a44f5e44",
+      "to": "3bac899498a7d1c6a6d00c7d1176866d45a905768f4341570c1699fc4b9fdaf5"
+    },
+    "playwright-testing": {
+      "from": "5163d74fcc2bc072e1b637dc5a0bd8c5e1c844462931bda6bd21394c525719d1",
+      "to": "67e540e9783047fa4b0649aad005fb449ea5fb25f039c2ad8260f7a9c7f15eba"
+    },
+    "cypress-testing": {
+      "from": "bf0d3612847aa39ab2494752bc8b31dad7f7d953322984b02dca4998a80e5994",
+      "to": "87c2c979429d21e55d931657c1f0653c571776b93738c6c447e7ee7745018e2e"
+    },
+    "frontend-component-testing": {
+      "from": "e524a13ea95323fbaae0efea36921b8f8ad032e2ce9f78f0d40148e217b0c820",
+      "to": "4f7544f10a2b87628dfd7cd0dff387b0c8f115f157a040345361aad40bc373a5"
+    },
+    "end-to-end-testing": {
+      "from": "e3cd6e46ff7324c991a328f62259098f128913faa07896f7f279c990e979f7a5",
+      "to": "9b08825cd6d70ecbf88f68338736f26f9b2b14567038cf6929b41f01716ef700"
+    },
+    "visual-regression-testing": {
+      "from": "b4cb79cc92a60420d6849cbb623059b58da0b40905a9cb1951484ad42eb5a839",
+      "to": "71687e4c8ffa5cae28788e5a42b6d41e442f14d9c888bfd408c37de5497a3c0d"
+    },
+    "cross-browser-testing": {
+      "from": "92589b57e62565e7a7d32486e319e9069a09f67fcf34a24aea89ec501f2042b7",
+      "to": "ea1fa51f6d508bee8e91518c8ac7d5c7ee5c3cf6d205fd02dd7a28b50aee8219"
+    },
+    "test-suite-reliability": {
+      "from": "9a53fcf3dd03b841e8ddeb5b18bc15db0cd1061cdb471aa93b88a40d5316c1fd",
+      "to": "6a1d1d907f42a33d74bf981df64e1f55bd380af18f90c14b5b436eb4e175957f"
+    },
+    "api-functional-testing": {
+      "from": "287072fe277e6a9f0f278da737088782d1ba39f008fe9eb96c92aaa0b39a059e",
+      "to": "78500d0b7c2a765bc31320f4ae4c6f81ed1ff1cdd10aa39367672b09ae13d8ea"
+    },
+    "contract-testing": {
+      "from": "45e72d5be6860f18891959311b284c245bff62a72ecd187e9eba48666a84e751",
+      "to": "7189b59318c00a0ce17c17455ee9e52ae2e0926cc4af029a90ebf3410a34ff77"
+    },
+    "service-virtualization": {
+      "from": "8e4b7c3694bd550d6d369832342873920490e3e5ca39632ea608c24e31026e35",
+      "to": "c9a8e782438697ad5e8a0cf333d1d16c052d049dd966a7f2994b2e2f78b49713"
+    },
+    "database-integrity-testing": {
+      "from": "b1c27309ad3b48c8b9cecf44922ac6c8756293b9cc5f9c8f4df58b88eb754599",
+      "to": "6af8c371026bfa1a37f43a3875d74ebf7fb061e1e83af8971665e741902b451a"
+    },
+    "saas-tenant-isolation-testing": {
+      "from": "cf67424e3f03499763c62ec2bfb4e5364b3f5df415cfc52fde70f4f3e5a5bf6e",
+      "to": "1816574b55da4c0da11206f5a259822edf25e0afda88b1c6e72fa361d673f8c0"
+    },
+    "performance-load-testing": {
+      "from": "d9dfb812287c3decbd2644c23cfad043137bbe0014c7ace5da98055a3b53c841",
+      "to": "a3b6049a73557f9c121f5db746052945548c3f446dd124d949256f3341990578"
+    },
+    "security-regression-testing": {
+      "from": "33b8f569e17e4870cf3b54ca71df744ca222fdea941d778cc1c7de7c9fb0e2e8",
+      "to": "a440dd4acde7bf8c40d531536b039ab40398581b9119599bcb6449ab6c8b5bff"
+    },
+    "accessibility-testing": {
+      "from": "852e528074d0f276fb2bb9cde57aa017c87ef017a5d82cd114fea01c73696815",
+      "to": "883c9db12afb11490c8254be41ee80550b76bc454a12ceb2da27090a792f66fe"
+    },
+    "property-based-testing": {
+      "from": "2d745d629c24bbb2f33b58eb53d7c1f05fdf4cafbddc18c61399b07bdcbfe8f4",
+      "to": "db2ca86fc121f26fcbbe248852d50a68774a103b8a227d94e95ac23d7b9afd98"
+    },
+    "mutation-testing": {
+      "from": "31d5a14751ed1601ef78222dbf29a31760d9d82d25678da69fa2c0df0675d365",
+      "to": "c5cb849f31af158a73241edab677f26c7b256eb754a9b0fd2a63443e62f4fedf"
+    },
+    "ci-test-quality-gates": {
+      "from": "417f274c6827ba84fd88f37ba58707b3d2214b05ed747ee0989e4bfeb8499192",
+      "to": "e5a07b06227e95631f95f31dee6104887a6d8493cf930b16ca88ccc3e3c17857"
+    },
+    "ai-assisted-testing": {
+      "from": "aa5d9d925611e7f4099f0d47dc17fc65bb960edd6dcd71b22423e3ca5474db17",
+      "to": "47dfb16e812dd0ed051dd27d1593dfcebc8007021e768c0be0318a321b0c61e5"
+    },
+    "linux-operations": {
+      "from": "37555033c900a6f9902a09f3191ad992deff54b612a1f61dac2d796081739059",
+      "to": "5e13372f1886f3b84fe15b63fcd6f3ba47a0712cf43c9c175e592966783acb3d"
+    },
+    "shell-automation": {
+      "from": "17e64618fb5694c9845579afb96fd84ec38545bb808b2520c5b3b061ca00653e",
+      "to": "518584125fe7a90d78d89c526ba8a0308b944b096b265d4869c3782260d3f74b"
+    },
+    "networking-dns-tls": {
+      "from": "ccc52f192f687e6e58371db548a42f5061d760d3d77ec2db1b8bd5a94f36e753",
+      "to": "5eb8e82cb59708c32a0de9477dbe6cffc32749af5d522c7736ba13dce0452f81"
+    },
+    "cloud-infrastructure-architecture": {
+      "from": "0f264695700cfbf1b242b28ab502f7f56be9b1321479b515d3b95faa2f265a28",
+      "to": "a6388a91aedf7ceb104740101ffb76179aaaa38d30d8a968087efc7fe50fc284"
+    },
+    "terraform-opentofu": {
+      "from": "6faea64358e39d6856f07388cc40402e12513d1dc8176a4931b27f5196fdfbca",
+      "to": "e0082ec1176ae21ec577fe9b08ff4190c31d6e006c26e2885c8e2167bcf5bcf3"
+    },
+    "configuration-management-ansible": {
+      "from": "e12cddc1cbd2fc6c877dd36ab3d9d0c1c8ca8492cba34381a274e7a99f8c5dd0",
+      "to": "3683ea78a2697437a561fea0ba79be6dfc5ad286ca1687cba42dee2cbbec7154"
+    },
+    "cloud-cost-optimization": {
+      "from": "e59762409e817062aec498c328c2a8c54888c1ea79b5684462617d66a89eb339",
+      "to": "be2b6d11b2eae353d984ff16dc33707f52b881cab45d08ddd52e6193186404c4"
+    },
+    "ci-cd-pipeline-engineering": {
+      "from": "19508252198c2b0d1d3d7e095ea391996d0c8411b7ed35496265b69e739eaa6e",
+      "to": "aebae462af8a4a31ea542b2f2e017f5753298ab0eaa02cd4608b5b42052f0c7b"
+    },
+    "artifact-registry-management": {
+      "from": "d38b38bb9f62bb5fb83e78c2ecd2ab78d02ad03f8b82240ce151ec9dcd57508c",
+      "to": "4b6d95b269ca047cee1f1583b1f696b3969fe391a855a797a6620a7dbdb22c62"
+    },
+    "helm-packaging": {
+      "from": "eced2959d2ca6e861ac3ceec959b8c9b3ad5add2ff8f05334ca5c45adde06740",
+      "to": "4e2c10d0325fdfc3ce44146cb72a3ffb88a38375141c442e437ec08278cec210"
+    },
+    "gitops-delivery": {
+      "from": "b2f283479a387179840dc361bb894913a249d8e482d301280a3376ccdf59a0df",
+      "to": "b60fb6672029b45478a4d2c94bc20f62370bb1bd6bdb511d3f9e601a0ec4cbce"
+    },
+    "progressive-delivery": {
+      "from": "150fd5aa78cf8439e5fd323784ac2c4abe7743dc2babe11468c683ee745c8a1a",
+      "to": "41fccf26f4140aa949fbaf98f8916ec2d14695b597cea8b098f9a836a80ed059"
+    },
+    "platform-engineering": {
+      "from": "1cb899f6316feac9062b26c34d2d506dd10944ec353882080c2ccf623129e2bd",
+      "to": "2ce7c846e1e41a5bebf8eee98adec2571cb361e23d8e9b228a78c9127e1e5d3f"
+    },
+    "kubernetes-scaling-scheduling": {
+      "from": "4c7bfcd7161a189d0a5117d3e6eb092f59b02bd75ce874598457c3872cb8fae8",
+      "to": "3047adce6da489f670c5a670e3ece444c2eaf6ab81ee8d796869f3910b6831c5"
+    },
+    "kubernetes-networking": {
+      "from": "b8ef45bdf82dfcb9f55aefb5ec8a72a672f1657b9e799a89fdcb04695a0073e1",
+      "to": "7de7d032d43c189c63ff213e11486e2c44b9268a60ed15ede8baf23edb1d5039"
+    },
+    "kubernetes-storage": {
+      "from": "be16a30593827b14e6e7be5e277e01bec9129e7d713088a373dc67ae8668be82",
+      "to": "a52d4a0ef8f0f8c32eb86de62665f9c4be3d3f7c8505447f05e819af389c6f1f"
+    },
+    "kubernetes-cluster-lifecycle": {
+      "from": "4c673c65d073b556bcadbfdee45891f359a0aef95450a3f088833efa94ac3a53",
+      "to": "8cc5b0462d213e3beb3901c730ffe1eecdccbcca6ba724276c2f6623fb391e5b"
+    },
+    "kubernetes-security": {
+      "from": "a2634164f7d697871104501d1f1cf3d99d76f51705c3c833b25f5321208c033c",
+      "to": "aba7450182b2edda3787e0bce4611ed81af9060a0893a6ae8075eb4a980dd009"
+    },
+    "cloud-identity-access-management": {
+      "from": "5adb6af86393177f9552b2c3fc8215b3be8fd04e049ee43d616b29d781255478",
+      "to": "7084537052260cf9ae810658f96d0624348c92714e6c352347185e6097625dff"
+    },
+    "infrastructure-secrets-management": {
+      "from": "9fb1fe673194de763ce32720648eed86c85894e25c66a95aaf81f0ebb57d2d98",
+      "to": "dd86b01b0da210bb22240978a2430dc80ed89c5261a8b8e8b02832c8e4d34980"
+    },
+    "software-supply-chain-security": {
+      "from": "f68a5ddb98ca6e78b0d79d32ec301cac77f5dfe1105c1f411b3bd1fe1bce18c4",
+      "to": "fd8b74f4aaaf4e880f5eeef00f8b8f7f74af2c6d5220a6e0180c3246d31c0414"
+    },
+    "infrastructure-policy-as-code": {
+      "from": "8a7cff4a7571dbaa163878b7b719a87f2b2d2bae20458d7e195a15caf76c5dfb",
+      "to": "35615575bcedf563b3ccaaa305f6f4dda160cb35993054d3fb7d81dd418091d7"
+    },
+    "sre-slo-error-budgets": {
+      "from": "b6a7f8dcb97da899e61d7f8a8632f939c5f9a9719a58e26a576b055399fa4423",
+      "to": "aff492ddc41aa9a8fa8e48042725cf53754815c84ddeae7c1db4cf1568a327fd"
+    },
+    "prometheus-grafana-monitoring": {
+      "from": "64821bfc8c9f331c2124e52da9f3b03008cdfcfaa7359953d40d87abe986a69f",
+      "to": "1b754824f6abff189d9fbdcb3475c55424a2d9727886e311e21d9a43e1cd62eb"
+    },
+    "centralized-logging": {
+      "from": "a75b2af9421b362bc20f3d6ccf674e881e9d1cdfe7134639645f85ed72164070",
+      "to": "942d8660181b8e3b24e48ea3b83a24621780148ee5b68d51655a1d042142fba9"
+    },
+    "observability-platform-engineering": {
+      "from": "f49d57d2d9d11b728e833b9f554b1e30880ad4d5daf0bfa09064d0e750b646e5",
+      "to": "42926180b6b411f15cd0fdc5d6696f286c316b03fce8b94a1cbf499bb302a526"
+    },
+    "alerting-oncall-engineering": {
+      "from": "038dc0157256d47a65e6b137cb251350cfb150ccfd84bdc65ea995e439bae274",
+      "to": "ef87e650ac652d44eea5086f0d8a90ddd80fba6a605900e3f8eaef8144df01a7"
+    },
+    "sre-capacity-planning": {
+      "from": "69938ac505bf450b97e4432ebb8e4c4786c74b5e739b96c537b3d12c4aa73adb",
+      "to": "6bf3f849bab938930c8c7c39875d378333b4ff5495b08ba51f0eb8e8b2942023"
+    },
+    "disaster-recovery-engineering": {
+      "from": "3a34f6ce9f99b7d4b08adcddf3d6499bc307a384cdd69433a96265c1ad9c3597",
+      "to": "e46f9ad6c7d3ba3dc6008a73ea27a3cc15e831ac65473b3535b1009cefdfdad9"
+    },
+    "sre-toil-automation": {
+      "from": "c744b456ca2ee855258fdc5684ce42dd26d86da5c43d7d031c9535b4543b7256",
+      "to": "b962476019b7d10b82bb2d8bd42133d6e5794118a37efe065c05e10204996f3f"
+    },
+    "threat-modeling": {
+      "from": "0ec0c3d1d85551029ef9d20d2f3fa789aa84c8c83f796e19495ea5c4612793a1",
+      "to": "a425d729094c1720e6f21f3889d07e25019a714c361ddaac6eee11c139c677b9"
+    },
+    "secure-architecture-design": {
+      "from": "c68ff95866d0d29753e69c73f270a16060703f2d95a8cbf710c839f35eed70fa",
+      "to": "cc8c30d7b6d0ac33b10d9499ecc70273b7055271f0ae5c9fc6b8a8c41e513981"
+    },
+    "appsec-requirements-asvs": {
+      "from": "3fcdbfddb08b8640d8405fa674e3f63f3d90848119f64623f77ecafa2cff0f63",
+      "to": "6172c341e3198f7bf7069c1594afbb5fa65c19694ee154236a5fc91daf16a9b3"
+    },
+    "secure-sdlc-engineering": {
+      "from": "9b604ca486ef736a92493911b43cae7a0363440b2360d6ba5f07ee404c017135",
+      "to": "96fcc2db942fdfda80f34e85033522183b727a749b51778acf63971df3108ce4"
+    },
+    "third-party-security-review": {
+      "from": "9ef800cfce3b0007957e96e63ed650821753e2b3f37d22ec98be395f35d2636b",
+      "to": "3b2918fd71d48acc242ccfee9e0a708f3455a479d81249e04255909b092daba1"
+    },
+    "authorization-access-control": {
+      "from": "15b0ef27e9caaf9621b2043f5f82867a201e00b9f1ae79328096b9e56291b0d6",
+      "to": "0f9ad778c3cf83e30d9d1994a6122a57bec884b5d828b12f64c1e5b44f8de4d8"
+    },
+    "multi-tenant-authorization": {
+      "from": "9c07e3358588f5a051fc39f2e05fa65e847088719fdfba4d7e746cbb9a5fcf22",
+      "to": "33373f173a678c8f6b44a3a8562ef928d827971bae0f27d76ce3c37b61bdc73f"
+    },
+    "oauth-oidc-token-security": {
+      "from": "82ce8b7554823ab32b0ad92c80d34ee27bc46059ac156f1cf4cf08459467c50f",
+      "to": "d04c1dc181d5757b7d0d066e140880bdfb57d7129caead2f0ab19879b6f2db2b"
+    },
+    "session-security": {
+      "from": "db684a5d1af9895cd89da3ff9b68c80f7a7584187fe6f759cd1887c70c20c29c",
+      "to": "4b79052d5332899e3c590030299becdbc8caf60d26b23f6ac9515330722bbecc"
+    },
+    "password-mfa-security": {
+      "from": "9a7e7a585cdc0f13c80e08c3bc37f9b2be497ffe7a50c60668ffab84c7dcee48",
+      "to": "52dc68d7c253de68a33b8b7373c124cc435886b4c9add0c15e1e3f08896a79b2"
+    },
+    "service-to-service-security": {
+      "from": "d1c92f14863a4da0ff038dc2676917c7f7322359404572950d6155c394e9c480",
+      "to": "3bd2d39fdfc42ec5b3686b2768766a23801606be173e3cf92efa3ecef7f07a3c"
+    },
+    "injection-prevention": {
+      "from": "1909045147a87949de852f44716311942fb6892f81106ee29dddf93d3c11f55f",
+      "to": "296613fcefdbad0f45a8a24f671bbda6e8e3077eee08ff7dc18efa6f51f0a411"
+    },
+    "ssrf-outbound-security": {
+      "from": "06ea12337f820800507df37a064c8c6aed41a6aff67d92120b975578e12d37de",
+      "to": "481fd2deffdfa2d8083c2ba6a3fa7be4bf7f781e49a3925ebaa6f5d84f4960a9"
+    },
+    "secure-serialization-deserialization": {
+      "from": "b0824de551b80547e7e8713356b041b90cf24fbd518330a761d058441612a7e5",
+      "to": "ec63b9b411c1583e8f61373b137ad704e6c578bb99778cce1aa4de79e3b1580a"
+    },
+    "business-logic-security": {
+      "from": "0fa555f2c1c467416e639cdf303301c898093d297ece4b33483d34ae5dc0ad82",
+      "to": "c4c604a8c1f14f798b18cdd43c213e3eeb41ef8d5ea6fa242c09eea2e3bae81b"
+    },
+    "webhook-event-security": {
+      "from": "8a6155f180b982352b96c2bc6fd303c01948dcf09d307ebbbc63093c9ca7d89d",
+      "to": "801cc2c91bbd87480fc072338e3b7b0635347af5b5c02ba58f59dba1d9180a55"
+    },
+    "cryptography-key-management": {
+      "from": "a8a497a41bdd3a6782c04c1b3eed57e1f56f6bb904d5698102a868417a7de9cc",
+      "to": "6c4fcd1e6657dc7054a1974ff581dc2bb2968f23bea2c8545b3f50c0ba8506eb"
+    },
+    "data-privacy-engineering": {
+      "from": "a0885ecf9c502a77cd9d335c1aab177aedc3504859e78d96667a10561ef114c1",
+      "to": "ff9c5eae595149fa4fa1f4953ef135e4f0c61bff6de64062b203c59c55db45a2"
+    },
+    "database-security": {
+      "from": "ecc65dac1f39540c14fa43f1115a04d200b929973df357b6ebd927933edf606f",
+      "to": "f9e8942d9755d45f3f8ac3b8bff4a1578bbda33a0cc35ea40beb0793b5a274f3"
+    },
+    "security-audit-logging": {
+      "from": "b51512ebeba327580b47a13c992fb975930cae497709dd76470914cd4168b5fb",
+      "to": "d908cf7f7eca1e27a73c79171cf204ce0f13b1e7c3a10bc5e4d2d3908a9f6a51"
+    },
+    "secure-code-review": {
+      "from": "7f965686ddcd49c1f64b1e2ab6c75d47d67d49a700b0c252d9028d431a250478",
+      "to": "de298d3e76afaed1420d257b1fc64e4b2b8bd9ed57bdcd8ed6c603ec91d44a2a"
+    },
+    "sast-engineering": {
+      "from": "c773bc547ee39609a6dac1d2bf7e836d3d71067989c6e65893ef6c994d66f79c",
+      "to": "13d7f3527a6ef4bd4cbfbb7f80b7cd74f01ca0660b6ac314b083da10a3ecae92"
+    },
+    "dast-engineering": {
+      "from": "8ee3aa90ed3f243e6fd4c23597d23e779a39894043886d0ed2dcb41a02028010",
+      "to": "7f558aed0984e50b648022d3b8ccd04dc540fcd74294d4ef0058072ee869457b"
+    },
+    "sca-dependency-security": {
+      "from": "d0c8176456f3cc318363f8740acf10ee08494d08eb404d518b6cfccb35ad8244",
+      "to": "c1a9d35943edb7a74a07ab7da354c9329630c0ce638c8bad847f9e15039cd1b8"
+    },
+    "secret-scanning-engineering": {
+      "from": "1f206d65ced9cd24faa19e196bdb3b3f1e8f3699183291ca86011df91d95b96e",
+      "to": "1d4c8647d6b525bb67cd964836293fbdf6bff6bdbc245eb1aa8b09f37b4f972f"
+    },
+    "security-fuzzing": {
+      "from": "93eef7bd75f3cb030bcf72e4304fe921ba4876429cf447d1053268f8098cfeab",
+      "to": "351976957f095f705d741ce71d9fe439ad3095ab66fdc36a725cfaeeb4e6b91a"
+    },
+    "vulnerability-management": {
+      "from": "7fe080bc10b369af044fa0b5ead162b6f00cbc75eda187e5bca51223be7c91f9",
+      "to": "8c13de8967b12ce94d3b3cbbed166c8ac8d564135b624cc3c568d92460045e37"
+    },
+    "security-incident-response": {
+      "from": "bd0ac814bbbaf7313ccfa02fb2a1e95b157099154e9452acfb45e850a4582d63",
+      "to": "fcb9879320b12edb4cb312e44173971a9eb438b92c9c54e4fcf28df38e72bce8"
+    },
+    "security-detection-engineering": {
+      "from": "35c57631bdcf8e93f3a38ab30db541600894e1236fbe3ad74d1195e25462080e",
+      "to": "ace44f7e04a0333b8c2d2533107159a7a9f412384b5357c1816765dc1b2a005b"
+    },
+    "vulnerability-disclosure-management": {
+      "from": "42264c3b1f5c7a2d230c52778e48da57778cad0851e73b3da3d87bec593df5f4",
+      "to": "355d97e3cb0cb5568cdd2c6815da05e9aeaa46d938c6f596e91ab10f785ecf4d"
+    },
+    "relational-data-modeling": {
+      "from": "5f297f93bf1996924facf9f7381e2b862c4f85698fa8f81d678ad38d737626e4",
+      "to": "6f595af2aa95527818c2f81a2997d6a160172bd70f9e45012b5a27eb05fd64fd"
+    },
+    "postgresql-schema-design": {
+      "from": "9a88164ba02fb5d83de532a424c0b1cce5b8270bfef3f1231f8b84bca98b1ede",
+      "to": "207276d66ad81730f95422d02298678930c83ea8e62192ef5803f088f2aee995"
+    },
+    "postgresql-query-optimization": {
+      "from": "e79cfb3f1ddb4c0da434893401cfe83d70bdda23f721610a648afa5ffe695691",
+      "to": "9f990bbd6a33852210542f5d0e85158d23339d3f9d723edc2695dc41b0012a15"
+    },
+    "postgresql-migrations": {
+      "from": "31cd8d0a9ae22e0031e80bf66faf4e98db1a958423e6297e823c8fa2351932b9",
+      "to": "f9690b878674bc1b964c34829d9d4df3be5ad3d7ff5ae4b21129403b3ce8c1e0"
+    },
+    "advanced-sql-engineering": {
+      "from": "be26d9a54c728bc1e114487cc5160d9d131d5e94e4662245c4630f270ed7c5ea",
+      "to": "86ee37eb5fe5e988e49b2fbd7fb89d64e44a15442a56967a21093c1eccf1eb3e"
+    },
+    "database-concurrency-control": {
+      "from": "3d491bbccecfbdfc44c3eaeb10e4ae171a588294b0399e0f2e1c39618c1f717c",
+      "to": "33fe9500a91c98cea5af506ce2a060c0c9bd9dcb5ec763ba853e5088f5a45509"
+    },
+    "database-connection-pooling": {
+      "from": "767aa8862fb4c881a4004ae9229cacd1b2edb98c5e3da06b4ece771252e3b76c",
+      "to": "11e6bad4cba14eddb6f2039fd6bbf706c93ab8b62ad273332a69e3f6dca15358"
+    },
+    "database-multi-tenancy": {
+      "from": "1a8943253f9f5f0289df6f5558961fe38e9848a9b84c91a2ce37927e5246ecb6",
+      "to": "ebd86c4da3ad2726108cd4f4cbda36e0b9a4467b4157c9a7a16192d50304de15"
+    },
+    "mongodb-data-modeling": {
+      "from": "21630e01d34446b54e89ff447ba964281acb7a7d285643b0c46efce276f20698",
+      "to": "92be68622f912b174591b541c6471da7255cfceb7ec29c8def4cea98398f0f73"
+    },
+    "mongodb-query-optimization": {
+      "from": "cfae023f300923fa983a4c3a3d9df53cb0b8868612565e308510b318bb0dff84",
+      "to": "1052bc3ec5b586bee945d5c14ee23fd5dbe0bc02f50121cbdfb57eb78d5a093b"
+    },
+    "redis-cluster-operations": {
+      "from": "f45efe6c022317c715d766ae1e3b55c1f6fbc56c44e629193851e1e4e3333d59",
+      "to": "67f058906ac7034ef90ef253cf1ac7553cf0f4a5cee765c4c235e8ae92c86d00"
+    },
+    "search-index-engineering": {
+      "from": "fb9baf15adafc20709e66ad6ee4de13007ace47a468f3351225809856f8605ea",
+      "to": "dcfb622c54bcccac182fd1cf11f69a29d34e593b2125ff3bc855271c1e5b33e2"
+    },
+    "distributed-nosql-modeling": {
+      "from": "920bd20ddd46d649a1c8b8f206b50dec72608bd55c7c465db054bb781518decc",
+      "to": "5398f1c7e41b4303f3c794f675f306f62f02b2d72e1e8af79ca042beb496a7b4"
+    },
+    "vector-database-engineering": {
+      "from": "bc37a22ed7d8267866c15f5be5d3d589fdb885b7a456121510465417d0c09ff5",
+      "to": "c5a1e7825fc990e3ab429615a58df1a17b842c1e8093d8913013b6f8c17a5c1a"
+    },
+    "database-replication-ha": {
+      "from": "ce4ace9e54d238982fc744d8972857fb1ca64508fb2434cb5c127c3f0ca8548e",
+      "to": "06067294df30a6a21ef87091a3f1494b18f0fa769774bf17bdc34e673edae32e"
+    },
+    "database-backup-recovery": {
+      "from": "ef5d590ab396287552a713418219410d0805aaafa09f7b5425136f3c5c4a4a33",
+      "to": "89097febb43a2ea44bf03c07774de0e066d96a04a752798b74c71d7bf7eb3a2e"
+    },
+    "database-partitioning": {
+      "from": "ab8fc2f0a0899af72cc0f51f14473de07d0a770485e52235298fe3fa0e82732a",
+      "to": "3b99699256de106576a91e105e6010a6971a53163f49f3b7c060b3b7b9e227e5"
+    },
+    "database-sharding": {
+      "from": "e733c87aa857072baccfb70f2dff571253e08dbea9d6d4a47cf6ebfdd103ad74",
+      "to": "45c33d6e31b784363a64b0f0a55567594ec7d2f2da689f43e86e59155c86268b"
+    },
+    "distributed-sql-engineering": {
+      "from": "8c2a931a2b5e07cef90338a7576e0c63f61d6425ab1573e3e35e39a18c558a76",
+      "to": "57b872017a7c6de9968fbba0f548213df2735f8afb893bc44459e2eaf6318d0e"
+    },
+    "database-observability": {
+      "from": "a72669ef9dafcc077f1e720a667c810bb65ed70ca79d90392994b5c127dddd4f",
+      "to": "f836040acef0440f9f2869c9455a924c191ba27a6a4b8ace2b8e1b14265f8c08"
+    },
+    "database-engine-migration": {
+      "from": "5c9b990d932a42fea356d4acf61b097e70b901c45e0dfd344f7a7e808af709a5",
+      "to": "2fdb0d9f4446a90c0ca4714475d441d9d1a7c55cce8840aba71a781da5a43d16"
+    },
+    "data-pipeline-architecture": {
+      "from": "c3269ceb9b4ba1c464a2ee137c725688c0b4285fcbba1fd7d767769eca652d22",
+      "to": "7315969fdb32f9c26031a472544a4314d18efdecb0aedc82baad7cbf804cc57e"
+    },
+    "batch-etl-elt": {
+      "from": "d7facf91daf3aeb300160cc6c6108bd1427a16895f9501b7bbd1c0a279cbdb4f",
+      "to": "e9ac9f026d450439c687ec5b5d9a53ee015542f4983f264ca3fbd1d3e95766f1"
+    },
+    "change-data-capture": {
+      "from": "14ef43e2123b4863426b1d62d9bba6faf3fb0eea5ed31866fec7093a00d02307",
+      "to": "2b99116534e4a60297cfc44ec4d90a53f58392584e1ece06334df9e66ac916bc"
+    },
+    "stream-processing": {
+      "from": "6744c25a8a5d8a9acab2e01439ed5e06229b1270a0fad7f29826a148e8353416",
+      "to": "407d3f75ea385a83676202c592df557f67b5f9b3f56d0f5d60bdf02b960f103c"
+    },
+    "data-orchestration": {
+      "from": "ebd1d8fa7f08f89df92e471b06d42cac697913dce72d6e59ef0be3fe8262a565",
+      "to": "3eeab3a75d7de21b72608caf6b2f569a115f6877b54972c99b319ce9950f1828"
+    },
+    "data-contracts-schema-evolution": {
+      "from": "72c3eac393958502716b7390866b69410d09937ac1377d04eae4898bdb4bb1ed",
+      "to": "b80ce606f8a4981d8fd7bc0da05869bec39fd40cb2a1ee46295c9b2468f81dfd"
+    },
+    "data-quality-engineering": {
+      "from": "0749508875468a7a3bfc725d9bcc4a88a7f25fc357fb2f00854cf0a5547e9802",
+      "to": "e1a4737d73fe51f82dc7cb0e6a2280f25fd17d4657a8273d30db4b205d7628d4"
+    },
+    "data-observability-lineage": {
+      "from": "1f84c4f7996c449211b8de90906156126534b515cd078b398b4c74ca8e780e08",
+      "to": "791f94d173a43b0fc8f3c350b1b73b753be0a66cdf4221e1a506c40052f131f2"
+    },
+    "data-governance-catalog": {
+      "from": "95e93f0219ad316a3a8cae73f71a1c0db67ed8ab997f27b485a3e7c797bcd833",
+      "to": "eff4150ea5d9adda3122df962fcb073cc606bcb2389903fbb8cf740d14b8cf79"
+    },
+    "dimensional-data-modeling": {
+      "from": "471ab28c86ab2a5a1ecdf7df732b7fdb3d6b727864fe1126cfe73a985f2498eb",
+      "to": "4a38d2670c42926a9930c37316abcc387dd240ef645608e08fbb7bd63d362014"
+    },
+    "data-warehouse-engineering": {
+      "from": "1fe10740ed4e69afefc330ed9e622f5a0bf45b5502325092ee894542918cc3a2",
+      "to": "cca2db989dd8345f963532ea149b7f4176e9d3a76c98f8ece4647ca4ff2b2fbf"
+    },
+    "lakehouse-engineering": {
+      "from": "d03f294425c7c7271f159f227954131d9aef79b123dcb57af1fc611fbb0b0744",
+      "to": "74da818cf655590229949d4c77ff85f495a356d4f53e70d066f788b7dfd256a9"
+    },
+    "analytics-transformation-dbt": {
+      "from": "8d63913ffa153527354691052698ae0dda62f4a890a71f4bd72912828ec8efd1",
+      "to": "13c387b1090b9a64d2cefa5a236a0f37f94f4c87dae8025919001df6142a768e"
+    },
+    "analytics-semantic-modeling": {
+      "from": "292652b21a0eca3edab7a0a22a267ce7b32e9dc4b76d1e686e38b61177e0b083",
+      "to": "c94a8b1ff55b95afe4fe6a8b4c9adddca23838359f7f6951358011adfb0be0ed"
+    },
+    "columnar-data-format-engineering": {
+      "from": "f20280f5326d6c259c355855b1927dfc53b3e7b4e4acaad5203efb5ae8ef1ad8",
+      "to": "36e93b9b7dead6bbc5cbfeb2fccbee522abb81d54593a7bc9b4816658ca81371"
+    },
+    "prompt-engineering": {
+      "from": "c0b5ba761bdeb466c21da23a9ca5eece3f3f7a53cd7bd9c7ed4687d930c23813",
+      "to": "63a1220e410056b9348a153421212aaba2c4dc877f71e9e053754bdbcfa8a546"
+    },
+    "llm-api-integration": {
+      "from": "e73c724521656dc912f22724301ba63384549f1d81f1e0626b643bfa523d962a",
+      "to": "171e038995e31427f488f3b8a55231506f71c37789bbadade362d0ae78278084"
+    },
+    "llm-function-calling": {
+      "from": "249581a0214bf6d1231526905a886fe5a531e828039abf1ff00fe5d3442621e7",
+      "to": "59d4a918ea39f6cf51cbff9d1682a553de7cc2c6819c7666bea961bcf467a8b3"
+    },
+    "llm-structured-extraction": {
+      "from": "9c299b0ff7f35b184129871e1316baa15ec0ceefcb8facb2e34cd141d94864ad",
+      "to": "cc9a71b15b88a1d448d91b8b11dc06ac7f7ed686a5eefd699bcfdb268ff36496"
+    },
+    "llm-streaming-engineering": {
+      "from": "380310aa0ba58941b858b7d26278eecd46c619fcd2b4a6a12fb79819c28043e2",
+      "to": "3ff43a53adab04d1a00f26ac254653a865987eda3c4eecdb66c1d85df0fef2b9"
+    },
+    "multimodal-ai-engineering": {
+      "from": "be7f166edb2a6ccd1366d5fc3e57e4ae90a8cb7e528d8f7efe14a874feaea76d",
+      "to": "19c05b72c158646c38c5422cc02113576681cbda379a1d3001b5f133c6e7b856"
+    },
+    "llm-conversation-engineering": {
+      "from": "6c5a4522eff331286895d4eff814a7f7c126b983ecd84953d9e670d078198e0b",
+      "to": "fef3ccbda7279c64116fa322841fd8a9d3452ede77c9478e5f4b9cc8ae6e3e00"
+    },
+    "realtime-voice-ai": {
+      "from": "15c7822a6d4e430cbbfa8b711bbc11e8a52d2c675686be45d58f1e00f9d2c539",
+      "to": "4143cdb9794eebd06aff9b0365d1cced5b69816ece52fda222383788b43a2c3f"
+    },
+    "document-parsing-ocr": {
+      "from": "fb0776c95058459cc95be21990f01a612c4b45479dc9f23407a6df6d8ed9f87e",
+      "to": "ffdfc316bcfd9a76f6068b3f4345a661245790b704ff4f82d96dc3364d925612"
+    },
+    "rag-chunking-engineering": {
+      "from": "69d04619e474fe528524e4243968ed4c3135c20cedc858e4aaf5f27c9135f124",
+      "to": "ca89bb4332440cf6468c70fde1fd946cf03858eaf6fab46623581930ca3e83c7"
+    },
+    "embedding-engineering": {
+      "from": "b46cd05c29c92361dbcf20192206ab9152046ac649c56841e75e8b23ec2de7c0",
+      "to": "2ea7fb2103e539e1ce3beb5143585167483ef4e87c147a94f5df05407bb44be5"
+    },
+    "hybrid-retrieval-engineering": {
+      "from": "f2e6a5d0bb1c8390fa7657d5f5141a3d24de0d9d987c7601843eed09ae5f2ae9",
+      "to": "6e8442b0cc68c0addaeecb30c618e45ffc66d68c4ef01dd8935179db53f24b35"
+    },
+    "reranking-engineering": {
+      "from": "bfbea4312f977f76d9a9a252bee8316612f4b067d0a4e2b5aa0b31ab2baee23f",
+      "to": "5b8e835ce5bd81c77ce6f25d80e7133652462962754fed01419f37491a818b74"
+    },
+    "rag-query-transformation": {
+      "from": "556b24af3d5ca3f931fd61e6454ce4922ae3d8217d4ef0384f73bf6b799f4794",
+      "to": "937d8b69e3bd048d550f016c67b8a85b99cddf6f8fea5269437b0820a4692c31"
+    },
+    "graph-rag-engineering": {
+      "from": "029aa8361a862a808ee75fba6ca67b3e808f51b88f667dfcd75afbbbf2b80919",
+      "to": "727db88d5ad6f780103d44c811d6e0aa6ec57c4b32af066f541072b28c42c282"
+    },
+    "rag-knowledge-lifecycle": {
+      "from": "2a5de2a50f8b36808a7785830b4086b7c923d0702bc1fb8626e5b37769fe3ef4",
+      "to": "ba05b5e543af2d2677a3ce2bc268258aba25a624000b3ef3bf7a331cd469b171"
+    },
+    "agent-checkpoint-engineering": {
+      "from": "ffbd6510aac4b84d7fb8cdfc28a124adb1a2338a60bbd839f81703628937ae39",
+      "to": "f555172495882b6c81381944edb47f0fe299e46fe4886f9e573433308de49d50"
+    },
+    "agent-human-in-the-loop": {
+      "from": "732b5a8c6e2fcd45496dd51e8de0cf934e049ea3cc46faa7acbd8636252bb2a2",
+      "to": "fa91d1ec7e7b11c42f41e36c5131d274bc38100b1cf63d547f3ed7516e4ad5da"
+    },
+    "agent-sandbox-engineering": {
+      "from": "aeebcdc64b0e5bd8ec74bd1cea958bb255bba79255f5c6ddc4d4eecbff860bec",
+      "to": "08befc503b2125296c787646fe07b58b326f250fc2cfb5b975c90bc07ce754b5"
+    },
+    "agent-background-execution": {
+      "from": "81a617d44b5f86607bdcaeb87193a645109f9d1f229312acb6fa88f87d2c87ae",
+      "to": "deae564d81e63c79a9ccf85ef6c008a1777d5f22a88e9a493262ae64a86b0faa"
+    },
+    "computer-use-agent-engineering": {
+      "from": "e445644e32eb85f59cac85ca988e4ff7deccfd75887a40d5bc839814605668fa",
+      "to": "fcd3c1d9d5bf10e04c344c59611ee6c918bdee0b14717dbfbf18294be05398e9"
+    },
+    "mcp-authorization-engineering": {
+      "from": "498026f83beb3f6cafddec700ab009a4403a046d7392c17fafcf9dda6004ef61",
+      "to": "4f0527428b0c20126f564166d45b4624ff5b7e4be20ee0dcc7437a67a1070f38"
+    },
+    "a2a-conformance-testing": {
+      "from": "da14ce17527234d9292cffeaba47c0390811852b1b6bf3140b3453e2ca541539",
+      "to": "ac778c67228822a0fd0115fe4c40de6e5640c56db307f933d9453e0ff80b66fd"
+    },
+    "agent-skills-engineering": {
+      "from": "b5cd91d354a560b8e858d1d853ac6b444260d976bb6fa05f1250df819ece34b5",
+      "to": "9895e2c1040c3f647961858bd77b30400d39bd70da986aecb88003ba474376f0"
+    },
+    "llm-evaluation-engineering": {
+      "from": "de52ab13dd5bc3bcff3f16b290a3d126be3fb8d08c9d9fa7d76c522055203ae8",
+      "to": "4f3abfb3ab6cc7aaa6d9b4ad7192a6c4d6d123bde3746b600a25ae4959c016a7"
+    },
+    "ai-evaluation-datasets": {
+      "from": "df648cbcccef01779f24596be1530f3da113da9044d08398836317f307af83be",
+      "to": "05196bd52aa721bb30e58dc31865e4e06633ef8182a96e232530ec7ddcedb786"
+    },
+    "llm-as-judge-engineering": {
+      "from": "0e628019b61663d13852674602d0cf5981034536e40a5bde37bd6dd5d48a1f70",
+      "to": "e38bcd5abd5ac2e3da05a1df1b087542c730dbaa2b11995e226579941d98bf66"
+    },
+    "ai-red-team-testing": {
+      "from": "a1ab195ba4984e3aa5f3adb81f054237136960ec7f991c38e4f650b812af8921",
+      "to": "c285472958bc0a481cd557978bfd2f70c297ed6aa34a7df0c039283a30053aa4"
+    },
+    "ai-online-evaluation": {
+      "from": "92c00fa10df409270f9f94d9a6a8e28476b168a798b606a34a7c4010267650d8",
+      "to": "bb273353f7cfae739a392d224a0b60985e528407a3574e308bcc1fb8db377667"
+    },
+    "multimodal-ai-evaluation": {
+      "from": "bc301b22abaad43383b52d3727337d60b694407a2081c72ef529cea307fb6f46",
+      "to": "0d611c5317d751fa0a9da2a56f302c8c1b07fabdf005aac8deb55786c2ce1be9"
+    },
+    "llm-inference-serving": {
+      "from": "352ec45ada9bb2cc7f520eea42261ab263b4cf40aab0ab2f65b755f262c07fb8",
+      "to": "029f07c101a7fa6933d6285821ca3f19012e374d34d5ce1259851c56a7625040"
+    },
+    "llm-quantization-engineering": {
+      "from": "98dfb763389fa589fba65965186b46f516a90083cb3a92d65092b6d30b551e55",
+      "to": "9a58e618f802cb1fb7ae413a50f31f0e2631b0c2bf13423654c5969493778a16"
+    },
+    "llm-fine-tuning": {
+      "from": "1c9fbbe6b39a93f939b062cfc7b248f1c7be824cc63fd17fd7d794824f124769",
+      "to": "d576bd46aedad4e7252cecb4eb4f29f071c0e88ea09882785df025b5831f20bf"
+    },
+    "llm-gateway-engineering": {
+      "from": "4b9b38c291bca5e6e1bb6210016b0f27e6c1c6ffe7bc5940bea56b1635ea4eb8",
+      "to": "36bf3e1f6a1745d01dfa7e7cc786b0f935dda0ba7745f12d155e3df5ab0fa6a2"
+    },
+    "llm-batch-processing": {
+      "from": "afee70d5e60666cba63b9f2c2f8d645f05ae294b62b3bf337b921bb35327a4d6",
+      "to": "5a760aab253b382ab80925e7fa47e6b863019d960a140635ee0019c8673a7aea"
+    },
+    "llm-release-engineering": {
+      "from": "67c7320c890fb57dfad8ae6fcae190729178c786dc99d31c350ee5e33ca7a9eb",
+      "to": "1df0ef5b73dd36d79e73dd683e92f2d7eb37ac5ddf12883bf2a23b80b09acf72"
+    },
+    "prompt-injection-defense": {
+      "from": "ca05b410fb9e1a8fc30e640b28f73ec90aee11ba7ae2e0c4c4326221840e9299",
+      "to": "cd93786ef4cb44edd34557543770f0cbaa8a107fcd15031e3aeefa25287e0ac8"
+    },
+    "ai-privacy-engineering": {
+      "from": "f2959e7c7d2d07d390f46ce9c1b172305e4edd74bb16682682f94b5c7c6fb68a",
+      "to": "c13db32e553f3f9f633822066659006ea3dcd14acadddb8b4467e39abc5c706e"
+    },
+    "ai-content-safety": {
+      "from": "e476b28396b26392dc4b579b72689883cdc585cfa8457293d25685b929bd8bdb",
+      "to": "f33badb2a52095c70b4763f84a34fb0f20d26bb78e079a7147856154f73681dc"
+    },
+    "ai-governance-engineering": {
+      "from": "e3576c796ba88e08701ddcbde4f64457c6b4d7152744938546c3d4b9da09b5e5",
+      "to": "e6112acf03afc10f6677ef1749f650f7bea7c75234f256a46c4ea570bdeaa4a4"
+    },
+    "repository-onboarding": {
+      "from": "3e808b376e1f2c8aaa74e7022af00cb0da2f1dca2e483f1cf853bcba95dd54f5",
+      "to": "f471b20063c3bfea894c8c90f9fc96ab7538ba07ff26da634413de7dafa13532"
+    },
+    "project-constitution-engineering": {
+      "from": "08b83c5311a61f67e8d3507eed9a742757ca507e9417564129a2940cde93dde6",
+      "to": "deb5c4c7f3a043e2e43ff06e360312355f05e2833067390d1d2896da035b0857"
+    },
+    "architecture-decision-records": {
+      "from": "555e8ed1caa4fcdba27ef9bacbe6d05954baf2c11ec9a081c5dc3497147cccb7",
+      "to": "8d47c8a4482a40db9a9ad5af2049418041583eed0560d8c8693596e498da8510"
+    },
+    "spec-change-control": {
+      "from": "bcc53c11465440f58a6e7879b0661da2254e267b7393a8117bb3ade5b569d5c5",
+      "to": "3e2533f8bec1c87023466b3d7d01f1b1123cdb1655b4ee4f0e47ac50957db069"
+    },
+    "implementation-spike-engineering": {
+      "from": "5c6c4dc58da0133881d7f27667af8802ccb7b9736d64e10f4c61997700478e96",
+      "to": "00448220cde4404fbe16908d0bd2e457b322b510361063df4a9158493baf0332"
+    },
+    "coding-agent-instructions": {
+      "from": "6be7cc1a975e7ea8ba6580bb9999d1762abc13bfabb919f18462fbd107267a4c",
+      "to": "f360e194be53a7c0dea43e868b931f8d07af9bc92e71aa7cb7e6e2fe503a179b"
+    },
+    "coding-agent-permissions": {
+      "from": "85aa582e4d8cfc7ded4a40d5955afedbc0d7f25ec716da1394d55786817aa5c7",
+      "to": "1cf861bec8ece80f1766eb2d2b4887b619aebe7d1a7f2046af6121415a654563"
+    },
+    "developer-workspace-bootstrap": {
+      "from": "b96a66c9ade0ce78937804a4fe6bb19d98a31caf822b250a53032ca16f37831e",
+      "to": "9ecba5fd8673be33a385412c109dabd8a339b74ae9798f6c576a384df66c4710"
+    },
+    "git-worktree-engineering": {
+      "from": "a6568e67eb1227c52ee343598cc1fa125c732f8475f0cfff26c9b630df66b31b",
+      "to": "49e942bc450974ce618f66bdd6ceb8167217a48296dfe27cc91d70ca0859a6d6"
+    },
+    "coding-agent-session-handoff": {
+      "from": "330e0a1438cd71e868b70db40672e901ad96dd93c8c0d6565d741c8b1d2397d7",
+      "to": "effacd9244c4b795bf0dffe5d3295808e60a1be1907acc966a4894ac134e31be"
+    },
+    "ai-prototype-hardening": {
+      "from": "3caf4782281dfd943147af9dd9419aedb52a64e374c1de5fcd6c5e11917c2768",
+      "to": "3531ebdeed33496b2734c66bbd83f54294b36e9fe1e690fe574009942e9ab0b4"
+    },
+    "ai-assisted-refactoring": {
+      "from": "bd1a57764b52c63f84ddcdbc602d39c549a4f0691d8b4b606f25cd7c8234eb4f",
+      "to": "9b0569e3e9b433877001ad6582f7188c1338928266d8a778372b0b2dcd6830a0"
+    },
+    "ai-legacy-modernization": {
+      "from": "ca5bcf616a36f3ffbc43a1d5ccc9b0a5e189c20e73a1d82b8fd2899d6816c324",
+      "to": "7256d09111242af65d982b0025cd2039ce184e454a90c93f623ca90031a60f99"
+    },
+    "ai-dependency-api-verification": {
+      "from": "aa1792f198987afa7746ecc71408541b5531d02326abc8595ff73d741b902d5d",
+      "to": "cf2a1b5bc65b6c115ce6c9a90e52c6fa3f77db6580bc80c02b59ef7f14067fb5"
+    },
+    "ai-regression-recovery": {
+      "from": "84ac5550fb323a946d566f66b3af1cf79e798c64b23f56b07cf25a8310bb9261",
+      "to": "58ab0e4a532105a26a52c970db9d41beb3ba2d087ec35be9e6d70c5d2e901612"
+    },
+    "ai-generated-code-audit": {
+      "from": "eb68293b6470c507a9bbeceec38ce44d1fff9e733363652fc15e6d2094ca96dd",
+      "to": "f251079bb386a241c44c7c503be0372671f7a7d15aaaeabb5735e2c9ed95c929"
+    },
+    "ai-test-integrity-review": {
+      "from": "b6f138c4917665a74fb6603fbdd0a0ca0283c60acb4cab987db50b1a33a4d77e",
+      "to": "b96ccc02571cdb71ce323d71949113308b2d132ff71d8c05dc4bb1ae321cc4d2"
+    },
+    "spec-implementation-conformance": {
+      "from": "711bcbe4bbc66aad68932a9d6177076e9b7c4d21e19380cd756c14086f834e37",
+      "to": "4e5f874732fdde46dcebe56576e149b72c8495a9f7792c0ab85de38bab483c26"
+    },
+    "change-verification-evidence": {
+      "from": "48ee06f19a7149d9a9740bf0e56d72d26226ae2fcf328e74de0b95b45b31628f",
+      "to": "4077533c2b4f0bea3d4f696105e9e3b17882f71d8998fb92a0f24d61887e1a8b"
+    },
+    "ai-assisted-pr-delivery": {
+      "from": "a54420e7bbf01a5684690e30aec989313d7967b379efbbd377566e2e27d650e4",
+      "to": "f7de6529c3e4daf4813a597bea0b51344fe8fbed76aabf34abd71bb93e24bda6"
+    },
+    "coding-agent-benchmarking": {
+      "from": "10aeb9767ac012bba60365fedf8aed323458423db477c3979a80da0f0b35e365",
+      "to": "bb29d9451a4af21a08aaa7a68fab3234a67dabdbd4245572ebd9d427ecf1d1fc"
+    },
+    "skill-routing-evaluation": {
+      "from": "e40886671be304ab0b7e8b87640bfc221c7165b1f4e0319a3f28b78349f0584b",
+      "to": "a9a53b30e2c3b91214816997011916c2318055a56657183d349d7af1463c37b5"
+    },
+    "ai-development-productivity": {
+      "from": "0a3c6fed64e9851a52e92aba58e19b928126f10f55eddeef99e8a94ad96bdb8e",
+      "to": "ffb65db0d64ba030d675b2d426388e02f8fe22068488af836701f2efa29667e4"
+    },
+    "coding-agent-config-regression": {
+      "from": "4b435d3f1ead9c1441190a53c6710725093d4724523eff4c64542191257b47a4",
+      "to": "0750babc0cd2a91cbd12b4eed05a928310b8af54e7867f7dfeea6032bfb408cf"
+    },
+    "nodejs-engineering": {
+      "from": "fef3a3475fc932b387b334a9d5966fd7cfc72e8c1f3091e0d6009af8dc08df28",
+      "to": "de3485b633ca01d7235bcaab0ae5bd08f6e21ba23af108e71dd1d92d2f64e48e"
+    },
+    "expressjs-engineering": {
+      "from": "3d4c3d6cdd82c6e8185672dd2d93f43a5998071e4a07180ca3e84affab879999",
+      "to": "0e53b6a9e430bf97e64942fd0849d4d7f04e5b625dd6f25a62d53ce779e3613c"
+    },
+    "python-engineering": {
+      "from": "e4334881615c5d8d3e32efde6bf42a8d2b495d4d9219ffc60a947fef562b03de",
+      "to": "f08159a0a5286bb0741ff66d77d4b34c0e7fbcc3aeb3dd93189c9fdcaf18b1cf"
+    },
+    "fastapi-engineering": {
+      "from": "c480ab3bd44680b4cdc205ac07746359fb803c83fc6ea3eae7a238a94355178a",
+      "to": "564f20777a2b0dcc5a2d2bb3a8d1f1936f4f2d9ac6c5228f280176e360ce4e0e"
+    },
+    "rabbitmq-engineering": {
+      "from": "4f4dc919f090747ffae38cfb5bfa15ef88f3223e502894228679b2cebbc46f80",
+      "to": "952b2042a6b5dc62062984ce5e268b36956d00440b58233c03c683fe3e2c3f67"
+    },
+    "kafka-engineering": {
+      "from": "1079137cf76ccee17bc9a0af3790ee85ab1a9fac645efd1641a84b664ecf648d",
+      "to": "71ddf265d5b4fa3942b4a39af5a404f5f61aa0c8a7fd83f9835091954577ca8e"
+    },
+    "langchain-engineering": {
+      "from": "2d30cb938d502e72b76219d9313f717e5350e28f6b8689341db805870cad39d1",
+      "to": "ccc6a47b400c7470f08ee4e7966ffcce60dd0cac6160b3dd1a733f4bbc62eb61"
+    },
+    "langgraph-engineering": {
+      "from": "8c5009052d88529f3f588465aab223d9c2c1aab22a5a5b961cc9f41eb2a3190a",
+      "to": "9b8b12cb5524a7b1b0daefdc2752786da6b4db91b5d888f0d18e8b8a74e79a1a"
+    },
+    "keycloak-engineering": {
+      "from": "6312de140e734174fa0fea7e816a235740b808b66be68fe45244d1dbdab7ad1a",
+      "to": "a21a3903e5a75077a9477c8c62a186c9dae8843556f91198ac04575917575bc5"
+    },
+    "redis-streams-engineering": {
+      "from": "a119977404d0eb055e753101700fe74e1da4003e16bf7e9206696d42f57a35dc",
+      "to": "81f4db2f16ea3f405d010df40987f6de0a03883d798d39fdda1120d5c5f33820"
+    },
+    "object-storage-engineering": {
+      "from": "479c8cbb52e087ee2fe0f2fe453fdeda24dcdb8e58eb0d18d36be104bbb73085",
+      "to": "0df4b1b0a3754f17315d87fc29c51b5501aae38de3f71c30c402bed7978d2a52"
+    },
+    "git-version-control": {
+      "from": "52f4223044d6629548e6d080c51730bb42b5f942c39428438c2a7783a38e3629",
+      "to": "10ebeab62963f18dd60e75d1fa540d8054872da48d6a68f3304d12574127ba9a"
+    }
+  },
   "files": {
     "README.md": {
       "from": "a9bac0157da566beab28087f636f80e7ae177891221f81932dcf4802c8f6cf50",
-      "to": "8c6c5652d303f5e3cc44e7ad4bc227b8cd6962d1ed65e0ec3e09ca1f81e3f0f0"
+      "to": "89b01f6ef78de1fe1acc88d335c5a4a65d8b92ae74ef3193b9c107b0a8edd971"
+    },
+    "evals/context/baseline.json": {
+      "from": "5f9c49c12887768cc5fb2986c86372bc3b009358134aa3e521ddb00ebf7cd6b5",
+      "to": "0e0f14099433b71e1fde628c8ad0b20f1c0e3abbdb1b8b2d2a43f07cb60fc73a"
     },
     "evals/execution/cli.js": {
       "from": "eaa59c3a770972ea6dd3d28ad6252baf9b78736e85eb0673b0ed5ae1bb8cee2d",
@@ -12,7 +1150,7 @@
     },
     "evals/pilot/readiness.js": {
       "from": "e94b2fb714582baacf705051060a6696b2a449899dcc633f1c969722e5e4e8b5",
-      "to": "88bdfa5e897f9a3df1d8baf97538ac77e0e7602f2ab30ff1090e61286067f1dd"
+      "to": "17dc8eadb263a6141a75e6c37571ecfe32b0ae430297a94e72d00d8645d17df3"
     },
     "evals/sandbox/cli.js": {
       "from": "56b1c46fa4cc17be1eea389863e3f9f383d1fb1a836b936a8b9a0d0cc219bcf9",
@@ -32,43 +1170,491 @@
     },
     "governance/foundation-migration.js": {
       "from": "53f2e67c1331bc6c795dd2eeabc8405c6627757fcafb93df44292c5bcfd29cd3",
-      "to": "05be747dce6b55fa777ec80602af26a63293437fd2551b1545364d2027d47cfc"
+      "to": "9d4ca35b898852071e71f1da3fadf47fbf42d9d7bbf7246fed0da81a912d4a50"
     },
     "governance/maintenance.js": {
       "from": "61339b9d16e6d3a1ed7298c81a923727fe65815000273d87216a68b372b477f6",
-      "to": "2ad301c906e42031f26cde9ac4dc86d874b2431124961863f0bd4a1484d2383d"
+      "to": "e4f549257e22482b6c87dbca60ad09565a8325b107e6941a3f304e55113c4e76"
     },
     "package.json": {
       "from": "794be6559e296f7331b0629b64fed2a1a930773557f76ba6d6b9ae9c1a480f62",
-      "to": "ca0ec32ba0fe19fac9afaaaf92be4c25ba503968888f62e6470a51b9999ac14d"
+      "to": "ae12e9208ec283241e9b5eaff93f68954a111b4b22cde59f4a68bc99f5e082e5"
+    },
+    "registry/context.json": {
+      "from": "cb82a25bb6b2f30c3669511e995f731f65ab2e6496741aa0d9223c445aea7634",
+      "to": "55c4519e97eb7671da7122a13a6ead4f974e63210066941ba5b95e8b44923f8f"
+    },
+    "registry/lifecycle.json": {
+      "from": "184d5883f52768c92ec536751e19ad11792f5995234f78b418aed91fce2f9aec",
+      "to": "9cadbc9f107434aba57c166ffd8d5373cb4fe98ba63a6bf00644e63603844d86"
+    },
+    "registry/routing.json": {
+      "from": "fa5c0e78f6631039db9681c6edb580cfc3d72d13da00c32c29253ae031f61e22",
+      "to": "b37799301b88e6e062b18f4141a32305766df1f19beb8090f456f578760c037e"
+    },
+    "registry/skills.json": {
+      "from": "cff818cfe1a7074c84e8faf2ab209dca104b0cf6c8a6e2c0aab932a61716906b",
+      "to": "0f49bdde040fbae507df47b5ffcf7c1a628a3a63ec6de2db89b19da200ec798c"
     },
     "release/policy.js": {
       "from": "7bf67700bf7a33beeb352e0f33990f99ce1b761ccc4d78d90313924d873d0829",
-      "to": "73fcab7ee2b7df953a304752dc0e33147ecc6250978c6e9ed699ed444fa002d5"
+      "to": "7a830cbcf3f145afee3a29842db3a472b928cbdde01afb3822389fde66f5604d"
     },
     "release/smoke.js": {
       "from": "9a7996b519893e9c8df8e4c27a27e5be92c780c13be0e2d3d7a74f256de0ef63",
-      "to": "990b642fc79f2e16057f521cf39a560a7f23d32ae8426f43644d43fea0578b24"
+      "to": "d6035b2c8e99daafe8ecae7b87622dd4b726349b45ec53ff651fcb241a18d706"
+    },
+    "skills/ai-engineering/agent-context-engineering/SKILL.md": {
+      "from": "12f4255053dfda0d255f71e56dab0c4ea6e4ed455b6f86089e08d6d132c741ae",
+      "to": "f383121cdb997939703dbcadbf870f6ce03fcdb8fbd8c5fd312f0909e79a7d63"
+    },
+    "skills/ai-engineering/ai-agent-orchestration/SKILL.md": {
+      "from": "9d79d8a0c31a5678b2178b81bb3575724ab61b4d96ba3c087ef549ade859bb84",
+      "to": "421fcd85da8047a68672d89331af22d4d1950d75f786fca4673034d5346d6d27"
+    },
+    "skills/ai-engineering/ai-token-optimization/SKILL.md": {
+      "from": "38f90e1b32fce0eb9150cf768fe6a4deef401fa58a2820849b700138bd680062",
+      "to": "53dcae72468bc2045084003b5a3e8ecb11795746d9441ac1c4f804814ef04110"
+    },
+    "skills/ai-engineering/langchain-engineering/SKILL.md": {
+      "from": "b892b3cfca7e41b5b614f2a0c2713019382299efd1da7145c694ab40dae3ce6a",
+      "to": "b795bdf0f2332e9ecd4a7b52360522855a9a56428565d68f6017a6b1b3625699"
+    },
+    "skills/ai-engineering/langgraph-engineering/SKILL.md": {
+      "from": "6fcb5ec505ca724bd0e96adc725a89f22a166be3442d7c46161f93b8d64d7286",
+      "to": "c443b244e89e6d5b3cb1e92f769abf31cffa1b845f4f5ebf5c9eefcfb292d152"
+    },
+    "skills/architecture/backend-architecture/SKILL.md": {
+      "from": "80d4f49b9c6f9394011083e0da6a63eade568ba2b8a02e15fa7c2049a96fb6c5",
+      "to": "25b90f5d86e1220a99ca0f211edfec8332b4f17cfef4f0eaf8e652235378e320"
+    },
+    "skills/architecture/system-design/SKILL.md": {
+      "from": "e27686b1ff793d4b810e88eba5593ca6d6117606dabc712a024892e7c9ece57d",
+      "to": "484a79dc864f58caa80457c5c0e2d4f7dbc93662d4c3a88c55138e04eb2012d2"
+    },
+    "skills/backend/api-contracts-openapi/SKILL.md": {
+      "from": "6c3b3492a1fcdd4d17418022b55c7ef59fd4fa5f1bd2d02992923bf48653d042",
+      "to": "88caf02a51db2ad0bf7099b57e5376061e5a01ffeee599729a7609fd89e39d7f"
+    },
+    "skills/backend/backend-performance-profiling/SKILL.md": {
+      "from": "1783c606f1f57dbbbdabcdf3a8de13c915fc906640e3662b534735c2e20ed323",
+      "to": "4fe7df1d3e4416558ee1dc74d8ddfaad8fb3986a0637ce75ac39ccffefd6bb98"
+    },
+    "skills/backend/background-jobs-scheduling/SKILL.md": {
+      "from": "5acde284cca639d6b28cf3482ac06082b1738e221bab8828b6ecca56cdb80210",
+      "to": "bb54ea41d588440a061774762e4bac88e3ff8241dc093a477cf79adb4f9ff86f"
+    },
+    "skills/backend/dsa-java/SKILL.md": {
+      "from": "34af0871a614a3b676e6dd8da541ced8af4948892d23b3a26803d459bbb318dd",
+      "to": "3697d036b17f3f38ea96b148b4c6ebba8445342157060e79bcbd044fe31f34ea"
+    },
+    "skills/backend/event-driven-backend/SKILL.md": {
+      "from": "6f2fdb71a37ce8caad72dcf19140ab04604c6e5b12ffad7b8da05b812e222bce",
+      "to": "0c4bc3f92d2597e3af930cc8303871537510ef8b62c4a0cfb62fc9eb8eb37c4a"
+    },
+    "skills/backend/expressjs-engineering/SKILL.md": {
+      "from": "914f42ad35c52aea9e348dd76f116900bf8846e7df998ea927440e9d840215cb",
+      "to": "21134c9b7a6e751089995189de40e483fd9c3335960610329039e15867dcf026"
+    },
+    "skills/backend/fastapi-engineering/SKILL.md": {
+      "from": "8ce58745d7a075bde0757a38e347488c0871de938b82a7ee3d600859c91ec4b9",
+      "to": "bad1c28bf433446bd5b16e48fba48d8c17079a670ce692cb1620c66846cee059"
+    },
+    "skills/backend/integration-resilience/SKILL.md": {
+      "from": "b55a126d41a33975b11f8a67019b0bdc3235476201e777523bb58eb0dbebcac2",
+      "to": "5f4c4770067c1e6a84aac9ce4cbba7bbd46acfe402dbc7bb88c5feca0471e07d"
+    },
+    "skills/backend/java-engineering/SKILL.md": {
+      "from": "5c3ccb659b33e3f1139576d1c593daf23faf07407b773120aa31945664fda132",
+      "to": "a14d33ef517a78f62755e91ca4f0bdc76c94207c16dfbcf6d19a0cb848098c41"
+    },
+    "skills/backend/kafka-engineering/SKILL.md": {
+      "from": "286cf896746442e55c12fb6d663241f5dc175f70f90d66e6cb8c2a5d8ae13ae7",
+      "to": "5e5c3d377f7b3c21c766d47b7b76951b7fcddc0f1c2c2faa436c0f6756706572"
+    },
+    "skills/backend/nodejs-engineering/SKILL.md": {
+      "from": "a1e6e5629695ea5e39db485a8cd713667a7c71de1b3b7f5fbe5079e6c4c60a81",
+      "to": "13ed73490c1952dd859d76c23fea68a9506d94f299366b2144dd959b6d380e9e"
+    },
+    "skills/backend/object-storage-engineering/SKILL.md": {
+      "from": "1a92b76fa8c2ad46675786d3c304571fbd633991318d2a4089786ff1915ac50f",
+      "to": "d76c712c28d4de717a3731931cdda3a85da9f3153a956df93aa990ef584ab01a"
+    },
+    "skills/backend/python-engineering/SKILL.md": {
+      "from": "9883e018305032de48f304b541ee25397efc53b25dc37bfbc224412a18517510",
+      "to": "e30433cb54b0f2a33610e943d5849cfd1833e2193d6a41b578f1b34ce10fb850"
+    },
+    "skills/backend/rabbitmq-engineering/SKILL.md": {
+      "from": "a297913659630ceda5f470b9eeb1679a71b69d1fac4737a4c358445d7f64c5a3",
+      "to": "46bfeab876dae2b593b7824cd9d2098ff78ebeb7cca6da980596d42d7b637a49"
+    },
+    "skills/backend/rate-limiting-quotas/SKILL.md": {
+      "from": "0f5ceea29ab82d40e69421a9667bca54b2faaff14c976dd6180e9233a2563ffd",
+      "to": "65f789aebee867fc98775fb32b850d67db36403d4c8c1373954dab058a1e559f"
+    },
+    "skills/backend/rest-api-design/SKILL.md": {
+      "from": "83faac12b940bc2d030bf27eec538f518440ab502d5f14a7f4933d0cac6e02a9",
+      "to": "2ca8f8e8b1dbae1f7b182da90f1cccee0443444cbd95cfa5b9a479d95a5dd62f"
+    },
+    "skills/backend/saas-cms-builder/SKILL.md": {
+      "from": "fdbd3d717712046586db64af9a00da2bc67748dcfe8a8e4ddb4440faa85a09b2",
+      "to": "e43ea5e43f6e2423b242153603bf0451eb5c836dd6afd9c2b7e628f3d677c6b7"
+    },
+    "skills/backend/saas-multi-tenancy/SKILL.md": {
+      "from": "dc3bd081bb2262ed3fc39870b27a638a4f1de58c1f9c97cb90e48023ce75afc5",
+      "to": "b8c17a23956a58aceeca482ab4b7af8912414bf8e2d5d112cbe4aea3e7505afa"
+    },
+    "skills/backend/spring-boot-engineering/SKILL.md": {
+      "from": "113873a9713a147ec4c2faa3d30569a9ffc7b8a7d2cc46c678847de3f46fe1e5",
+      "to": "1e9466632958fde4e6fea81f6c8014ff9812d024923eaf1efe72596c59631e80"
+    },
+    "skills/backend/spring-data-jpa/SKILL.md": {
+      "from": "69a9b6e83d38a67b1f86a7d209f3fbbcf52b0ca1884ed376e6ff0d196b1a6e36",
+      "to": "5a492ea1de41182bc5577a95026eb077c9e2c584c7ce5bdd405d6ba31468f511"
+    },
+    "skills/backend/subscription-entitlements/SKILL.md": {
+      "from": "8f5a585a23703bef65f20871704c2a9600d178a998f3c23b4422953e510295a9",
+      "to": "b1eb6700ce3b5e77e99eb60483f6894d7fbf0f28af5528c8f33c0fea8fe33a9b"
+    },
+    "skills/backend/transaction-design/SKILL.md": {
+      "from": "d06630de8f9695a51bb3cf72d43db8f5cbdf3e63dd908ed637434c77d030de05",
+      "to": "e344c6858e0f903e952b593fe5efd5cd4afd394e5e081cb3a6081a104912b45c"
+    },
+    "skills/database/database-migrations/SKILL.md": {
+      "from": "f4ddd87b978f5fc12c8d662f1a09de48388837068ecf8b678596b2d1631447c3",
+      "to": "8caa982dc472b5e31f40ee91b0a58567d473bb96c4a6ab4a949d7a03d68922c5"
+    },
+    "skills/database/mysql-query-optimization/SKILL.md": {
+      "from": "cbc5ff6222c041d0dabbe686bb344097a4ca052efbc593f7666305b69e04704e",
+      "to": "af7b8a1c2a049ddae5ddb857a517129cb182fca56ff206a83519b60ad086e734"
+    },
+    "skills/database/mysql-schema-design/SKILL.md": {
+      "from": "5966e8bab7043e32d93448988c3fd9725bec3ba3c70907007c8aaa375607dd63",
+      "to": "f572e9003068d72d897071e873e67b1bddefdf431f422dfff5e9beb1bb1d99fb"
+    },
+    "skills/database/redis-engineering/SKILL.md": {
+      "from": "d7bb91107ad0b38f1bb509504c97f126f4344db3ed559f3a88ee340aaead2340",
+      "to": "54efdcd73bad801d1b487284757ca26c7580124bf719d181d1d554d68bdba447"
+    },
+    "skills/database/redis-streams-engineering/SKILL.md": {
+      "from": "ca1857a39a3445b0397e4393da2938f535604f71d502937f528f52964e314bd5",
+      "to": "32276c9944aff96279d0a4252065a5a90a612f00702e6a6c220110872e05d05a"
+    },
+    "skills/devops/ci-cd-github-actions/SKILL.md": {
+      "from": "f6605dc97769c44afd1b787b4ed3a12c73d9d9e4ae5c4759a0d1ac1ac365b0de",
+      "to": "753571f01bd0c583e98666e2791163abcd5cc6749fb79433b5b3f1eb4e21c58b"
+    },
+    "skills/devops/devops-docker/SKILL.md": {
+      "from": "636fedc54b47d1e266473d7a8f92be7bde61c7de7d2f3a05541a8c861d8f35ea",
+      "to": "b41924b6c103d846f5e143b7099f03c47846aec1f7c01a3b63308682f7b5e7d3"
+    },
+    "skills/devops/kubernetes-operations/SKILL.md": {
+      "from": "063dea92789118b2e0429e018e127b3323f76317df4c6a37afe0decb22fdfc6b",
+      "to": "3fe91223a0d792a42bda2862a66f2d2abcdf8ba1fa14a5e34b311d36a338c7c3"
+    },
+    "skills/devops/observability-opentelemetry/SKILL.md": {
+      "from": "eda409fe7fa55a3272bf8c3192cc98a3b101993e983ed0f1c7559db28da7368f",
+      "to": "a52977dcd28f4c478843221d546ccacddea3ce21bc806b4e170f0448d611200b"
+    },
+    "skills/devops/production-readiness/SKILL.md": {
+      "from": "540b344297a77736cfc4ebebbca9bf11e87a19695aaab3bf2d0f0083cd0f2f80",
+      "to": "5195520200568f94645da4c892c01f14bf41a45c6843448c93fe4310e4b8b5b3"
+    },
+    "skills/frontend/css-engineering/SKILL.md": {
+      "from": "6285f656ea5075762a214a77b9dc83fc2c96d8d02a06967ce3f8aa8c6211b5ec",
+      "to": "019de96251d1aee195e4af9ea031edb70f956d53419c30385c3d3bb0ba66ab10"
+    },
+    "skills/frontend/design-system-engineering/SKILL.md": {
+      "from": "8b4361a294b005437e21e2264a4bcb6e11dbff7e70777916d3044df7c96c5396",
+      "to": "9dbcc9eed8b1e7234ce178efe2aac5dee55d8fe39cc2b782bd2d4af6667a27d7"
+    },
+    "skills/frontend/enterprise-data-tables/SKILL.md": {
+      "from": "d039f0203b6958cca8d7f64c05bf45f32273c1d59c06a8d0fc795f0e96f51ba9",
+      "to": "e2541666378a16b69c6fe4f99b8c4981d198fce705973a78dabe08a33128b0b5"
+    },
+    "skills/frontend/frontend-api-integration/SKILL.md": {
+      "from": "2413ea230d4c0bd691eaf6e24f1961284341f2a4a6cdc400facfd54f6f9b21d4",
+      "to": "1be82cbc6367a1a68b97460337dbc1a7f4293f1ec115fdfe1184523acf3a67cf"
+    },
+    "skills/frontend/frontend-architecture/SKILL.md": {
+      "from": "e2946f0c365513598aaa05cf739e177a0b906af637834e48b2807f125dd152b5",
+      "to": "c60a9daf2e7efb9949c4f121e5c86680fd173eca6606a8c0119bb74f125d0f10"
+    },
+    "skills/frontend/frontend-authentication/SKILL.md": {
+      "from": "ee2c6bd1c68a6fabfb9e8559ea11f65f5d864cc5612a08c0edb84766a8cfcf5f",
+      "to": "522c009daffe8ccebee55f4243b79e6ffa9897f2d170a8edb756d808a201e9c8"
+    },
+    "skills/frontend/frontend-build-tooling/SKILL.md": {
+      "from": "f97a6e8648b0f4dd04c1884e9bd472769e75d955af22d2fc23aec5add9b80b59",
+      "to": "190d5a8a9a61f450d1163ae15c9f17efa0f1ab263b34d971e3db5442dd3b2037"
+    },
+    "skills/frontend/frontend-data-fetching/SKILL.md": {
+      "from": "cc68dd5797f2960d846ede6b0ba882499d6f0a0a16c5f95815827438c8f1a8d8",
+      "to": "1ccb75b0b24c084521f3e3c41dfc60b7869f5fcf111565b9e941d213851299b9"
+    },
+    "skills/frontend/frontend-design/SKILL.md": {
+      "from": "6c65abab478f31d752f53e21ceebfc87913ef6397c1bde89f7c7ed1e11ac78eb",
+      "to": "734fd8481bcdd2f11d8a2b93904eb03f205fee88edf01d735f4df70ece7511ac"
+    },
+    "skills/frontend/frontend-file-handling/SKILL.md": {
+      "from": "e23176ec19e50a9c9fafb4e2dc1e0f3b85ce2aefadcf5371964461e27639304f",
+      "to": "1107f18c4e85d0f5656a489797ec9c03c898c3405033fafbde5df65738e6d09a"
+    },
+    "skills/frontend/frontend-forms/SKILL.md": {
+      "from": "819f9b41b8d3d51f2058988e3316efc1f62844abfd7abc5225d2ee3c98f98ba7",
+      "to": "92c3fc85902c884f77d723db490c2c1fa4c650658f7bc70c61112deb96c2045a"
+    },
+    "skills/frontend/frontend-internationalization/SKILL.md": {
+      "from": "c388949046c0349a7330367a86ce737e567aef11ce57111f1b5235562ee6a940",
+      "to": "8600a702bf3372e1d9c326f3960162e82a5a2cf438a707b4aea0ef1372dac06b"
+    },
+    "skills/frontend/frontend-performance/SKILL.md": {
+      "from": "17f15253fbe1b92f3326d334f70c79352a2844ab046e9032eb8e96d2a5dfdc1e",
+      "to": "1a97c8beb814b62b9d970c70f06794320cada88b5b31dc364b7c3a431b3ed5e3"
+    },
+    "skills/frontend/frontend-realtime/SKILL.md": {
+      "from": "1d1665291b4547b2c8f2f2c7a5ff604c2e8f58956a95647581ab961810a7d061",
+      "to": "dec01735223aee56fbd1c602f56bbd34fbe35701ba5a3e5d0552544dc8d13135"
+    },
+    "skills/frontend/frontend-rendering/SKILL.md": {
+      "from": "517ec9bee43be797ed423cc8d6c4884d0572bdb0a39c4727b276fbb27220e0b7",
+      "to": "86c3f14ef4d46b1227d264994e89996fc8eab20ae22602f63d1800c30f916a7f"
+    },
+    "skills/frontend/frontend-security/SKILL.md": {
+      "from": "7f74e0fbe4058fc4c6e24134c0be1878baabf5ad32f10bd79dd1224370ac7b27",
+      "to": "54dab5c80f9ffea3407cc6e0372245334fdca3a809e6114f9c68f41807179041"
+    },
+    "skills/frontend/frontend-seo/SKILL.md": {
+      "from": "ff3a1bc05e10ff918254ea00c59ac582c477aa5c5c392c5680ec1ab0dc32e570",
+      "to": "dc404270b9ae803deb527f9b7bd9b5792f167bcc9c9a4e19a15a1913d5fe6961"
+    },
+    "skills/frontend/frontend-state-management/SKILL.md": {
+      "from": "962aa3d5db3643702a90c1b3fcc762c6467b0882e032c45465456f77ecd2b4a1",
+      "to": "e2543ceab17f2722e4f5fbed77928f5c7ed9b5288002bbc10be18f0ba5a8322a"
+    },
+    "skills/frontend/html-engineering/SKILL.md": {
+      "from": "d3d2218c9a43478f97a442b1cc225232a1c430ae6034c88323880ffa63acf1c1",
+      "to": "e394869e0841c74ba4f0f98cc95291d9a24fbd387edd83150b4a9c36ed64a1aa"
+    },
+    "skills/frontend/javascript-engineering/SKILL.md": {
+      "from": "df854e970ceadb71416dca12605008eb0268d7aaf6e44e0e271483adb3d1e2a5",
+      "to": "033c0c20f9b1815fd92885fc554cd42928cc24b77e4c8795ef648cb53e754d87"
+    },
+    "skills/frontend/nextjs-engineering/SKILL.md": {
+      "from": "38d888454eb13dd6141b1bc29247f05bd834cd3e6f80395f71b93396e1b268e0",
+      "to": "a2deed852c9526a1f93d7288520c747f83def10689cd0097d21f90f7761057a4"
+    },
+    "skills/frontend/react-engineering/SKILL.md": {
+      "from": "ea97adff779c649f1942363619cb7344e2599d9b44b2222b1298c1bd81a5c6d7",
+      "to": "8820a8c26d5aa7071091116e29eb5e1a7e19e8ed57ecaf578512a61ced9b0e54"
+    },
+    "skills/frontend/react-hooks/SKILL.md": {
+      "from": "61845edb0e92a2abd68ce17267e80c227bdbadcf1aec5316c1f2ce97fb51b97a",
+      "to": "92e3ad95d7cd49eb14891145aa0f80b69646d08ea2a73105742640d4211c5fc3"
+    },
+    "skills/frontend/tailwindcss-engineering/SKILL.md": {
+      "from": "991e026f62232a036fd59f5ade114604b652fdee21299a1d6a4daad6f5a1f9c9",
+      "to": "3721adb8ac756ee60e4752a132eaabda7e5cc5ca8713685d72460280648666d3"
+    },
+    "skills/frontend/typescript-engineering/SKILL.md": {
+      "from": "cad3f65ed85930e762d4ea8083ca06f1306185f51524d75db6a6339861f26734",
+      "to": "16f3ef58b5f9258aa7da37337843537472103d916ca0668c92913bc3faedc970"
+    },
+    "skills/frontend/web-accessibility/SKILL.md": {
+      "from": "c8eaa074755707b79abe2c314b47ca0418033860f1b7814bbb64937aafe7c260",
+      "to": "25fc080b16aa4e8a34fbb0b6365c636f68e089f3acc56ad3a6b1798b500e54e8"
+    },
+    "skills/qa/acceptance-testing/SKILL.md": {
+      "from": "d0a76cc413f641b2bf339804838a60674fbd6362279cef5907e573679eac215d",
+      "to": "738f3a0c530b7c36579a47c929d3413b9e181cf4d17ee347fdc2a5ad467246bd"
+    },
+    "skills/qa/accessibility-testing/SKILL.md": {
+      "from": "a4a93e5441ef3e2f385bb1f9e5b6b253f3e3d44252353d43f452141c03d359dc",
+      "to": "afa286c5c1d1979df1c8b65144eb7dd5c62bcc62f15ac8907b11cb8b56b942c9"
+    },
+    "skills/qa/ai-assisted-testing/SKILL.md": {
+      "from": "58e34297de9014202e9ff58c83bea8a80e23822d242363da0e3ee4d03883c0a3",
+      "to": "1d9b50855a79fafec62b9e751cf0840eadb98b31881315dcea682df493b2bcfe"
+    },
+    "skills/qa/api-functional-testing/SKILL.md": {
+      "from": "4aa2309a42b7769e44933bdfbc9c76c8377f242d97150b534920954d2bee7907",
+      "to": "2e171c5102caa51f067f9d5a046db47c850424a3506d585010418445a24a4977"
+    },
+    "skills/qa/ci-test-quality-gates/SKILL.md": {
+      "from": "c5fbc14d658831564e745f395ee72396cff26b3bdf6ac6df5eac80bbc2f1dd44",
+      "to": "8e0ae2f585913e0e85e5f7957e2f13872aa391f9c57018749307219cc5ff9c2a"
+    },
+    "skills/qa/contract-testing/SKILL.md": {
+      "from": "68a308c8bee803812c6678cd617dce9ebfa4fc19c42fc6dcf7c827e67688e063",
+      "to": "f9d271c70c29530895503b32a138221287adf78c04916778b6f71fa721c70bf2"
+    },
+    "skills/qa/cross-browser-testing/SKILL.md": {
+      "from": "0a8a2db71564cf2341be8fd851d11a5a32dfe620caac99eb75e74cfe2d220e72",
+      "to": "5f4596f6cf7eaa93416fa8ce9407ca5e2db99c9f452a8f8dc802650a746aff5f"
+    },
+    "skills/qa/cypress-testing/SKILL.md": {
+      "from": "1ebca8d69fb0a4fdb660950131eb4c7d74be9683c31119adcec585f9bf6f7c6e",
+      "to": "51cf063fbeb3f47659a7c47f218fd17fd0bc2475020fce500ccc10f9a4bf7470"
+    },
+    "skills/qa/database-integrity-testing/SKILL.md": {
+      "from": "e59be624623629c3a9c583d8720e1989be9b6e430fd0d088118678c9ddd9bd5c",
+      "to": "1d18929848ee491e92bc04f5da9b8facc442c78e94b91213918c5d0ebca12344"
+    },
+    "skills/qa/defect-triage/SKILL.md": {
+      "from": "308e3aa3387d03189fbf7f3117ba3ddd387f31deb8174eabb94c218e368f4f8e",
+      "to": "7c58a8e06be76e29af715039eb922b44ea26cad7681326db305221e987541296"
+    },
+    "skills/qa/end-to-end-testing/SKILL.md": {
+      "from": "f4993cef454caf44c5e2ddb131e30b8f6be4d7b646b10fe371233af2a9ff9c30",
+      "to": "991c47c26efba885841f1c15c4c114935dad4a8df8e6947c170f87efbef70c4e"
+    },
+    "skills/qa/exploratory-testing/SKILL.md": {
+      "from": "07cee8ddf508d255df36f8056581c498e8ec09073eaa0dd8f0d55724f5af20cd",
+      "to": "c8d03262fedbe079c14cc48cf5c7f28c16f8edbcf3211d264dc5402a1abfdd06"
+    },
+    "skills/qa/frontend-component-testing/SKILL.md": {
+      "from": "9b62f4389356630d6a759201dbb4c1c3cf8597f69e67f2d52eb1710bcccaf21f",
+      "to": "62a62df4bf1c4ff6168d31f942c95b6127075d3386181dcf5f17cea87fda2f4a"
+    },
+    "skills/qa/mutation-testing/SKILL.md": {
+      "from": "2e2d3576d8266349afc7bbbfa11effbab18511c299ae4f3a7fec93562b265c03",
+      "to": "ed169bbbfaf86361573cad8f3ae1bcb1b4d277cec1e7d468ec6e8e7f4ecd8e30"
+    },
+    "skills/qa/performance-load-testing/SKILL.md": {
+      "from": "29a51d9b6b99708345e495d6150c03a73bb67b70a575f438be9b40ead1033893",
+      "to": "c607f0df42dacd4b4cc4f2d8117d5e513e15d5d860f89860d8ecbde6425ce489"
+    },
+    "skills/qa/playwright-testing/SKILL.md": {
+      "from": "f54048b132908c104ed8acc0a94927fa1227c32515942c838a3d625b03cc6970",
+      "to": "47e5a9ce63cf32bb84de93accf6845edf2d6fc8e2a68bc8ad5cf2ef252a85aa8"
+    },
+    "skills/qa/property-based-testing/SKILL.md": {
+      "from": "15f4efd71c0bbbd7f15f35d4e2dfa6f40435cafea3cf3c4edb30ef2ebed0c186",
+      "to": "c4c20c09d8b17bebec9013f1b59acc68716cb1866735fe4234f05eb74bb6384c"
+    },
+    "skills/qa/qa-test-strategy/SKILL.md": {
+      "from": "0304c58d89331b393498a0cc96e42d407b7ff7adb01bb3a035ec5077b3e2805f",
+      "to": "d554f8bbd88aa6c5778f59e473983f5a47be18bd1d59c9955d7f421ab964eab3"
+    },
+    "skills/qa/regression-testing/SKILL.md": {
+      "from": "1c6309cd2e2d71cf48768fa76f86cdae939bdddd8c01b6c69c0c31bc14cbb810",
+      "to": "7ee43831a4691809c486b0f15397f5fd40be7749b3841fcb97069f28e8f01197"
+    },
+    "skills/qa/saas-tenant-isolation-testing/SKILL.md": {
+      "from": "209b8242fb85f4b522ea19fa64ff9a3e590560ad36efc81e7c2b9e630eba1d50",
+      "to": "f9c44f4048e6077460751e0d31d2bede069c304b3117f3dd311246782ce8089e"
+    },
+    "skills/qa/security-regression-testing/SKILL.md": {
+      "from": "4d432b455876eb8ce389e0b1ad18d0878ea2754efb55352fbebd633c625d8ce2",
+      "to": "d0febdcfd2f73da00c96caae86cda962224e043fe28b2d68ebc3d7eb8b378c25"
+    },
+    "skills/qa/service-virtualization/SKILL.md": {
+      "from": "9ab2a78da71fb70e44e935e0626d6e8537749b76d38d74d895baed968aeecc4e",
+      "to": "17386f9d13e663050d8a70586ad3c21ee7d3179d040bce4527d66cbee2ea80f2"
+    },
+    "skills/qa/tdd/SKILL.md": {
+      "from": "68e3b9f9db427c64406831519938e569c88e52e8b13f1ed5912ea6581415c867",
+      "to": "3552ca3e186a01a930e175cd9a98041a5a4115d590b992735c9181c89888790f"
+    },
+    "skills/qa/test-automation-architecture/SKILL.md": {
+      "from": "047169bc1d54e7737d8c3e2d8c74c023716fef32c623685b828b2ffdde2d8c0f",
+      "to": "e7e9416087fc4dc1195d23fe57dbc7e1295607748dcd7dbbdeceffe08e62d064"
+    },
+    "skills/qa/test-case-design/SKILL.md": {
+      "from": "f012faefc7dee751965b3fc5cf48537d52004c3030fc2f62162b9c37c293578e",
+      "to": "f281d8cfc81f698d50817365ad754ec75307d64bda9d1fe7712a745edddcef54"
+    },
+    "skills/qa/test-data-management/SKILL.md": {
+      "from": "7dc8ad49c0e2e5d4ad1aa091827136ce6894bd2323e6f7cd8a43b12025eddc6f",
+      "to": "7e2bbf6d7499f4043fac0efe2d89669050c0c919d0302e6026577f869c27452d"
+    },
+    "skills/qa/test-environment-management/SKILL.md": {
+      "from": "6943b524b8f598e25ecbd87901292c82532a1233e4dd7309ba42350b9389378b",
+      "to": "cc141938a49ded4a05e4977d1e9fcecce8cc869a81fc5ce0e2addad1c2d20b71"
+    },
+    "skills/qa/test-suite-reliability/SKILL.md": {
+      "from": "6e61437aa4a2721959dbd7437b925f179650796c3a376b908ce5464048af5987",
+      "to": "cff8a886d02442721f3c7a305c250092bf8d3a9b0fa945e7a95185b12ca164d6"
+    },
+    "skills/qa/testing-testcontainers/SKILL.md": {
+      "from": "a73dd6119457994ff33316ba887d3afbec2961b3078ee48822a2e2fd54a0223d",
+      "to": "6e1acc03df5db21e4b558f87e17ad34f57df1df9ac9abfcac76302f11bafc10d"
+    },
+    "skills/qa/visual-regression-testing/SKILL.md": {
+      "from": "f1ce9a7cf6d5acb450899b59d383e644bcf0e2042108b45c19ecee17d377ad10",
+      "to": "121784b89ef6da068fe08061bae31904492f04671095f1f6a64c3f432e35d06a"
+    },
+    "skills/security/api-security-review/SKILL.md": {
+      "from": "65060e48d09ca4815d82edb802b1c167c9f6f7f33a11d338207e4e80e6e50f9d",
+      "to": "0da287b8137620c6d43cf99741457c66fbba836f130948fa1a59032f08934335"
+    },
+    "skills/security/application-security/SKILL.md": {
+      "from": "32fa3291e9536c26f5037a5c9bec44a829220114bf3aeb786c89a773a135f04f",
+      "to": "1b755f185ad200dee32678ef7b9578c25ce18d1ef03b43af4078829ad2309174"
+    },
+    "skills/security/authentication-sso/SKILL.md": {
+      "from": "2d78cd75e1228b2ddad597a61ec14a4dac80b3e91e87ce2024496104758e889a",
+      "to": "701405b522f9464876f1f4f9f49cd74a93924873935d340e3ebc24663f3f5cdc"
+    },
+    "skills/security/file-storage-security/SKILL.md": {
+      "from": "670d315097316a9fd88f5ed8e3a9444e6b832a814dc8498613fece7be3b057c0",
+      "to": "ff68afb7670f953f277be608cf0bb2baf611c0d69456ebc327b84c7ea869ac49"
+    },
+    "skills/security/keycloak-engineering/SKILL.md": {
+      "from": "682372b29427c0f5f49456af5c214cef721904667e0ab423a60d648360270cc0",
+      "to": "8f9f433999eac3ecdd47ba1639c7ad0f5bef9b8f39699d452174a730f2b5a427"
+    },
+    "skills/security/spring-security-engineering/SKILL.md": {
+      "from": "084802436be60ef40519a635be258fdedb42a494601145904021245e9524dedb",
+      "to": "3ab1f966bd03379ace16fe7d172cdd0838439cfdbf7cc5225a030e186dd418da"
+    },
+    "skills/shared/code-review/SKILL.md": {
+      "from": "303f4c8aff9c2831d9da401066a1e1901fdd4c935c9762ae78ec61d0363fadcf",
+      "to": "34b9492a16d7ff4ef049cc8808c868f4ea03dd46573744652b3a8a6e757d3e09"
+    },
+    "skills/shared/debugging-root-cause/SKILL.md": {
+      "from": "8590db729cc9151c8211d095969ad7055db9a8ce6e4cae6c818549220ad0f5ec",
+      "to": "b5c913478c93aeccc32112479b9bef827118fa72a72d2e0c5e9b7f9f2d65069b"
+    },
+    "skills/shared/docs-source-verification/SKILL.md": {
+      "from": "262e6f791c888299c45966a3543df1a55d0e4996881ba46a01f2caf916304b85",
+      "to": "7480abafa4fc4428cab98b144f8035d6ba2f830c5b0f1b483fa439771e77aac1"
+    },
+    "skills/vibe-coding/git-version-control/SKILL.md": {
+      "from": "0099826a5a4bd28b023e01340eac13c10decc783228fe1c5aea509034b9ca943",
+      "to": "4c1a2190ae1be0a01df90ea3fe20d1799bbec4e911a4c75daed4880c3c5649db"
+    },
+    "skills/vibe-coding/spec-driven-planning/SKILL.md": {
+      "from": "661b909f1e54414090edd48fa9c2e76e0550e10f6eb0bb9117c076ed5e3b8b41",
+      "to": "35bbb76fdad3a8da9f0a716c2963e5cc289e40aa36c40689a258c0235e1718e5"
+    },
+    "skills/vibe-coding/task-breakdown/SKILL.md": {
+      "from": "4a91344162ccb45fd6897f24273c85631f3c37f184b077cb376e29a029dfc44e",
+      "to": "45b48adbfab4cd0a7dc5b04e15a9af1387eb06dd36d22ed223eb8541c71b5600"
+    },
+    "test/context.test.js": {
+      "from": "508d4917abde97069a3e2e0d3be522233bce4e4de4900f2090ddf7593dc40761",
+      "to": "896cb12734bafe8139151388cf569f44b820db38f0826e88cfec722c458340dd"
     },
     "test/execution.test.js": {
       "from": "a0e1a39f5ef7a650d95dc3b8d4903192294bfef7485a771652ffb0455d53246a",
-      "to": "e399f96b76e62fa9142c7a8242ad6c86ac3845eb5791cc18321bc9bb39bf6d10"
+      "to": "b6aa9c9406045b244694e47038424f3d13ec4e981ce7477cf941dc3686cb247b"
     },
     "test/governance.test.js": {
       "from": "c4c72d0093dad0ce72dadb20706a95bcd7ed0875bd2518265785a46fca96611a",
-      "to": "983af48cd2ebf42f591c2b7f73083c16a2dfd0da825a06d7d6bdb29c8b58e209"
+      "to": "81e3191906ed2796c9d9e79ea3e141d10a497f356da0f4414ee92a255609a6f5"
     },
     "test/pilot.test.js": {
       "from": "095161567a1ec1cb7a0e7cb8bda78906be79f9210dc110c34b716e401f9789d2",
-      "to": "2ffd564cce43dce9cc31e180add8fd270d91756f52738078101eadce399c09cb"
+      "to": "b21f3b42fd5234fbc725fc384e074e3d139d8d7534875ab7f7748e3acdce9b3e"
     },
     "test/release.test.js": {
       "from": "3906ff8f1718dfc159a76cf9c09735e99ff2572c9f4abbd56814acd883e153ea",
-      "to": "c22ce3f7bfe7d685240b140fc64550712b56c53d4961eee9526660ad76f84c4e"
+      "to": "b68295a8f324159ae3e90806d44f89d118221eecfaa6a0fa3c8d98e5f4d49f98"
     },
     "test/sandbox.test.js": {
       "from": "1fc07b8199405da31932c81d7197af7da97661cfd135859369dbf2cdb5e95a8b",
-      "to": "3df0c2ef85c7b6c8624342794bb038edd43151fd4209925e8ea1318bed54d79d"
+      "to": "3cf1e2d9558fddad8b1291f399a8cd963f0e2dd7640ff242f9faab746912d504"
     }
   }
 }

@@ -8,15 +8,15 @@ test('optimization migration maps exactly 108 skills without weakening unrelated
  assert.equal(record.baseCommit,'c014291caf193fd1b6cfbf90236d8592e3127744');
  assert.equal(skills.length,284);assert.equal(Object.keys(record.skillHashes).length,108);
  for(const [n,r] of Object.entries(record.skillHashes)){
-  assert.notEqual(r.from,r.to);assert.equal(skills.find(s=>s.name===n).sha256,r.to);
-  assert.equal(expectedSkillHash(n,r.from),r.to);assert.equal(expectedSkillHash(n,'0'.repeat(64)),'0'.repeat(64));
+  assert.notEqual(r.from,r.to);assert.equal(skills.find(s=>s.name===n).sha256,expectedSkillHash(n,r.to));
+  assert.equal(expectedSkillHash(n,r.from),expectedSkillHash(n,r.to));assert.equal(expectedSkillHash(n,'0'.repeat(64)),'0'.repeat(64));
  }
  for(const [p,r] of Object.entries(record.files)){
   assert.notEqual(r.from,r.to);assert.equal(sha(fs.readFileSync(path.join(root,p))),expectedFileHash(p,r.to),p);
   assert.equal(expectedFileHash(p,r.from),expectedFileHash(p,r.to));assert.equal(expectedFileHash(p,'0'.repeat(64)),'0'.repeat(64));
  }
- assert.equal(sum(context.skills,'document').estimatedTokens,123324);
- assert.equal(sum(context.skills,'metadata').estimatedTokens,13887);
+ assert.equal(sum(context.skills,'document').estimatedTokens,117289);
+ assert.equal(sum(context.skills,'metadata').estimatedTokens,7843);
 });
 test('exact exclusion deprioritization remains advisory and does not hide explicit selections',()=>{
  const prompt='The task is standalone SQL performance tuning';

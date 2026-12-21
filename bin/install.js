@@ -13,7 +13,7 @@ const {diagnose,format}=require('./doctor');
 const {selectProfile,listProfiles}=require('./profiles');
 const PACK_MEMBERS = require('../packs/packs.json');
 const PACKS = Object.keys(PACK_MEMBERS);
-const HELP = `Cosmic Skills installer\n\nUsage: node bin/install.js [options]\n\n  --tool <list>    all (legacy four), all-supported (six), or comma-separated agent IDs\n  --profile <id>   opt-in existing-pack workspace profile (additive only)\n  --list-profiles  list workspace profiles\n  --pack <list>    comma-separated skill packs\n  --skill <list>   comma-separated skill names\n  --global         install into the user's home directory\n  --dir <path>     project directory (default: current directory)\n  --dry-run        preview without writing\n  --check-updates  preview changes to installed skills only\n  --update         refresh unchanged installed skills only\n  --force          replace skills that are not owned or were edited\n  --uninstall      remove unchanged skills installed by this tool\n  --recover        recover an interrupted transaction (stop other installers first)\n  --list-tools     list supported agents\n  --doctor         read-only diagnostics (all six by default)\n  --json           JSON output for --doctor or --list-tools\n  --confirm-shared-removal  permit removal from a directory used by multiple agents\n  --list           list skills by pack\n  --version        show package version\n  --help           show this help`;
+const HELP = `Cosmic Skills installer\n\nUsage: node bin/install.js [options]\n\n  --tool <list>    all (legacy four), all-supported (six), or comma-separated agent IDs\n  --auto           detect workspace stack and install only matching skills (recommended)\n  --recommend      read-only workspace stack detection and token footprint preview\n  --mcp            start zero-bloat stdio MCP on-demand skill router\n  --print-mcp-config  print MCP client configuration for zero-bloat on-demand routing\n  --profile <id>   opt-in existing-pack workspace profile (additive only)\n  --list-profiles  list workspace profiles\n  --pack <list>    comma-separated skill packs\n  --skill <list>   comma-separated skill names\n  --global         install into the user's home directory\n  --dir <path>     project directory (default: current directory)\n  --dry-run        preview without writing\n  --check-updates  preview changes to installed skills only\n  --update         refresh unchanged installed skills only\n  --force          replace skills that are not owned or were edited\n  --uninstall      remove unchanged skills installed by this tool\n  --recover        recover an interrupted transaction (stop other installers first)\n  --list-tools     list supported agents\n  --doctor         read-only diagnostics (all six by default)\n  --json           JSON output for --doctor, --recommend, --print-mcp-config, --list-tools or --list-profiles\n  --confirm-shared-removal  permit removal from a directory used by multiple agents\n  --list           list skills by pack\n  --version        show package version\n  --help           show this help`;
 function fail(message) { console.error(`Error: ${message}`); process.exit(1); }
 function pick(value, allowed, label) {
   const items=[...new Set(value.split(',').map(x=>x.trim()).filter(Boolean))];
@@ -24,14 +24,43 @@ function pick(value, allowed, label) {
 }
 function main() {
   let opts;
-  try { opts=parseArgs({options:{tool:{type:'string'},pack:{type:'string'},profile:{type:'string'},'list-profiles':{type:'boolean'},skill:{type:'string'},dir:{type:'string'},global:{type:'boolean'},'dry-run':{type:'boolean'},update:{type:'boolean'},'check-updates':{type:'boolean'},force:{type:'boolean'},uninstall:{type:'boolean'},recover:{type:'boolean'},list:{type:'boolean'},'list-tools':{type:'boolean'},doctor:{type:'boolean'},json:{type:'boolean'},'confirm-shared-removal':{type:'boolean'},version:{type:'boolean'},help:{type:'boolean'}}}).values; }
+  try { opts=parseArgs({options:{tool:{type:'string'},auto:{type:'boolean'},recommend:{type:'boolean'},mcp:{type:'boolean'},'print-mcp-config':{type:'boolean'},pack:{type:'string'},profile:{type:'string'},'list-profiles':{type:'boolean'},skill:{type:'string'},dir:{type:'string'},global:{type:'boolean'},'dry-run':{type:'boolean'},update:{type:'boolean'},'check-updates':{type:'boolean'},force:{type:'boolean'},uninstall:{type:'boolean'},recover:{type:'boolean'},list:{type:'boolean'},'list-tools':{type:'boolean'},doctor:{type:'boolean'},json:{type:'boolean'},'confirm-shared-removal':{type:'boolean'},version:{type:'boolean'},help:{type:'boolean'}}}).values; }
   catch(e) { fail(`${e.message}\n\n${HELP}`); }
   if (opts.version) { if(Object.keys(opts).length!==1)fail('--version does not take other options'); console.log(require('../package.json').version); return; }
   const updating = opts.update || opts['check-updates'];
   if (updating && (opts.force || opts.uninstall)) fail('updates cannot use --force or --uninstall');
   if (opts['check-updates']) opts['dry-run'] = true;
   if (opts.help) { console.log(HELP); return; }
-  if (opts.json && !opts.doctor && !opts['list-tools'] && !opts['list-profiles']) fail('--json requires --doctor, --list-tools or --list-profiles');
+  if (opts.mcp) {
+    if (Object.keys(opts).some(k => !['mcp', 'dir'].includes(k))) fail('--mcp only accepts optional --dir');
+    const dir = path.resolve(opts.dir || '.');
+    require('../mcp/server').startStdioServer({ workspaceDir: dir });
+    return;
+  }
+  if (opts.json && !opts.doctor && !opts['list-tools'] && !opts['list-profiles'] && !opts.recommend && !opts['print-mcp-config']) fail('--json requires --doctor, --recommend, --print-mcp-config, --list-tools or --list-profiles');
+  if (opts['print-mcp-config']) {
+    if (Object.keys(opts).some(k => !['print-mcp-config', 'dir', 'json'].includes(k))) fail('--print-mcp-config only accepts optional --dir and --json');
+    let dir;
+    if (opts.dir) {
+      const req = path.resolve(opts.dir);
+      if (!stat(req)?.isDirectory()) fail(`target directory must be a real directory: ${req}`);
+      dir = fs.realpathSync(req);
+    }
+    console.log(JSON.stringify(require('../mcp/server').mcpConfig(dir), null, 2));
+    return;
+  }
+  if (opts.recommend) {
+    if (Object.keys(opts).some(k => !['recommend', 'dir', 'json'].includes(k))) fail('--recommend only accepts optional --dir and --json');
+    const req = path.resolve(opts.dir || '.');
+    const { detectWorkspace, formatRecommendation } = require('./detect');
+    const rec = detectWorkspace(req);
+    const { skills: _skills, ...summary } = rec;
+    console.log(opts.json ? JSON.stringify(summary, null, 2) : formatRecommendation(rec));
+    return;
+  }
+  if (opts.auto && (opts.profile !== undefined || opts.pack || opts.skill || opts.global || opts.uninstall || opts.recover || opts.list || opts['list-tools'] || opts['list-profiles'] || opts.doctor)) {
+    fail('--auto is incompatible with --profile, --pack, --skill, --global, --uninstall, --recover, --doctor or list commands');
+  }
   if(opts.profile!==undefined && (opts.uninstall||opts.recover||opts.pack||opts.list||opts['list-tools']||opts['list-profiles'])) fail('--profile is additive; incompatible with --pack, --uninstall, --recover or list commands');
   if(opts['list-profiles']) {
     if(Object.keys(opts).some(k=>!['list-profiles','json'].includes(k))) fail('--list-profiles does not take filters or actions');
@@ -49,13 +78,15 @@ function main() {
   if (opts.list) { if (Object.keys(opts).some(k => k !== 'list')) fail('--list does not take filters or actions'); for (const p of PACKS) { console.log(`\n${p}`); for (const s of CATALOG.filter(x=>PACK_MEMBERS[p].includes(x.name))) console.log(`  ${s.name.padEnd(32)} ${s.description}`); } return; }
   if (opts.global && opts.dir) fail('use --global or --dir, not both');
   const selectedTools=selectTools(opts.tool || (opts.doctor?'all-supported':'all'));
-  let chosen=opts.profile!==undefined?selectProfile(opts.profile):CATALOG;
-  if (opts.pack) { const packs=pick(opts.pack,PACKS,'pack'); chosen=chosen.filter(s=>packs.some(p => PACK_MEMBERS[p].includes(s.name))); }
-  if (opts.skill) { const names=pick(opts.skill,chosen.map(s=>s.name),'skill'); chosen=chosen.filter(s=>names.includes(s.name)); }
   validateCatalog(CATALOG);
   const requestedBase=path.resolve(opts.global ? os.homedir() : opts.dir || '.');
   if (!stat(requestedBase)?.isDirectory()) fail(`target directory must be a real directory: ${requestedBase}`);
   const base=fs.realpathSync(requestedBase);
+  const autoRec=opts.auto?require('./detect').detectWorkspace(requestedBase):null;
+  if(autoRec)console.log(`Auto-detected workspace stack (${autoRec.signals.join(', ')||'starter-minimal'}): selecting ${autoRec.skillCount}/${autoRec.catalogueSize} skills (~${autoRec.estimatedMetadataTokens} tokens, ${autoRec.estimatedSavingsPercent}% metadata reduction).`);
+  let chosen=autoRec?autoRec.skills:opts.profile!==undefined?selectProfile(opts.profile):CATALOG;
+  if (opts.pack) { const packs=pick(opts.pack,PACKS,'pack'); chosen=chosen.filter(s=>packs.some(p => PACK_MEMBERS[p].includes(s.name))); }
+  if (opts.skill) { const names=pick(opts.skill,chosen.map(s=>s.name),'skill'); chosen=chosen.filter(s=>names.includes(s.name)); }
   const scope=opts.global?'global':'project';
   if(opts.doctor) {
     const report=diagnose({root:ROOT,base,scope,selected:selectedTools,catalog:CATALOG,chosen:opts.profile!==undefined||opts.pack||opts.skill?new Set(chosen.map(s=>s.name)):null});

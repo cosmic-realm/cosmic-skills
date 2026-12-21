@@ -1,6 +1,6 @@
 ---
 name: frontend-state-management
-description: Designs local, shared and URL-owned client state with React Context, reducers, Redux Toolkit or Zustand. Use when choosing state ownership, store boundaries or persistence for interactive UI state. Do not use when the source of truth is a remote query cache or authentication provider.
+description: "Use for URL-owned, reducers, Redux, Toolkit, Zustand, store, interactive. Do not use when source of truth or authentication provider."
 ---
 
 # Frontend State Management

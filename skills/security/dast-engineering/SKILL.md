@@ -1,6 +1,6 @@
 ---
 name: dast-engineering
-description: Plans and validates bounded dynamic application security testing in explicitly authorized isolated environments. Use when configuring a DAST workflow for an owned staging or local application. Do not use when reviewing static source code or conducting unrestricted penetration testing.
+description: "Use for dynamic, explicitly, authorized, workflow, owned, staging, local. Do not use when static source code or conducting unrestricted penetration."
 ---
 
 # DAST Engineering

@@ -1,6 +1,6 @@
 ---
 name: ai-governance-engineering
-description: Creates AI system risk records, model documentation and lifecycle accountability. Use when establishing oversight and evidence for an AI system lifecycle. Do not use when implementing runtime guardrails or artifact provenance checks.
+description: "Use for risk, records, documentation, accountability, establishing, oversight, evidence. Do not use when runtime guardrails or artifact provenance checks."
 ---
 
 # Ai Governance Engineering

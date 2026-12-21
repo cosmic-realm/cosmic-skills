@@ -1,6 +1,6 @@
 ---
 name: kubernetes-cluster-lifecycle
-description: Plans Kubernetes control-plane and node-pool maintenance, version upgrades and recovery with provider constraints. Use when creating or upgrading a cluster or maintaining nodes and shared add-ons. Do not use when deploying a single workload or tuning its autoscaling.
+description: "Use for control-plane, node-pool, maintenance, upgrades, upgrading, nodes, add-ons. Do not use when deploying single workload or tuning its autoscaling."
 ---
 
 # Kubernetes Cluster Lifecycle

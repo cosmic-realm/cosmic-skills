@@ -1,6 +1,6 @@
 ---
 name: frontend-rendering
-description: Chooses client rendering, server rendering, prerendering, streaming, hydration and cache boundaries. Use when deciding how pages render or diagnosing hydration and revalidation behavior. Do not use when the task primarily concerns route topology or HTTP client transport.
+description: "Use for prerendering, deciding, how, pages, render, hydration, revalidation. Do not use when task primarily concerns or HTTP client transport."
 ---
 
 # Frontend Rendering

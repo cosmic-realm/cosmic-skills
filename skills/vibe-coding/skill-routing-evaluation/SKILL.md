@@ -1,6 +1,6 @@
 ---
 name: skill-routing-evaluation
-description: Measures empirical skill activation precision recall and unnecessary loading across coding-agent fixtures. Use when testing real agent selection of skills against labeled positive and negative cases. Do not use when writing a skill package or structurally matching fixture coverage.
+description: "Use for empirical, activation, precision, recall, unnecessary, skills, positive. Do not use when skill package or structurally matching fixture."
 ---
 
 # Skill Routing Evaluation

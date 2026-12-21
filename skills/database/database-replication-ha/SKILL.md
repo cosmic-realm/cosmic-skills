@@ -1,6 +1,6 @@
 ---
 name: database-replication-ha
-description: Designs and verifies database replication topology, consistency, failover and recovery of replica health. Use when configuring primary-replica databases or diagnosing replication lag. Do not use when planning whole-system disaster recovery or database backup restores.
+description: "Use for topology, consistency, failover, health, primary-replica, databases, lag. Do not use when planning whole-system disaster or database backup restores."
 ---
 
 # Database Replication and High Availability

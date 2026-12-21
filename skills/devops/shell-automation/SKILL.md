@@ -1,6 +1,6 @@
 ---
 name: shell-automation
-description: Develops portable, input-validated, idempotent shell automation with explicit failure handling. Use when creating or reviewing Bash or POSIX operational scripts. Do not use when diagnosing a host service or authoring infrastructure modules.
+description: "Use for Develops, portable, input-validated, idempotent, Bash, POSIX, scripts. Do not use when diagnosing host service or authoring infrastructure modules."
 ---
 
 # Shell Automation

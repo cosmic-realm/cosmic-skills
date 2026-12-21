@@ -1,6 +1,6 @@
 ---
 name: llm-inference-serving
-description: Deploys and tunes self-hosted LLM inference services using workload and GPU evidence. Use when serving model weights on managed or self-hosted compute. Do not use when quantizing model weights or designing general cluster infrastructure.
+description: "Use for Deploys, GPU, weights, on, managed, self-hosted, compute. Do not use when quantizing model weights or designing cluster infrastructure."
 ---
 
 # Llm Inference Serving

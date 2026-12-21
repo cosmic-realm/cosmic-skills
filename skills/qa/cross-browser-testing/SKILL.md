@@ -1,6 +1,6 @@
 ---
 name: cross-browser-testing
-description: Plans and executes browser, viewport and device compatibility checks for real user journeys. Use when verifying behavior across supported browser engines or web device configurations. Do not use when comparing screenshot baselines or fixing one known CSS bug.
+description: "Use for executes, viewport, journeys, engines, web, device, configurations. Do not use when comparing screenshot baselines or fixing one known."
 ---
 
 # Cross-Browser Testing

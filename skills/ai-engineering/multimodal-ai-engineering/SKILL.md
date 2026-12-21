@@ -1,6 +1,6 @@
 ---
 name: multimodal-ai-engineering
-description: Builds applications that reason over text and visual inputs with modality-specific contracts. Use when adding image or document understanding to a model application. Do not use when building OCR ingestion pipelines or scoring multimodal outputs.
+description: "Use for reason, over, inputs, modality-specific, image, document, understanding. Do not use when OCR ingestion pipelines or scoring multimodal outputs."
 ---
 
 # Multimodal Ai Engineering

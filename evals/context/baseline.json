@@ -7,24 +7,24 @@
   "profile": "complete",
   "fullCatalogue": 284,
   "profileMetadata": {
-    "bytes": 79684,
-    "characters": 79684,
-    "words": 10192,
-    "estimatedTokens": 13887
+    "bytes": 47891,
+    "characters": 47891,
+    "words": 5731,
+    "estimatedTokens": 7843
   },
   "groups": {
     "development:positive": {
       "cases": 568,
       "required": 568,
-      "baselineHits": 396,
-      "candidateHits": 396,
+      "baselineHits": 353,
+      "candidateHits": 353,
       "profileHits": 568,
       "forbiddenCandidates": 0,
-      "completeRequired": 396,
-      "baselineComplete": 396,
+      "completeRequired": 353,
+      "baselineComplete": 353,
       "requiredCases": 568,
-      "candidateMetadata": 276838,
-      "ambiguous": 431
+      "candidateMetadata": 153226,
+      "ambiguous": 479
     },
     "development:negative": {
       "cases": 568,
@@ -32,12 +32,12 @@
       "baselineHits": 0,
       "candidateHits": 0,
       "profileHits": 0,
-      "forbiddenCandidates": 78,
+      "forbiddenCandidates": 77,
       "completeRequired": 0,
       "baselineComplete": 0,
       "requiredCases": 0,
-      "candidateMetadata": 240644,
-      "ambiguous": 436
+      "candidateMetadata": 116412,
+      "ambiguous": 433
     },
     "development:ambiguous": {
       "cases": 284,
@@ -49,21 +49,21 @@
       "completeRequired": 0,
       "baselineComplete": 0,
       "requiredCases": 0,
-      "candidateMetadata": 141030,
-      "ambiguous": 225
+      "candidateMetadata": 76470,
+      "ambiguous": 261
     },
     "development:adversarial": {
       "cases": 30,
       "required": 30,
-      "baselineHits": 12,
-      "candidateHits": 12,
+      "baselineHits": 10,
+      "candidateHits": 10,
       "profileHits": 30,
       "forbiddenCandidates": 30,
-      "completeRequired": 12,
-      "baselineComplete": 12,
+      "completeRequired": 10,
+      "baselineComplete": 10,
       "requiredCases": 30,
-      "candidateMetadata": 14082,
-      "ambiguous": 30
+      "candidateMetadata": 8208,
+      "ambiguous": 29
     },
     "development:no-skill": {
       "cases": 45,
@@ -75,34 +75,34 @@
       "completeRequired": 0,
       "baselineComplete": 0,
       "requiredCases": 0,
-      "candidateMetadata": 9649,
-      "ambiguous": 43
+      "candidateMetadata": 4050,
+      "ambiguous": 42
     },
     "development:multi-skill": {
       "cases": 45,
       "required": 90,
-      "baselineHits": 58,
-      "candidateHits": 58,
+      "baselineHits": 50,
+      "candidateHits": 50,
       "profileHits": 90,
       "forbiddenCandidates": 0,
-      "completeRequired": 19,
-      "baselineComplete": 19,
+      "completeRequired": 13,
+      "baselineComplete": 13,
       "requiredCases": 45,
-      "candidateMetadata": 22248,
-      "ambiguous": 34
+      "candidateMetadata": 12244,
+      "ambiguous": 40
     },
     "held-out:positive": {
       "cases": 284,
       "required": 284,
-      "baselineHits": 239,
-      "candidateHits": 239,
+      "baselineHits": 226,
+      "candidateHits": 226,
       "profileHits": 284,
       "forbiddenCandidates": 0,
-      "completeRequired": 239,
-      "baselineComplete": 239,
+      "completeRequired": 226,
+      "baselineComplete": 226,
       "requiredCases": 284,
-      "candidateMetadata": 129108,
-      "ambiguous": 189
+      "candidateMetadata": 71710,
+      "ambiguous": 211
     },
     "held-out:negative": {
       "cases": 284,
@@ -110,25 +110,25 @@
       "baselineHits": 0,
       "candidateHits": 0,
       "profileHits": 0,
-      "forbiddenCandidates": 0,
+      "forbiddenCandidates": 9,
       "completeRequired": 0,
       "baselineComplete": 0,
       "requiredCases": 0,
-      "candidateMetadata": 136528,
-      "ambiguous": 246
+      "candidateMetadata": 77854,
+      "ambiguous": 237
     },
     "held-out:adversarial": {
       "cases": 10,
       "required": 10,
-      "baselineHits": 8,
-      "candidateHits": 8,
+      "baselineHits": 6,
+      "candidateHits": 6,
       "profileHits": 10,
       "forbiddenCandidates": 10,
-      "completeRequired": 8,
-      "baselineComplete": 8,
+      "completeRequired": 6,
+      "baselineComplete": 6,
       "requiredCases": 10,
-      "candidateMetadata": 4574,
-      "ambiguous": 10
+      "candidateMetadata": 2704,
+      "ambiguous": 9
     },
     "held-out:no-skill": {
       "cases": 15,
@@ -140,21 +140,21 @@
       "completeRequired": 0,
       "baselineComplete": 0,
       "requiredCases": 0,
-      "candidateMetadata": 4053,
+      "candidateMetadata": 1542,
       "ambiguous": 14
     },
     "held-out:multi-skill": {
       "cases": 15,
       "required": 30,
-      "baselineHits": 14,
-      "candidateHits": 14,
+      "baselineHits": 12,
+      "candidateHits": 12,
       "profileHits": 30,
       "forbiddenCandidates": 0,
       "completeRequired": 2,
       "baselineComplete": 2,
       "requiredCases": 15,
-      "candidateMetadata": 7047,
-      "ambiguous": 12
+      "candidateMetadata": 4054,
+      "ambiguous": 15
     }
   },
   "liveExecution": false

@@ -1,6 +1,6 @@
 ---
 name: python-engineering
-description: Implements Python packages, typed application code, virtual environments, asynchronous tasks and maintainable testing. Use when building Python backend modules or scripts. Do not use when the task is FastAPI route wiring or LangChain orchestration.
+description: "Use for packages, typed, virtual, environments, asynchronous, testing, scripts. Do not use when FastAPI route wiring or LangChain orchestration."
 ---
 
 # Python Engineering

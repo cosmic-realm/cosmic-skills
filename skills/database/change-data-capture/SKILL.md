@@ -1,6 +1,6 @@
 ---
 name: change-data-capture
-description: Configures database log-based change capture with snapshot consistency, offsets, deletes and sink replay semantics. Use when building or diagnosing CDC connectors such as Debezium. Do not use when designing application event contracts or performing a one-time database migration.
+description: "Use for log-based, deletes, sink, CDC, connectors, such, Debezium. Do not use when event contracts or performing one-time database."
 ---
 
 # Change Data Capture

@@ -1,6 +1,6 @@
 ---
 name: frontend-seo
-description: Implements discoverability metadata, crawlable rendering, canonical URLs, indexing controls and valid structured data. Use when improving search engine visibility for public frontend pages. Do not use when the task is private dashboard rendering or general runtime optimization.
+description: "Use for discoverability, metadata, crawlable, canonical, URLs, valid, visibility. Do not use when private dashboard rendering or runtime optimization."
 ---
 
 # Frontend SEO

@@ -1,6 +1,6 @@
 ---
 name: coding-agent-instructions
-description: Authors and validates repository-scoped instructions for supported coding-agent clients. Use when creating or updating AGENTS.md CLAUDE.md or platform-specific rules. Do not use when writing durable project policy or authoring a portable SKILL.md package.
+description: "Use for repository-scoped, clients, AGENTS.md, CLAUDE.md, platform-specific, rules. Do not use when durable project policy or authoring portable SKILL.md."
 ---
 
 # Coding Agent Instructions

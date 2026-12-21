@@ -1,6 +1,6 @@
 ---
 name: distributed-nosql-modeling
-description: Designs access-pattern-specific wide-column and key-value models for Cassandra or DynamoDB with consistency and skew tradeoffs. Use when choosing keys and query layouts for a distributed NoSQL store. Do not use when designing MongoDB documents or distributed SQL transactions.
+description: "Use for access-pattern-specific, wide-column, key-value, Cassandra, DynamoDB, skew, store. Do not use when MongoDB documents or distributed SQL transactions."
 ---
 
 # Distributed NoSQL Modeling

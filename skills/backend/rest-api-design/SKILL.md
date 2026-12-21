@@ -1,6 +1,6 @@
 ---
 name: rest-api-design
-description: Designs versionable, secure, consistent REST APIs with validation, pagination, problem details, idempotency, and OpenAPI contracts. Use when adding or changing HTTP endpoints. Do not use when the task is API vulnerability assessment or contract-only documentation work.
+description: "Use for secure, APIs, pagination, idempotency, OpenAPI, HTTP, endpoints. Do not use when API vulnerability assessment or contract-only documentation."
 ---
 
 # Rest Api Design

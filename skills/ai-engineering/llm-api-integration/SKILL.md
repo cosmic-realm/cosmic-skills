@@ -1,6 +1,6 @@
 ---
 name: llm-api-integration
-description: Implements provider adapters with explicit model capabilities and normalized response handling. Use when connecting a product to a model API or changing SDKs. Do not use when choosing model tiers or configuring shared gateway quotas.
+description: "Use for adapters, capabilities, normalized, response, connecting, product, SDKs. Do not use when choosing model tiers or configuring shared gateway."
 ---
 
 # Llm Api Integration

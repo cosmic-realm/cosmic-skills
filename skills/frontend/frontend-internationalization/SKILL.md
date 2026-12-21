@@ -1,6 +1,6 @@
 ---
 name: frontend-internationalization
-description: Implements locale-aware messages, formatting, pluralization, direction and timezone behavior. Use when introducing translations or fixing multilingual and regional frontend presentation. Do not use when the primary task is backend monetary calculation or isolated CSS layout.
+description: "Use for locale-aware, messages, formatting, pluralization, translations, multilingual, presentation. Do not use when backend monetary calculation or CSS layout."
 ---
 
 # Frontend Internationalization

@@ -40,7 +40,7 @@ function baseline(base=root){
 }
 const forbiddenHooks=['preinstall','install','postinstall','prepare','prepublish','prepublishOnly','publish','postpublish','prepack','postpack','pretest','posttest'];
 const forbiddenFilePrefixes=['test/','scripts/','governance/','release/','evals/pilot/','evals/execution/','evals/sandbox/','evals/local-runs/'];
-const requiredConsumerFiles=['bin/install.js','registry/skills.json','registry/lifecycle.json','packs/packs.json','context/cli.js','evals/cli.js','evals/quality/cli.js'];
+const requiredConsumerFiles=['bin/install.js','bin/detect.js','mcp/server.js','registry/skills.json','registry/lifecycle.json','packs/packs.json','context/cli.js','evals/cli.js','evals/quality/cli.js'];
 function packagePolicy(pkg,base=root){
  assert.ok(pkg&&typeof pkg==='object'&&!Array.isArray(pkg),'invalid package metadata');
  assert.equal(pkg.name,'cosmic-skills','P5 package metadata changed');

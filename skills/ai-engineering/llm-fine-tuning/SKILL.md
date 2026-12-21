@@ -1,6 +1,6 @@
 ---
 name: llm-fine-tuning
-description: Plans and evaluates supervised or parameter-efficient model adaptation. Use when training a model or adapter with approved labeled data. Do not use when changing prompts or choosing quantized inference weights.
+description: "Use for supervised, parameter-efficient, adaptation, training, adapter, approved, labeled. Do not use when changing prompts or choosing quantized inference."
 ---
 
 # Llm Fine Tuning

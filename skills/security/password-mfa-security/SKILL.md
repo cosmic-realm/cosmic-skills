@@ -1,6 +1,6 @@
 ---
 name: password-mfa-security
-description: Designs secure local authentication, password storage, passkeys, MFA enrollment and recovery controls. Use when implementing password authentication, MFA or account recovery. Do not use when integrating an external identity provider or managing session expiry.
+description: "Use for secure, local, passkeys, enrollment, authentication, account, recovery. Do not use when integrating external identity or managing session expiry."
 ---
 
 # Password and MFA Security

@@ -1,6 +1,6 @@
 ---
 name: developer-workspace-bootstrap
-description: Establishes a reproducible development workspace from repository-pinned tools and safe setup procedures. Use when preparing an isolated local development environment to build and run code. Do not use when provisioning dedicated QA environments or operating production infrastructure.
+description: "Use for repository-pinned, tools, setup, procedures, preparing, environment, run. Do not use when provisioning QA environments or operating production infrastructure."
 ---
 
 # Developer Workspace Bootstrap

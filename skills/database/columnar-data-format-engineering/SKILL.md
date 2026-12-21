@@ -1,6 +1,6 @@
 ---
 name: columnar-data-format-engineering
-description: Chooses and tunes columnar file layout and in-memory interchange with schema and read/write benchmarks. Use when optimizing Parquet or Arrow data representation and file organization. Do not use when designing transactional lakehouse catalog/snapshot behavior.
+description: "Use for interchange, read/write, benchmarks, Parquet, Arrow, representation, organization. Do not use when transactional lakehouse catalog/snapshot behavior."
 ---
 
 # Columnar Data Format Engineering

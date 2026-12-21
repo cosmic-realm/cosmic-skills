@@ -1,6 +1,6 @@
 ---
 name: database-concurrency-control
-description: Diagnoses database-level isolation anomalies, lock waits, deadlocks and concurrent write invariants. Use when investigating database transaction contention or choosing isolation and locking mechanisms. Do not use when designing application business transaction boundaries.
+description: "Use for anomalies, waits, deadlocks, concurrent, write, contention, mechanisms. Do not use when business transaction boundaries."
 ---
 
 # Database Concurrency Control

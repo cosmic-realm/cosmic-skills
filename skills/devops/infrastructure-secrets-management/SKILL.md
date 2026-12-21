@@ -1,6 +1,6 @@
 ---
 name: infrastructure-secrets-management
-description: Designs secret storage, delivery, rotation, revocation and audit for infrastructure and deployment identities. Use when integrating a secret manager or rotating workload credentials. Do not use when implementing application authorization or managing cloud permission policies.
+description: "Use for delivery, rotation, revocation, secret, manager, rotating, credentials. Do not use when authorization or managing cloud permission."
 ---
 
 # Infrastructure Secrets Management

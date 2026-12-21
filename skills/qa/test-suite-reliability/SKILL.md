@@ -1,6 +1,6 @@
 ---
 name: test-suite-reliability
-description: Diagnoses intermittent test failures, nondeterminism, state leakage and unreliable retry behavior. Use when investigating flaky tests or stabilizing an existing suite. Do not use when selecting regression scope or repairing a confirmed product defect.
+description: "Use for intermittent, nondeterminism, leakage, unreliable, retry, flaky, stabilizing. Do not use when selecting regression scope or repairing confirmed product."
 ---
 
 # Test Suite Reliability

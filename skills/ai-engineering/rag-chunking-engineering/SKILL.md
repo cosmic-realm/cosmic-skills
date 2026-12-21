@@ -1,6 +1,6 @@
 ---
 name: rag-chunking-engineering
-description: Designs structure-aware retrieval chunks with stable provenance and measured granularity. Use when choosing segmentation for a parsed document corpus. Do not use when parsing raw documents or evaluating final answer grounding.
+description: "Use for structure-aware, chunks, stable, granularity, segmentation, parsed, corpus. Do not use when parsing raw documents or evaluating final answer."
 ---
 
 # Rag Chunking Engineering

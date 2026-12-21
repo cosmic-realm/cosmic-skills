@@ -1,6 +1,6 @@
 ---
 name: rate-limiting-quotas
-description: Designs secure API rate limits and per-tenant SaaS quotas using Redis atomic counters, token buckets, burst handling, and fair usage controls. Use for public APIs, multi-tenant backends, and paid plans. Do not use when the task is authentication flows or tenant data-isolation architecture.
+description: "Use for atomic, counters, buckets, burst, fair, backends, paid. Do not use when authentication flows or tenant data-isolation architecture."
 ---
 
 # Rate Limiting Quotas

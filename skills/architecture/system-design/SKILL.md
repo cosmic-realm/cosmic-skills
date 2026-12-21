@@ -1,6 +1,6 @@
 ---
 name: system-design
-description: Designs scalable backend systems by analysing capacity, APIs, storage, caching, queues, consistency, and failure modes. Use for system design interviews or real architecture proposals. Do not use when the task is local code edits or algorithm practice.
+description: "Use for by, analysing, caching, queues, modes, interviews, proposals. Do not use when local code edits or algorithm practice."
 ---
 
 # System Design

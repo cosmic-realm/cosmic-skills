@@ -1,6 +1,6 @@
 ---
 name: agentic-ai-security
-description: Review agent authority and data flow. Use when untrusted input can trigger privileged tools. Do not use when only validating output shape.
+description: "Use for Review, authority, untrusted, input, trigger, privileged, tools. Do not use when validating output shape."
 ---
 
 # Agentic AI Security

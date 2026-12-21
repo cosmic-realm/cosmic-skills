@@ -1,6 +1,6 @@
 ---
 name: ai-privacy-engineering
-description: Designs AI-specific data minimization, provider controls and retention propagation. Use when handling sensitive data across prompts, traces, embeddings or training. Do not use when implementing general encryption or dataset cataloging.
+description: "Use for minimization, propagation, sensitive, prompts, traces, embeddings, training. Do not use when encryption or dataset cataloging."
 ---
 
 # Ai Privacy Engineering

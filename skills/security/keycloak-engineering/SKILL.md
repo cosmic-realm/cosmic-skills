@@ -1,6 +1,6 @@
 ---
 name: keycloak-engineering
-description: Configures Keycloak realms, OIDC clients, roles, groups, service accounts and secure identity federation. Use when integrating Keycloak with SaaS applications. Do not use when designing provider-neutral OAuth or application authorization policy alone.
+description: "Use for realms, OIDC, roles, groups, accounts, federation, integrating. Do not use when provider-neutral OAuth or authorization policy."
 ---
 
 # Keycloak Engineering

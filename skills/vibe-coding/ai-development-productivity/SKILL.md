@@ -1,6 +1,6 @@
 ---
 name: ai-development-productivity
-description: Measures AI-assisted development outcomes including effort quality rework and review cost with controlled comparisons. Use when assessing whether coding assistants improve development productivity in a team. Do not use when benchmarking autonomous patch correctness or optimizing inference token usage.
+description: "Use for effort, rework, comparisons, assessing, assistants, improve, team. Do not use when benchmarking autonomous patch or optimizing inference token."
 ---
 
 # Ai Development Productivity

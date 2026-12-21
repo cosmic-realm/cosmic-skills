@@ -1,6 +1,6 @@
 ---
 name: llm-guardrails
-description: Validate model outputs before use. Use when enforcing structured output or redaction. Do not use when authorizing tool access.
+description: "Use for Validate, model, outputs, before, enforcing, output, redaction. Do not use when authorizing tool access."
 ---
 
 # LLM Guardrails

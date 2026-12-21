@@ -1,6 +1,6 @@
 ---
 name: data-contracts-schema-evolution
-description: Defines versioned dataset/event schemas, compatibility rules and producer-consumer rollout agreements. Use when changing shared data schemas or introducing pipeline data contracts. Do not use when changing physical database schema or HTTP API contracts.
+description: "Use for dataset/event, producer-consumer, rollout, agreements, shared, introducing, pipeline. Do not use when changing physical database or HTTP API contracts."
 ---
 
 # Data Contracts and Schema Evolution

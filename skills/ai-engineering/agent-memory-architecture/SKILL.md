@@ -1,6 +1,6 @@
 ---
 name: agent-memory-architecture
-description: Define scoped persistent agent memory. Use when facts must survive sessions with expiry and deletion. Do not use when trimming a single prompt.
+description: "Use for Define, persistent, facts, survive, sessions, expiry, deletion. Do not use when trimming single prompt."
 ---
 
 # Agent Memory Architecture

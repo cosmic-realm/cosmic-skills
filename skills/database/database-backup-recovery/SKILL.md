@@ -1,6 +1,6 @@
 ---
 name: database-backup-recovery
-description: Plans and verifies engine-specific backups, point-in-time restoration and data integrity recovery. Use when designing or rehearsing database backup and restore procedures. Do not use when coordinating enterprise-wide disaster recovery or live replication failover.
+description: "Use for engine-specific, backups, point-in-time, restoration, rehearsing, restore, procedures. Do not use when coordinating enterprise-wide disaster or live replication failover."
 ---
 
 # Database Backup and Recovery

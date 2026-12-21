@@ -1,6 +1,6 @@
 ---
 name: frontend-data-fetching
-description: Manages asynchronous server state, query keys, freshness, invalidation and mutation reconciliation using the existing cache library. Use when implementing TanStack Query or equivalent remote-state behavior. Do not use when implementing low-level HTTP transport or local UI store state.
+description: "Use for keys, freshness, invalidation, mutation, TanStack, equivalent, remote-state. Do not use when low-level HTTP transport or local UI store."
 ---
 
 # Frontend Data Fetching

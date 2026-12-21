@@ -1,6 +1,6 @@
 ---
 name: secure-architecture-design
-description: Designs application trust zones, least-privilege boundaries, secure defaults and defense-in-depth controls. Use when making security architecture decisions across application components. Do not use when cataloguing threats or designing cloud infrastructure topology.
+description: "Use for trust, zones, least-privilege, defaults, defense-in-depth, making, components. Do not use when cataloguing threats or designing cloud infrastructure."
 ---
 
 # Secure Architecture Design

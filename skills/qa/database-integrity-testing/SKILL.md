@@ -1,6 +1,6 @@
 ---
 name: database-integrity-testing
-description: Verifies persisted invariants, constraints, transaction outcomes, migration data integrity and reconciliation using realistic databases. Use when validating durable data correctness and negative persistence scenarios. Do not use when designing database schemas or configuring Java test harness infrastructure.
+description: "Use for persisted, outcomes, realistic, databases, correctness, negative, scenarios. Do not use when database schemas or configuring Java test."
 ---
 
 # Database Integrity Testing

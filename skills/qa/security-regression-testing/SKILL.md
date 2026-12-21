@@ -1,6 +1,6 @@
 ---
 name: security-regression-testing
-description: Turns confirmed security fixes and explicit policies into scoped, repeatable negative and positive regression tests. Use when proving a known security weakness stays fixed in authorized test environments. Do not use when conducting open-ended penetration testing or designing security controls.
+description: "Use for Turns, confirmed, positive, proving, weakness, stays, fixed. Do not use when open-ended penetration testing or designing security controls."
 ---
 
 # Security Regression Testing

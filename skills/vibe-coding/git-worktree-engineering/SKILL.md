@@ -1,6 +1,6 @@
 ---
 name: git-worktree-engineering
-description: Manages isolated Git working trees and task branches without disturbing existing edits. Use when creating or reconciling separate checkouts for independent development tasks. Do not use when delegating tasks among agents or configuring deployment GitOps.
+description: "Use for trees, branches, disturbing, edits, reconciling, checkouts, independent. Do not use when delegating tasks among or configuring deployment GitOps."
 ---
 
 # Git Worktree Engineering

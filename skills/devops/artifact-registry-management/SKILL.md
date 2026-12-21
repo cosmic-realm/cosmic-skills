@@ -1,6 +1,6 @@
 ---
 name: artifact-registry-management
-description: Manages immutable artifact identities, registry permissions, promotion and retention for container and package artifacts. Use when designing or maintaining artifact repositories and lifecycle policy. Do not use when authoring Dockerfiles or verifying provenance policy.
+description: "Use for immutable, promotion, container, package, artifacts, maintaining, repositories. Do not use when authoring Dockerfiles or verifying provenance policy."
 ---
 
 # Artifact Registry Management

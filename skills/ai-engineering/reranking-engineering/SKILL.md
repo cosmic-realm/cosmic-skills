@@ -1,6 +1,6 @@
 ---
 name: reranking-engineering
-description: Improves candidate ordering using a second-stage relevance model. Use when adding or tuning a reranker after initial retrieval. Do not use when choosing first-stage fusion or evaluating answer correctness.
+description: "Use for Improves, candidate, ordering, second-stage, relevance, reranker, after. Do not use when choosing first-stage fusion or evaluating answer correctness."
 ---
 
 # Reranking Engineering

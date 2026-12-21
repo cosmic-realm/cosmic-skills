@@ -1,6 +1,6 @@
 ---
 name: backend-performance-profiling
-description: Profiles Java backend CPU, memory, GC, threads, database access and latency using reproducible load and measurement. Use when investigating slow or resource-heavy services. Do not use when the task is isolated SQL query tuning or LLM token-cost optimization.
+description: "Use for CPU, memory, GC, threads, latency, investigating, resource-heavy. Do not use when SQL query tuning or LLM token-cost optimization."
 ---
 
 # Backend Performance Profiling

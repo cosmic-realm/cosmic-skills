@@ -1,6 +1,6 @@
 ---
 name: postgresql-migrations
-description: Plans and verifies versioned PostgreSQL schema evolution with compatibility, lock and backfill controls. Use when changing a live or existing PostgreSQL schema safely. Do not use when designing greenfield tables or migrating between database engines.
+description: "Use for versioned, evolution, compatibility, lock, backfill, live, schema. Do not use when greenfield tables or migrating between database."
 ---
 
 # PostgreSQL Migrations

@@ -1,6 +1,6 @@
 ---
 name: ci-cd-github-actions
-description: Creates secure GitHub Actions workflows for Java builds, tests, code quality, containers, and deployment gates. Use when building or reviewing CI/CD pipelines. Do not use when the task is Docker image authoring alone or Kubernetes runtime operations.
+description: "Use for secure, Java, quality, containers, deployment, gates, pipelines. Do not use when Docker image authoring or Kubernetes runtime operations."
 ---
 
 # Ci Cd Github Actions

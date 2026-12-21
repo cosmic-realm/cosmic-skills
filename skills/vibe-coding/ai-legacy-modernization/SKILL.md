@@ -1,6 +1,6 @@
 ---
 name: ai-legacy-modernization
-description: Plans and implements incremental AI-assisted legacy subsystem replacement with behavioral parity. Use when modernizing a legacy application while keeping existing consumers and data intact. Do not use when refactoring a small module or migrating a database engine.
+description: "Use for subsystem, replacement, parity, modernizing, while, keeping, intact. Do not use when refactoring small module or migrating database engine."
 ---
 
 # Ai Legacy Modernization

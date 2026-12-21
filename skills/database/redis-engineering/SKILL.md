@@ -1,6 +1,6 @@
 ---
 name: redis-engineering
-description: Uses Redis data structures, TTLs, eviction, atomic operations, security, and operational controls appropriately. Use when adding Redis-backed caching, counters, sessions, or coordination. Do not use when the task is durable relational schema design or MySQL execution-plan tuning.
+description: "Use for TTLs, eviction, atomic, Redis-backed, caching, counters, coordination. Do not use when durable relational schema or MySQL execution-plan tuning."
 ---
 
 # Redis Engineering

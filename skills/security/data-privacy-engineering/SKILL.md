@@ -1,6 +1,6 @@
 ---
 name: data-privacy-engineering
-description: Designs application data minimization, classification, retention, redaction and deletion workflows. Use when implementing privacy-sensitive data lifecycle controls in applications. Do not use when choosing cryptographic algorithms or designing test data.
+description: "Use for minimization, classification, retention, redaction, deletion, implementing, privacy-sensitive. Do not use when choosing cryptographic algorithms or designing test data."
 ---
 
 # Data Privacy Engineering

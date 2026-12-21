@@ -1,6 +1,6 @@
 ---
 name: ci-cd-pipeline-engineering
-description: Designs platform-neutral build, test, artifact promotion and deploy pipeline architecture with secure execution boundaries. Use when designing a multi-stage delivery system across environments or CI platforms. Do not use when writing GitHub Actions-specific workflows or defining QA thresholds.
+description: "Use for platform-neutral, artifact, promotion, deploy, multi-stage, delivery, platforms. Do not use when GitHub Actions-specific workflows or defining QA thresholds."
 ---
 
 # CI/CD Pipeline Engineering

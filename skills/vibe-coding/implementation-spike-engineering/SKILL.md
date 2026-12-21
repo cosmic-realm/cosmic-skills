@@ -1,6 +1,6 @@
 ---
 name: implementation-spike-engineering
-description: Runs bounded disposable experiments to resolve a specific technical uncertainty before implementation. Use when testing feasibility of a design option with an explicit decision deadline. Do not use when building a production feature or measuring an established service under load.
+description: "Use for disposable, experiments, resolve, uncertainty, feasibility, option, deadline. Do not use when production feature or measuring established service."
 ---
 
 # Implementation Spike Engineering

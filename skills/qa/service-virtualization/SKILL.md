@@ -1,6 +1,6 @@
 ---
 name: service-virtualization
-description: Creates controlled HTTP or service substitutes to test external dependencies, error responses, delays and unavailable integrations. Use when isolating an unavailable, expensive or side-effecting dependency in QA. Do not use when verifying real provider compatibility or production network resilience.
+description: "Use for substitutes, responses, delays, isolating, unavailable, expensive, side-effecting. Do not use when verifying real provider or production network resilience."
 ---
 
 # Service Virtualization

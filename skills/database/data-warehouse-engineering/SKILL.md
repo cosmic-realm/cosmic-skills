@@ -1,6 +1,6 @@
 ---
 name: data-warehouse-engineering
-description: Designs analytical warehouse workloads, storage layout, compute isolation and performance/cost controls. Use when architecting or optimizing BigQuery, Snowflake or Redshift warehouse workloads. Do not use when designing lakehouse table formats or dimensional business models.
+description: "Use for analytical, compute, performance/cost, architecting, BigQuery, Snowflake, Redshift. Do not use when lakehouse table formats or dimensional business models."
 ---
 
 # Data Warehouse Engineering

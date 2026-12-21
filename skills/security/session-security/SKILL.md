@@ -1,6 +1,6 @@
 ---
 name: session-security
-description: Hardens application session creation, rotation, expiry, invalidation, cookies and CSRF controls. Use when implementing or diagnosing web session lifecycle and session security. Do not use when designing OAuth token validation or frontend sign-in experience.
+description: "Use for creation, rotation, expiry, invalidation, cookies, CSRF, web. Do not use when OAuth token validation or frontend sign-in experience."
 ---
 
 # Session Security

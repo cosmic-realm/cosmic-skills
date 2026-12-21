@@ -1,6 +1,6 @@
 ---
 name: frontend-file-handling
-description: Implements file selection, uploads, progress, cancellation, previews and download UX. Use when building browser file workflows or diagnosing their lifecycle and feedback. Do not use when designing backend object storage or server-side file scanning.
+description: "Use for uploads, progress, cancellation, previews, download, UX, feedback. Do not use when backend object storage or server-side file scanning."
 ---
 
 # Frontend File Handling

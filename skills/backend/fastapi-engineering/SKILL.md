@@ -1,6 +1,6 @@
 ---
 name: fastapi-engineering
-description: Implements FastAPI routes, Pydantic boundaries, dependency injection, ASGI lifespan and asynchronous persistence. Use when adding or reviewing FastAPI endpoints. Do not use when the main task is Python language code or identity provider administration.
+description: "Use for routes, Pydantic, injection, ASGI, lifespan, persistence, endpoints. Do not use when Python language code or identity provider administration."
 ---
 
 # Fastapi Engineering

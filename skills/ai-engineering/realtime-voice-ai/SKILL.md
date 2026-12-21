@@ -1,6 +1,6 @@
 ---
 name: realtime-voice-ai
-description: Implements interactive audio model sessions with turn detection and interruption handling. Use when building voice-to-voice AI conversations. Do not use when streaming text responses or evaluating existing audio quality.
+description: "Use for interactive, audio, sessions, turn, interruption, voice-to-voice, conversations. Do not use when streaming text responses or evaluating audio quality."
 ---
 
 # Realtime Voice Ai

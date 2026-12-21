@@ -1,6 +1,6 @@
 ---
 name: database-engine-migration
-description: Plans cross-engine data and application compatibility migrations with reconciliation and controlled cutover. Use when moving a database workload to a different engine or managed platform with data migration. Do not use when performing ordinary PostgreSQL schema evolution.
+description: "Use for cross-engine, compatibility, migrations, cutover, moving, managed, platform. Do not use when PostgreSQL schema evolution."
 ---
 
 # Database Engine Migration

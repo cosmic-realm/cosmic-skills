@@ -1,6 +1,6 @@
 ---
 name: injection-prevention
-description: Remediates interpreter-bound untrusted input using parameterization, safe APIs and structured allowlists. Use when reviewing or fixing SQL, NoSQL, command or template injection risks in application code. Do not use when performing a broad API review or ordinary database tuning.
+description: "Use for Remediates, interpreter-bound, parameterization, allowlists, NoSQL, command, template. Do not use when broad API review or database tuning."
 ---
 
 # Injection Prevention

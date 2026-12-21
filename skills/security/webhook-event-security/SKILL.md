@@ -1,6 +1,6 @@
 ---
 name: webhook-event-security
-description: Verifies inbound event authenticity, replay resistance, idempotency and authorized message handling. Use when implementing or reviewing webhooks and security-sensitive asynchronous events. Do not use when designing general queue architecture or third-party procurement risk.
+description: "Use for inbound, authenticity, replay, resistance, message, webhooks, events. Do not use when queue architecture or third-party procurement risk."
 ---
 
 # Webhook and Event Security

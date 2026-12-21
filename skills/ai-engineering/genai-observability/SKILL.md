@@ -1,6 +1,6 @@
 ---
 name: genai-observability
-description: Trace model and tool execution. Use when diagnosing AI latency or token spend. Do not use when instrumenting only HTTP endpoints.
+description: "Use for Trace, tool, diagnosing, AI, latency, token, spend. Do not use when instrumenting only HTTP endpoints."
 ---
 
 # AI Observability Engineering

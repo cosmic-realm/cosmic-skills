@@ -5,7 +5,7 @@ const {verifyEnvelope,trustRegistry}=require('./evidence');
 const {validate:releaseValidate}=require('../../release/policy');
 const {baseline:governanceBaseline}=require('../../governance/maintenance');
 const {collect,readiness:governanceReadiness}=require('../../governance/cli');
-const expectedCounts={skills:284,packs:58,agents:6,profiles:5};
+const expectedCounts={skills:284,packs:58,agents:6,profiles:7};
 function preserve(base=root){
  const g=governanceBaseline(base),release=releaseValidate(base);assert.deepEqual(release.counts,expectedCounts);
  return {mode:'invariant-checks',governance:g,counts:release.counts,publication:release.publication};

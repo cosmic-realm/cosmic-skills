@@ -1,6 +1,6 @@
 ---
 name: redis-streams-engineering
-description: Implements Redis Streams consumer groups, pending entry recovery, acknowledgement and retention. Use when implementing Redis XADD, XREADGROUP or XAUTOCLAIM workflows. Do not use when configuring Redis caches or Kafka event-time streams.
+description: "Use for groups, pending, entry, acknowledgement, XADD, XREADGROUP, XAUTOCLAIM. Do not use when Redis caches or Kafka event-time streams."
 ---
 
 # Redis Streams Engineering

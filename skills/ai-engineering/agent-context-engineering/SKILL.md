@@ -1,6 +1,6 @@
 ---
 name: agent-context-engineering
-description: Optimizes coding-agent context with progressive disclosure, repository maps, relevant file selection, task state, and source-grounded instructions. Use when agent sessions are slow, confused, repetitive, or context-heavy. Do not use when the task is multi-agent delegation strategy or feature ticket breakdown.
+description: "Use for progressive, disclosure, maps, relevant, source-grounded, confused, repetitive. Do not use when multi-agent delegation strategy or feature ticket breakdown."
 ---
 
 # Agent Context Engineering

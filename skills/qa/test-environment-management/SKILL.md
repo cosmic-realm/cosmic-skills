@@ -1,6 +1,6 @@
 ---
 name: test-environment-management
-description: Plans and maintains reproducible QA environments, versioned dependencies, configuration, health checks and teardown. Use when provisioning or diagnosing a dedicated test environment. Do not use when the main task is fixture generation or setting up Java integration test slices.
+description: "Use for maintains, reproducible, environments, dependencies, health, teardown, provisioning. Do not use when fixture generation or setting up Java."
 ---
 
 # Test Environment Management

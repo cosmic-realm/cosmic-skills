@@ -1,6 +1,6 @@
 ---
 name: cryptography-key-management
-description: Designs application cryptography and cryptographic key lifecycle using established algorithms and managed key services. Use when implementing encryption, integrity or key rotation for sensitive application data. Do not use when managing deployment secrets or storing passwords.
+description: "Use for cryptographic, established, algorithms, encryption, integrity, rotation, sensitive. Do not use when managing deployment secrets or storing passwords."
 ---
 
 # Cryptography and Key Management

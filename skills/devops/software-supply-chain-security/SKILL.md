@@ -1,6 +1,6 @@
 ---
 name: software-supply-chain-security
-description: Secures ordinary software builds and artifact admission with SBOMs, provenance, signing and verification policies. Use when reviewing build integrity or implementing artifact admission gates. Do not use when evaluating AI model provenance or managing registry retention.
+description: "Use for SBOMs, provenance, signing, integrity, artifact, admission, gates. Do not use when evaluating AI model or managing registry retention."
 ---
 
 # Software Supply Chain Security

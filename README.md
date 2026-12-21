@@ -29,10 +29,21 @@ Clone this repository and run these commands from its root with Node.js 22 or ne
 npm ci --ignore-scripts
 npm test
 node bin/install.js --list
+node bin/install.js --recommend --dir /path/to/project
+node bin/install.js --tool codex --auto --dir /path/to/project
+node bin/install.js --print-mcp-config --dir /path/to/project
 node bin/install.js --tool codex --pack backend --dry-run
 node bin/install.js --tool codex --pack backend --dir /path/to/project
 node bin/install.js --tool claude --skill agent-evaluation --dir /path/to/project
 ```
+
+### Zero-bloat activation & on-demand MCP router
+
+To avoid loading all 284 skill descriptions into every agent turn:
+
+1. **Auto stack detection (`--recommend` / `--auto`):** Scans `pom.xml`, `build.gradle`, `package.json`, `pyproject.toml`, `Dockerfile`, `.tf` and CI workflows in read-only mode and installs only the 8–52 skills matching your project (~85%–97% metadata reduction).
+2. **Scoped workspace profiles (`--profile`):** Seven curated profiles (`java-saas`, `node-backend`, `python-ai-backend`, `frontend-delivery`, `agent-rag`, `production-platform`, and `complete`).
+3. **Zero-bloat MCP router (`--mcp` / `--print-mcp-config`):** Runs a dependency-free local `stdio` MCP server exposing `search_skills`, `load_skill` (with SHA-256 verification and single-section loading), and `recommend_workspace` (~225 estimated tool-schema tokens vs ~7,843 compacted full-catalog metadata tokens, down from ~13,887 originally — **~98.4% reduction**).
 
 Use an existing project directory. The installer supports individual skills, domain and topic packs, project or global scope, dry runs, check-updates, updates, and uninstall. The six local installer target paths are listed in [agent locations](docs/agent-locations.md). Live compatibility with agent versions still requires evaluation. The installer retains the previous ownership manifest to support existing installations and protects user-edited folders by default. Selected source checksums are verified before any install or update; unsafe paths and malformed manifests fail closed. See [installation security and recovery](docs/installation-security.md) before recovering an interrupted operation.
 

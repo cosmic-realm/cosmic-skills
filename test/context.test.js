@@ -14,8 +14,8 @@ function cli(d,...args){return spawnSync(process.execPath,[bin,...args],{cwd:d,e
 function ok(r){assert.equal(r.status,0,r.stderr);return r.stdout;}
 test('context registry is reproducible and exactly covers canonical checksums',()=>{
  assert.deepEqual(buildRegistry(),registry);assert.equal(validateRegistry(registry).skills.length,284);
- assert.equal(sum(registry.skills,'metadata').estimatedTokens,13887);
- assert.equal(sum(registry.skills,'document').estimatedTokens,123324);
+ assert.equal(sum(registry.skills,'metadata').estimatedTokens,7843);
+ assert.equal(sum(registry.skills,'document').estimatedTokens,117289);
  assert.equal(registry.skills.every(r=>r.sections.Guardrails&&r.sections['Context budget']),true);
 });
 test('text measurement distinguishes UTF-8 bytes, code points, and estimate',()=>{
@@ -32,7 +32,7 @@ test('canonical content checksum checked before measuring source',t=>{
  assert.throws(()=>buildRegistry([s],d),/checksum/);
 });
 test('profiles are explicit deduplicated pack unions and complete covers all skills',()=>{
- assert.deepEqual(listProfiles().map(p=>[p.id,p.skills.length]),[['complete',284],['java-saas',48],['frontend-delivery',45],['agent-rag',39],['production-platform',52]]);
+ assert.deepEqual(listProfiles().map(p=>[p.id,p.skills.length]),[['complete',284],['java-saas',55],['node-backend',48],['python-ai-backend',45],['frontend-delivery',45],['agent-rag',41],['production-platform',52]]);
  for(const p of listProfiles())assert.equal(new Set(p.skills).size,p.skills.length);
  assert.throws(()=>selectProfile('__proto__'),/unknown profile/);
  const bad=structuredClone(require('../registry/profiles.json'));bad.profiles.complete.packs=['shared'];assert.throws(()=>validateProfiles(bad),/cover/);
@@ -52,7 +52,7 @@ test('profile installation uses existing transactions and never removes unrelate
  for(const s of selectProfile('frontend-delivery'))assert.ok(fs.existsSync(path.join(d,'.agents/skills',s.name,'SKILL.md')));
 });
 test('list profiles and invalid profile combinations cannot mutate files',t=>{
- const d=tmp(t);assert.equal(JSON.parse(ok(cli(d,'--list-profiles','--json'))).length,5);
+ const d=tmp(t);assert.equal(JSON.parse(ok(cli(d,'--list-profiles','--json'))).length,7);
  for(const args of [['--profile','no-such'],['--profile',''],['--profile','java-saas','--pack','frontend'],['--profile','java-saas','--uninstall'],['--profile','java-saas','--recover'],['--list-profiles','--force']])assert.equal(cli(d,...args).status,1,args.join(' '));
  assert.deepEqual(fs.readdirSync(d),[]);
 });
@@ -63,7 +63,7 @@ test('profile filtering works with explicit skill and doctor does not mutate',t=
 });
 test('budget planner accounts for reserves and reports overflow without restricting candidates',()=>{
  const p=plan(registry,{task:'Implement tenant isolation with Spring Boot',profile:'java-saas',contextWindow:100,system:200,output:1000,pathOverhead:20});
- assert.equal(p.overBudget,true);assert.equal(p.profileSkills,48);assert.equal(p.estimatedTotal,Object.values(p.buckets).reduce((a,b)=>a+b,0));
+ assert.equal(p.overBudget,true);assert.equal(p.profileSkills,55);assert.equal(p.estimatedTotal,Object.values(p.buckets).reduce((a,b)=>a+b,0));
  assert.equal(p.shortlist.automaticActivation,false);assert.equal(p.shortlist.catalogueSize,284);
  assert.equal(plan(registry,{task:'test'}).capacity,null);
  assert.throws(()=>plan(registry,{task:'test',system:-1}),/invalid/);

@@ -1,6 +1,6 @@
 ---
 name: file-storage-security
-description: Implements secure SaaS file and media uploads, object storage access, validation, signed URLs, tenant isolation, and lifecycle controls. Use for CMS assets, documents, exports, or user uploads. Do not use when the task is relational data modelling or CMS workflow design without file handling.
+description: "Use for media, signed, URLs, CMS, assets, exports, uploads. Do not use when relational data modelling or CMS workflow design."
 ---
 
 # File Storage Security

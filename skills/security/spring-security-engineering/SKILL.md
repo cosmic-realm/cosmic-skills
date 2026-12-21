@@ -1,6 +1,6 @@
 ---
 name: spring-security-engineering
-description: Configures Spring Security filter chains, request authorization, method security, JWT resource servers, session and CSRF protections. Use when implementing or reviewing Spring application security. Do not use when the task is social login provider integration or tenant data-isolation modelling.
+description: "Use for filter, chains, method, JWT, servers, CSRF, protections. Do not use when social login provider or tenant data-isolation modelling."
 ---
 
 # Spring Security Engineering

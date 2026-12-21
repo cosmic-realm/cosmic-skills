@@ -1,6 +1,6 @@
 ---
 name: stream-processing
-description: Designs stateful event-time transformations, windows, watermark and checkpoint recovery for real-time data pipelines. Use when processing streaming data with Kafka Streams, Flink or Spark. Do not use when creating backend queue-driven business workflows or database CDC connectors.
+description: "Use for stateful, watermark, checkpoint, Kafka, Streams, Flink, Spark. Do not use when creating backend queue-driven or database CDC connectors."
 ---
 
 # Stream Processing

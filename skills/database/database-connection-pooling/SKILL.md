@@ -1,6 +1,6 @@
 ---
 name: database-connection-pooling
-description: Sizes and configures application and database connection pools with timeout, compatibility and saturation evidence. Use when investigating connection exhaustion or configuring HikariCP or PgBouncer. Do not use when optimizing query execution plans or forecasting general infrastructure capacity.
+description: "Use for Sizes, pools, timeout, saturation, exhaustion, HikariCP, PgBouncer. Do not use when optimizing query execution or forecasting infrastructure capacity."
 ---
 
 # Database Connection Pooling

@@ -1,6 +1,6 @@
 ---
 name: threat-modeling
-description: Builds change-specific threat models with data flows, trust boundaries, abuse cases and prioritized mitigations. Use when designing a new feature or reassessing a significant trust-boundary change. Do not use when implementing a known mitigation or reviewing an individual code diff.
+description: "Use for abuse, prioritized, mitigations, reassessing, significant, trust-boundary, change. Do not use when known mitigation or reviewing individual code."
 ---
 
 # Threat Modeling

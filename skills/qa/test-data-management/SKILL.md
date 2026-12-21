@@ -1,6 +1,6 @@
 ---
 name: test-data-management
-description: Designs synthetic, isolated and reproducible test datasets, factories, seeding and cleanup. Use when tests require realistic inputs, role fixtures or data lifecycle control. Do not use when validating database constraints or provisioning the whole test environment.
+description: "Use for synthetic, factories, seeding, require, realistic, role, fixtures. Do not use when validating database constraints or provisioning whole test."
 ---
 
 # Test Data Management

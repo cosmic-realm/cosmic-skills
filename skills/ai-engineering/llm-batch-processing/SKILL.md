@@ -1,6 +1,6 @@
 ---
 name: llm-batch-processing
-description: Processes independent inference requests asynchronously with reconciliation and retry controls. Use when building large offline model inference batches. Do not use when running multi-step asynchronous agent tasks or generic data pipelines.
+description: "Use for Processes, requests, asynchronously, retry, offline, inference, batches. Do not use when running multi-step asynchronous or generic data pipelines."
 ---
 
 # Llm Batch Processing

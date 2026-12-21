@@ -1,6 +1,6 @@
 ---
 name: authorization-access-control
-description: Designs and verifies resource-level authorization policies using roles, attributes or relationships. Use when implementing or reviewing application permission enforcement. Do not use when implementing sign-in or designing tenant-specific isolation.
+description: "Use for resource-level, roles, attributes, relationships, implementing, permission, enforcement. Do not use when sign-in or designing tenant-specific isolation."
 ---
 
 # Authorization and Access Control

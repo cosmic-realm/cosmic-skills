@@ -1,6 +1,6 @@
 ---
 name: css-engineering
-description: Implements and diagnoses CSS layout, cascade, responsive sizing and browser styling. Use when repairing overflow, alignment, stacking, media queries or responsive layouts. Do not use when the issue is Tailwind configuration or product visual design.
+description: "Use for cascade, sizing, styling, overflow, alignment, stacking, media. Do not use when issue is Tailwind or product visual design."
 ---
 
 # CSS Engineering

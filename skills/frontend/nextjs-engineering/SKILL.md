@@ -1,6 +1,6 @@
 ---
 name: nextjs-engineering
-description: Implements Next.js route structure, layouts, navigation, route handlers and error boundaries. Use when adding or repairing Next.js App Router or Pages Router application structure. Do not use when rendering or cache strategy is the central decision.
+description: "Use for navigation, handlers, Next.js, App, Router, Pages, structure. Do not use when rendering or cache strategy is."
 ---
 
 # Next.js Engineering

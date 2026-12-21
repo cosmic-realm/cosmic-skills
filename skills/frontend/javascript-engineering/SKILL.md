@@ -1,6 +1,6 @@
 ---
 name: javascript-engineering
-description: Implements browser JavaScript modules, events, asynchronous control flow and safe data transformations. Use when fixing language-level behavior, promise sequencing or browser event handling. Do not use when the main concern is TypeScript types or React hook lifecycle.
+description: "Use for events, transformations, fixing, language-level, promise, sequencing, browser. Do not use when main concern is or React hook lifecycle."
 ---
 
 # JavaScript Engineering

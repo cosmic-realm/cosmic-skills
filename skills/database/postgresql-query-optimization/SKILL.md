@@ -1,6 +1,6 @@
 ---
 name: postgresql-query-optimization
-description: Diagnoses PostgreSQL query bottlenecks using plan evidence, statistics and workload-aware indexes. Use when a PostgreSQL query or database workload has measured performance issues. Do not use when creating a new schema or tuning application connection pools.
+description: "Use for bottlenecks, plan, statistics, indexes, measured, performance, issues. Do not use when creating schema or tuning connection pools."
 ---
 
 # PostgreSQL Query Optimization

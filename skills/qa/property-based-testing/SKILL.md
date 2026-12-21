@@ -1,6 +1,6 @@
 ---
 name: property-based-testing
-description: Designs generated-input tests for invariants, state models and edge cases with reproducible counterexamples. Use when example tests miss broad input combinations or domain invariants need verification. Do not use when the primary task is systematic hand-designed cases or mutation score improvement.
+description: "Use for edge, counterexamples, example, miss, broad, combinations, domain. Do not use when systematic hand-designed cases or mutation score improvement."
 ---
 
 # Property-Based Testing

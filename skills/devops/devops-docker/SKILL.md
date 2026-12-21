@@ -1,6 +1,6 @@
 ---
 name: devops-docker
-description: Containerizes Java backend services using reproducible multi-stage builds, non-root runtime, health checks, and secure image practices. Use when creating or reviewing Dockerfiles and Compose environments. Do not use when the task is Kubernetes cluster operations or CI pipeline design.
+description: "Use for Containerizes, multi-stage, non-root, image, Dockerfiles, Compose, environments. Do not use when Kubernetes cluster operations or CI pipeline design."
 ---
 
 # Devops Docker

@@ -1,6 +1,6 @@
 ---
 name: helm-packaging
-description: Authors versioned Helm charts and environment values with render, upgrade and rollback validation. Use when packaging Kubernetes manifests as a reusable Helm chart. Do not use when direct workload troubleshooting or GitOps controller reconciliation.
+description: "Use for charts, values, render, upgrade, manifests, as, chart. Do not use when direct workload troubleshooting or GitOps controller reconciliation."
 ---
 
 # Helm Packaging

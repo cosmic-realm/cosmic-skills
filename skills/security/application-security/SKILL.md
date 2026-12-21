@@ -1,6 +1,6 @@
 ---
 name: application-security
-description: Applies secure coding, secrets handling, input validation, output encoding, dependency hygiene, and least privilege to backend applications. Use during implementation or a security review. Do not use when the task is API-specific threat assessment or Spring authorization configuration.
+description: "Use for secrets, input, output, encoding, hygiene, least, privilege. Do not use when API-specific threat assessment or Spring authorization configuration."
 ---
 
 # Application Security

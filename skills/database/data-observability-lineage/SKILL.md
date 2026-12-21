@@ -1,6 +1,6 @@
 ---
 name: data-observability-lineage
-description: Maps dataset dependencies and monitors freshness, volume, schema and pipeline run health for impact analysis. Use when adding data lineage instrumentation or diagnosing data pipeline health. Do not use when writing business data validation checks or database dashboards.
+description: "Use for Maps, freshness, volume, run, impact, instrumentation, health. Do not use when business data validation or database dashboards."
 ---
 
 # Data Observability and Lineage

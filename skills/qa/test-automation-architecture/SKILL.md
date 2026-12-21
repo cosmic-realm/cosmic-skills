@@ -1,6 +1,6 @@
 ---
 name: test-automation-architecture
-description: Designs maintainable automation layers, runner boundaries, fixtures, shared helpers and test execution conventions. Use when creating or refactoring a cross-feature automated test framework. Do not use when writing a single framework-specific test or defining CI gate policy.
+description: "Use for layers, runner, fixtures, shared, helpers, cross-feature, automated. Do not use when single framework-specific test or defining CI gate."
 ---
 
 # Test Automation Architecture

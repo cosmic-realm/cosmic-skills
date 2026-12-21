@@ -1,6 +1,6 @@
 ---
 name: database-multi-tenancy
-description: Designs physical and logical tenant database placement, provisioning, scaling and recovery boundaries. Use when choosing shared tables, schema-per-tenant or database-per-tenant layouts. Do not use when implementing membership authorization or broad SaaS lifecycle.
+description: "Use for physical, logical, placement, provisioning, scaling, schema-per-tenant, layouts. Do not use when membership authorization or broad SaaS lifecycle."
 ---
 
 # Database Multi-Tenancy

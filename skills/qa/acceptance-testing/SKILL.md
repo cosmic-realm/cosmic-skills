@@ -1,6 +1,6 @@
 ---
 name: acceptance-testing
-description: Defines business acceptance scenarios and supports UAT with observable outcomes and traceability. Use when converting user stories into acceptance tests or validating business sign-off. Do not use when the main task is low-level edge-case generation or browser runner configuration.
+description: "Use for scenarios, UAT, observable, traceability, converting, stories, sign-off. Do not use when low-level edge-case generation or browser runner configuration."
 ---
 
 # Acceptance Testing

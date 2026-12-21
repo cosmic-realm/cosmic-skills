@@ -1,6 +1,6 @@
 ---
 name: spec-driven-planning
-description: Turns a vague feature request into testable product and technical specifications with scope, acceptance criteria, risks, and open questions. Use before implementing a non-trivial change. Do not use when the task is post-spec implementation task sequencing or direct feature coding.
+description: "Use for Turns, vague, testable, technical, specifications, open, non-trivial. Do not use when post-spec implementation task or direct feature coding."
 ---
 
 # Spec Driven Planning

@@ -1,6 +1,6 @@
 ---
 name: agent-harness-engineering
-description: Design a bounded execution loop. Use when an agent needs checkpoints or recovery. Do not use when splitting work among agents.
+description: "Use for Design, bounded, execution, loop, checkpoints, recovery. Do not use when splitting among agents."
 ---
 
 # Agent Harness Engineering

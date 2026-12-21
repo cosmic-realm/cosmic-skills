@@ -1,6 +1,6 @@
 ---
 name: debugging-root-cause
-description: Finds root causes of backend defects through reproducible evidence, hypothesis testing, logs, traces, and minimal fixes. Use when a bug, regression, flaky test, or production incident occurs. Do not use when the task is greenfield architecture planning or pre-release readiness auditing.
+description: "Use for causes, hypothesis, logs, minimal, bug, flaky, occurs. Do not use when greenfield architecture planning or pre-release readiness auditing."
 ---
 
 # Debugging Root Cause

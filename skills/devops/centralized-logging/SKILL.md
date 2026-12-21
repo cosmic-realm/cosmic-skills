@@ -1,6 +1,6 @@
 ---
 name: centralized-logging
-description: Designs centralized log capture, parsing, enrichment, search, access and retention for operational evidence. Use when configuring Loki, OpenSearch or log shipping infrastructure. Do not use when adding application log statements or tracing instrumentation.
+description: "Use for capture, parsing, enrichment, Loki, OpenSearch, log, shipping. Do not use when adding log statements or tracing instrumentation."
 ---
 
 # Centralized Logging

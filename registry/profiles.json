@@ -1,10 +1,37 @@
 {
   "schema_version": 1,
   "profiles": {
-    "complete": {"description":"All canonical skills, without scope restriction","packs":["architecture","backend","database","security","qa","devops","vibe-coding","shared","ai-engineering","frontend"]},
-    "java-saas": {"description":"Java SaaS and tenant-aware backend delivery","packs":["backend","spring","saas","relational-database-engineering","identity-access-security","qa-foundation","shared"]},
-    "frontend-delivery": {"description":"Frontend development and verification","packs":["frontend","qa-foundation","qa-automation","shared"]},
-    "agent-rag": {"description":"AI agents, retrieval, LLM development and evaluation","packs":["agent-engineering","advanced-rag-engineering","llm-application-engineering","ai-evaluation-engineering","shared"]},
-    "production-platform": {"description":"Production reliability, platforms and operations","packs":["devops","database-reliability-engineering","security-operations","shared"]}
+    "complete": {
+      "description": "All canonical skills, without scope restriction",
+      "packs": ["architecture", "backend", "database", "security", "qa", "devops", "vibe-coding", "shared", "ai-engineering", "frontend"]
+    },
+    "java-saas": {
+      "description": "Java, Spring Boot, SaaS multi-tenancy and relational backend delivery",
+      "packs": ["java", "spring", "saas", "dsa", "relational-database-engineering", "identity-access-security", "qa-foundation", "shared"],
+      "include": ["backend-architecture", "backend-performance-profiling", "mysql-schema-design", "mysql-query-optimization", "redis-engineering", "database-migrations", "authentication-sso", "spring-security-engineering", "keycloak-engineering", "rabbitmq-engineering", "kafka-engineering", "object-storage-engineering", "testing-testcontainers", "tdd", "git-version-control"]
+    },
+    "node-backend": {
+      "description": "Node.js, Express, TypeScript APIs, messaging and backend services",
+      "packs": ["relational-database-engineering", "identity-access-security", "application-vulnerability-prevention", "qa-foundation", "shared"],
+      "include": ["nodejs-engineering", "expressjs-engineering", "typescript-engineering", "javascript-engineering", "rest-api-design", "api-contracts-openapi", "rate-limiting-quotas", "background-jobs-scheduling", "integration-resilience", "event-driven-backend", "redis-engineering", "kafka-engineering", "rabbitmq-engineering", "object-storage-engineering", "devops-docker", "git-version-control", "tdd", "api-functional-testing"]
+    },
+    "python-ai-backend": {
+      "description": "Python, FastAPI, LangChain/LangGraph agents, RAG and backend services",
+      "packs": ["llm-application-engineering", "advanced-rag-engineering", "ai-evaluation-engineering", "shared"],
+      "include": ["python-engineering", "fastapi-engineering", "langchain-engineering", "langgraph-engineering", "agent-harness-engineering", "agent-context-engineering", "mcp-engineering", "prompt-injection-defense", "llm-guardrails", "postgresql-schema-design", "postgresql-query-optimization", "postgresql-migrations", "vector-database-engineering", "redis-engineering", "rest-api-design", "api-contracts-openapi", "devops-docker", "git-version-control", "tdd", "api-functional-testing"]
+    },
+    "frontend-delivery": {
+      "description": "Frontend web applications, UI architecture and automated verification",
+      "packs": ["frontend", "qa-foundation", "qa-automation", "shared"]
+    },
+    "agent-rag": {
+      "description": "AI agents, LangChain/LangGraph, retrieval, LLM development and evaluation",
+      "packs": ["agent-engineering", "advanced-rag-engineering", "llm-application-engineering", "ai-evaluation-engineering", "shared"],
+      "include": ["langchain-engineering", "langgraph-engineering"]
+    },
+    "production-platform": {
+      "description": "Production reliability, Kubernetes, cloud platforms and operations",
+      "packs": ["devops", "database-reliability-engineering", "security-operations", "shared"]
+    }
   }
 }

@@ -1,6 +1,6 @@
 ---
 name: exploratory-testing
-description: Runs time-boxed investigation charters to discover behavior, defects and unknown risks. Use when testing evolving features, ambiguous requirements or areas with weak scripted coverage. Do not use when deriving a predefined set of deterministic cases or triaging a known defect.
+description: "Use for time-boxed, investigation, charters, discover, unknown, areas, scripted. Do not use when deriving predefined set or triaging known defect."
 ---
 
 # Exploratory Testing

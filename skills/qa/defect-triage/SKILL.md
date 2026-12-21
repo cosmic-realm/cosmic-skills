@@ -1,6 +1,6 @@
 ---
 name: defect-triage
-description: Reproduces, reports and prioritizes software defects with evidence, impact and verification criteria. Use when investigating reported failures for QA disposition or writing actionable bug reports. Do not use when the primary goal is implementing a root-cause fix or planning a regression suite.
+description: "Use for Reproduces, prioritizes, reported, disposition, actionable, bug, reports. Do not use when implementing root-cause fix or planning regression suite."
 ---
 
 # Defect Triage

@@ -1,6 +1,6 @@
 ---
 name: langgraph-engineering
-description: Implements LangGraph typed state graphs, routing, persistence, interrupts and durable execution. Use when building LangGraph workflows and checkpoint recovery. Do not use when the task is LangChain model adapter integration or generic agent security review.
+description: "Use for typed, graphs, persistence, interrupts, durable, checkpoint, recovery. Do not use when LangChain model adapter or generic agent security."
 ---
 
 # Langgraph Engineering

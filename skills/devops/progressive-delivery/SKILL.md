@@ -1,6 +1,6 @@
 ---
 name: progressive-delivery
-description: Designs canary and blue-green rollout strategies with traffic exposure, metric gates and abort policies. Use when defining or validating a staged production release strategy. Do not use when writing a build pipeline or ordinary deployment manifest.
+description: "Use for canary, blue-green, traffic, exposure, metric, abort, staged. Do not use when build pipeline or deployment manifest."
 ---
 
 # Progressive Delivery

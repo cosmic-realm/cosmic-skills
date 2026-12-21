@@ -1,6 +1,6 @@
 ---
 name: mysql-schema-design
-description: Designs MySQL schemas, constraints, indexes, data types, normalization, and migrations for reliable production workloads. Use when creating or changing relational tables. Do not use when the task is existing query performance tuning or deployment migration execution.
+description: "Use for constraints, indexes, types, normalization, migrations, relational, tables. Do not use when query performance tuning or deployment migration execution."
 ---
 
 # Mysql Schema Design

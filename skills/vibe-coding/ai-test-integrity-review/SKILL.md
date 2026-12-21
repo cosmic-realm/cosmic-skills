@@ -1,6 +1,6 @@
 ---
 name: ai-test-integrity-review
-description: Audits test and CI changes accompanying AI-generated patches for weakened behavioral guarantees. Use when checking whether generated changes suppress failures or modify test oracles. Do not use when generating new test cases or diagnosing ordinary nondeterministic tests.
+description: "Use for accompanying, patches, weakened, guarantees, suppress, modify, oracles. Do not use when generating test cases or diagnosing nondeterministic tests."
 ---
 
 # Ai Test Integrity Review

@@ -1,6 +1,6 @@
 ---
 name: llm-as-judge-engineering
-description: Designs and calibrates model-based graders against human judgment. Use when using LLM judgments for subjective evaluation. Do not use when writing dataset cases or evaluating retrieval metrics directly.
+description: "Use for calibrates, graders, human, judgment, judgments, subjective, evaluation. Do not use when dataset cases or evaluating retrieval metrics."
 ---
 
 # Llm As Judge Engineering

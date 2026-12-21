@@ -1,6 +1,6 @@
 ---
 name: ai-online-evaluation
-description: Monitors production AI quality through sampled feedback and calibrated signals. Use when detecting deployed model behavior degradation. Do not use when instrumenting token traces or building offline regression datasets.
+description: "Use for sampled, feedback, calibrated, signals, detecting, deployed, degradation. Do not use when instrumenting token traces or building offline regression."
 ---
 
 # Ai Online Evaluation

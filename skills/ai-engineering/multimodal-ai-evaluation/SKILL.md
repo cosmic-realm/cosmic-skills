@@ -1,6 +1,6 @@
 ---
 name: multimodal-ai-evaluation
-description: Evaluates visual and audio model behavior with modality-specific evidence. Use when scoring image, document or audio understanding. Do not use when implementing multimodal applications or text-only model evaluation.
+description: "Use for visual, modality-specific, scoring, image, document, audio, understanding. Do not use when multimodal applications or text-only model evaluation."
 ---
 
 # Multimodal Ai Evaluation

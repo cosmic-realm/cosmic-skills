@@ -1,6 +1,6 @@
 ---
 name: multi-tenant-authorization
-description: Designs tenant-scoped membership, resource ownership and isolation policies across SaaS services. Use when implementing organization-specific access enforcement for multi-tenant applications. Do not use when designing the tenancy schema generally or executing end-to-end isolation QA.
+description: "Use for tenant-scoped, membership, ownership, SaaS, organization-specific, access, enforcement. Do not use when tenancy schema generally or executing end-to-end isolation."
 ---
 
 # Multi-Tenant Authorization

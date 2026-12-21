@@ -1,6 +1,6 @@
 ---
 name: html-engineering
-description: Builds semantic web markup, native controls, document structure and responsive media. Use when implementing or reviewing HTML elements, landmarks or document semantics. Do not use when the primary task is CSS layout or interactive accessibility remediation.
+description: "Use for markup, native, structure, responsive, media, elements, landmarks. Do not use when CSS layout or interactive accessibility remediation."
 ---
 
 # HTML Engineering

@@ -1,6 +1,6 @@
 ---
 name: coding-agent-benchmarking
-description: Benchmarks coding agents on isolated reproducible repository tasks and independent patch correctness. Use when comparing coding agents on real software development outcomes. Do not use when evaluating generic agent tool trajectories or measuring skill selection.
+description: "Use for Benchmarks, patch, comparing, agents, on, software, outcomes. Do not use when evaluating generic agent or measuring skill selection."
 ---
 
 # Coding Agent Benchmarking

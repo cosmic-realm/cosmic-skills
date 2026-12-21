@@ -1,6 +1,6 @@
 ---
 name: mutation-testing
-description: Measures assertion effectiveness by running tests against controlled code mutations using PIT, Stryker or equivalent tooling. Use when investigating surviving mutants or strengthening weak tests. Do not use when generating input invariants or interpreting line coverage alone.
+description: "Use for assertion, effectiveness, mutations, PIT, surviving, mutants, strengthening. Do not use when generating input invariants or interpreting line coverage."
 ---
 
 # Mutation Testing

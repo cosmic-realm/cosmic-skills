@@ -1,6 +1,6 @@
 ---
 name: database-observability
-description: Designs engine-specific database diagnostics and health signals for query, lock, connection, replication and storage behavior. Use when instrumenting database health dashboards or diagnosing database-wide resource issues. Do not use when optimizing a specific SQL query or configuring general telemetry transport.
+description: "Use for diagnostics, signals, lock, connection, replication, database-wide, issues. Do not use when optimizing specific SQL or configuring telemetry transport."
 ---
 
 # Database Observability

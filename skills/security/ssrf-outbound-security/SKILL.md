@@ -1,6 +1,6 @@
 ---
 name: ssrf-outbound-security
-description: Secures application-initiated network requests through destination validation, egress boundaries and controlled redirects. Use when implementing or reviewing URL fetchers and outbound service integrations. Do not use when debugging general DNS/TLS connectivity or broad API reviews.
+description: "Use for application-initiated, requests, destination, egress, redirects, URL, fetchers. Do not use when DNS/TLS connectivity or broad API reviews."
 ---
 
 # SSRF and Outbound Security

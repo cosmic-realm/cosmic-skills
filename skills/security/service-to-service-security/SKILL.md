@@ -1,6 +1,6 @@
 ---
 name: service-to-service-security
-description: Designs workload authentication, mutual trust and application-level service authorization. Use when securing communication between backend services or asynchronous workers. Do not use when configuring cloud infrastructure roles or user sign-in.
+description: "Use for authentication, mutual, trust, securing, communication, asynchronous, workers. Do not use when cloud infrastructure roles or user sign-in."
 ---
 
 # Service-to-Service Security

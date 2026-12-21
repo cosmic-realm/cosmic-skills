@@ -1,6 +1,6 @@
 ---
 name: business-logic-security
-description: Protects application workflow invariants, transaction authorization and abuse-resistant business rules. Use when reviewing sensitive state transitions, payments, entitlements or quotas for security. Do not use when designing general transaction consistency or load testing.
+description: "Use for invariants, abuse-resistant, sensitive, transitions, payments, entitlements, quotas. Do not use when transaction consistency or load testing."
 ---
 
 # Business Logic Security

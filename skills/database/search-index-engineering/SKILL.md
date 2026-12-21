@@ -1,6 +1,6 @@
 ---
 name: search-index-engineering
-description: Designs text-search indexes, mappings, analyzers and reindex lifecycle with relevance and freshness checks. Use when implementing or operating Elasticsearch/OpenSearch full-text indexes. Do not use when building vector similarity indexes or RAG retrieval pipelines.
+description: "Use for mappings, analyzers, reindex, relevance, freshness, Elasticsearch/OpenSearch, full-text. Do not use when vector similarity indexes or RAG retrieval pipelines."
 ---
 
 # Search Index Engineering

@@ -1,6 +1,6 @@
 ---
 name: saas-cms-builder
-description: Plans a configurable multi-tenant CMS builder with content schemas, revisions, publishing workflows, media, permissions, and extensibility. Use when designing a CMS or no-code page/content platform. Do not use when the task is static website implementation or isolated upload/storage security.
+description: "Use for configurable, revisions, publishing, media, extensibility, no-code, page/content. Do not use when static website implementation or upload/storage security."
 ---
 
 # Saas Cms Builder

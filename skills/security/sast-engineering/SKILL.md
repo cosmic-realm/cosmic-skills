@@ -1,6 +1,6 @@
 ---
 name: sast-engineering
-description: Configures and validates static application security analysis rules, baselines and finding triage. Use when integrating or tuning CodeQL, Semgrep or comparable source security scanners. Do not use when manual security review or running application security scans.
+description: "Use for static, baselines, finding, CodeQL, Semgrep, comparable, scanners. Do not use when security review or running security scans."
 ---
 
 # SAST Engineering

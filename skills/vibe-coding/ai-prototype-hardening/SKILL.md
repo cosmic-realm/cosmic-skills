@@ -1,6 +1,6 @@
 ---
 name: ai-prototype-hardening
-description: Converts a generated proof of concept into a maintained application by replacing stubs and fragile paths. Use when improving a working-looking AI-generated prototype for real application behavior. Do not use when conducting an overall production readiness audit or designing a greenfield architecture.
+description: "Use for Converts, proof, concept, maintained, stubs, fragile, working-looking. Do not use when overall production readiness or designing greenfield architecture."
 ---
 
 # Ai Prototype Hardening

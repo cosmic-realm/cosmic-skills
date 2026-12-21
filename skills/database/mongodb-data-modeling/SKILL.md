@@ -1,6 +1,6 @@
 ---
 name: mongodb-data-modeling
-description: Designs MongoDB document schemas, aggregate boundaries, validation and access-pattern-driven indexes. Use when creating or changing MongoDB collection structures. Do not use when diagnosing existing MongoDB query performance or choosing relational schemas.
+description: "Use for document, schemas, aggregate, validation, access-pattern-driven, indexes, collection. Do not use when diagnosing MongoDB query or choosing relational schemas."
 ---
 
 # MongoDB Data Modeling

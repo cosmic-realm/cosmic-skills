@@ -1,6 +1,6 @@
 ---
 name: react-hooks
-description: Implements custom hooks and diagnoses dependencies, stale closures, subscriptions and cleanup. Use when React hook behavior, effect synchronization or reusable stateful logic is the main concern. Do not use when building component markup or designing a server-state cache.
+description: "Use for custom, stale, closures, subscriptions, effect, synchronization, stateful. Do not use when component markup or designing server-state cache."
 ---
 
 # React Hooks

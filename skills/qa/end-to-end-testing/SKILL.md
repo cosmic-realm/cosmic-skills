@@ -1,6 +1,6 @@
 ---
 name: end-to-end-testing
-description: Designs and verifies complete business journeys across UI, APIs, persistence and asynchronous effects. Use when proving a critical workflow integrates correctly across application layers. Do not use when writing isolated runner-specific tests or validating individual API contracts.
+description: "Use for journeys, effects, proving, critical, workflow, correctly, layers. Do not use when runner-specific tests or validating individual API."
 ---
 
 # End-to-End Testing

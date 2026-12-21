@@ -1,6 +1,6 @@
 ---
 name: rag-evaluation
-description: Score retrieval and answer grounding. Use when measuring RAG quality on labeled questions. Do not use when building the index.
+description: "Use for Score, answer, grounding, measuring, quality, on, labeled. Do not use when index."
 ---
 
 # RAG Evaluation

@@ -1,6 +1,6 @@
 ---
 name: postgresql-schema-design
-description: Implements PostgreSQL-specific tables, types, constraints, schemas and indexes from application requirements. Use when creating or reviewing PostgreSQL physical schemas. Do not use when performing online migration or diagnosing existing query plans.
+description: "Use for PostgreSQL-specific, types, constraints, indexes, requirements, physical, schemas. Do not use when online migration or diagnosing query plans."
 ---
 
 # PostgreSQL Schema Design

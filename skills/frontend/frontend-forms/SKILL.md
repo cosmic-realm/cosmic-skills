@@ -1,6 +1,6 @@
 ---
 name: frontend-forms
-description: Implements accessible forms, field arrays, validation, submission, server-error mapping and unsaved drafts. Use when designing or fixing frontend form interactions and validation states. Do not use when implementing backend validation rules or generic network transport.
+description: "Use for field, arrays, submission, unsaved, drafts, form, states. Do not use when backend validation rules or generic network transport."
 ---
 
 # Frontend Forms

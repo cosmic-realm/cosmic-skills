@@ -1,6 +1,6 @@
 ---
 name: playwright-testing
-description: Implements resilient Playwright browser tests, fixtures, locators, assertions and diagnostics. Use when writing or debugging Playwright-specific test code and configuration. Do not use when choosing business workflow coverage or a different browser framework.
+description: "Use for resilient, fixtures, locators, assertions, diagnostics, Playwright-specific, configuration. Do not use when choosing business workflow or different browser framework."
 ---
 
 # Playwright Testing

@@ -1,6 +1,6 @@
 ---
 name: a2a-agent-communication
-description: Design interoperable remote task handoffs. Use when connecting independent agents via A2A. Do not use when calling an MCP tool.
+description: "Use for interoperable, remote, handoffs, connecting, independent, agents, via. Do not use when calling MCP tool."
 ---
 
 # A2A Agent Communication

@@ -1,6 +1,6 @@
 ---
 name: web-accessibility
-description: Implements and audits accessible interaction, semantics, focus, contrast and WCAG criteria. Use when repairing keyboard or assistive technology barriers or reviewing conformance. Do not use when the main task is visual design or basic markup unrelated to accessibility.
+description: "Use for focus, contrast, WCAG, keyboard, assistive, barriers, conformance. Do not use when visual design or markup to accessibility."
 ---
 
 # Web Accessibility

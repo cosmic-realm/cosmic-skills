@@ -1,6 +1,6 @@
 ---
 name: a2a-conformance-testing
-description: Verifies version-matched A2A interoperability and task lifecycle contracts. Use when testing an existing A2A client or server implementation. Do not use when designing remote agent communication from scratch.
+description: "Use for version-matched, interoperability, contracts, client, server. Do not use when remote agent communication from scratch."
 ---
 
 # A2A Conformance Testing

@@ -1,6 +1,6 @@
 ---
 name: expressjs-engineering
-description: Implements Express.js API routing, middleware, request validation, error handling and secure proxy behavior. Use when adding or debugging Express HTTP handlers. Do not use when the task is generic Node process management or FastAPI endpoints.
+description: "Use for Express.js, middleware, request, proxy, Express, HTTP, handlers. Do not use when generic Node process or FastAPI endpoints."
 ---
 
 # Expressjs Engineering

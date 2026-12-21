@@ -17,6 +17,7 @@
     "SECURITY.md",
     "SOURCES.md",
     "bin/adapters.js",
+    "bin/detect.js",
     "bin/doctor.js",
     "bin/install.js",
     "bin/integrity.js",
@@ -105,6 +106,7 @@
     "evals/scorers/outcomes.js",
     "evals/scorers/regressions.js",
     "evals/scorers/routing.js",
+    "mcp/server.js",
     "packs/packs.json",
     "registry/agents.json",
     "registry/audit-hardening-migration.json",
@@ -418,7 +420,7 @@
   },
   "scripts": {
     "verify": "node scripts/verify.js",
-    "test": "node scripts/verify.js && node --test test/*.test.js",
+    "test": "node scripts/verify.js && node --test test",
     "package:smoke": "node scripts/package-smoke.js",
     "context:audit": "node context/cli.js audit",
     "context:plan": "node context/cli.js plan",
@@ -455,7 +457,8 @@
     "sandbox:validate": "node evals/sandbox/cli.js validate",
     "sandbox:preflight": "node evals/sandbox/cli.js preflight",
     "sandbox:probe": "node evals/sandbox/cli.js probe",
-    "sandbox:ci-probe": "node evals/sandbox/cli.js ci-probe"
+    "sandbox:ci-probe": "node evals/sandbox/cli.js ci-probe",
+    "mcp": "node bin/install.js --mcp"
   },
   "devDependencies": {
     "yaml": "2.9.1"

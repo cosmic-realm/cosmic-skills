@@ -1,6 +1,6 @@
 ---
 name: code-review
-description: Reviews backend code changes for correctness, security, data integrity, performance, maintainability, and test quality. Use before merging or releasing changes. Do not use when the task is feature implementation or specialist API security assessment.
+description: "Use for backend, correctness, integrity, performance, quality, merging, releasing. Do not use when feature implementation or specialist API security."
 ---
 
 # Code Review

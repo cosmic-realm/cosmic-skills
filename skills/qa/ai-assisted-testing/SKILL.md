@@ -1,6 +1,6 @@
 ---
 name: ai-assisted-testing
-description: Uses generative AI to draft, review and improve software test cases, scripts, data and defect analysis with independent verification. Use when applying AI to the QA lifecycle of an existing application. Do not use when evaluating an agent's tool trajectory or measuring RAG retrieval and grounding.
+description: "Use for Uses, generative, draft, improve, scripts, defect, applying. Do not use when evaluating agent's tool or measuring RAG retrieval."
 ---
 
 # AI-Assisted Testing

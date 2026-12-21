@@ -6,8 +6,8 @@
 
 | Skill | Scope |
 |---|---|
-| [backend-architecture](backend-architecture/SKILL.md) | Designs maintainable Java backend architecture, module boundaries, dependency direction, and production trade-offs. Use when creating or refactoring backend services, modules, or system boundaries. Do not use when the task is single-defect debugging or end-to-end distributed system design. |
-| [system-design](system-design/SKILL.md) | Designs scalable backend systems by analysing capacity, APIs, storage, caching, queues, consistency, and failure modes. Use for system design interviews or real architecture proposals. Do not use when the task is local code edits or algorithm practice. |
+| [backend-architecture](backend-architecture/SKILL.md) | Use for Java, dependency, trade-offs. Do not use when single-defect debugging or end-to-end distributed system. |
+| [system-design](system-design/SKILL.md) | Use for by, analysing, caching, queues, modes, interviews, proposals. Do not use when local code edits or algorithm practice. |
 
 ## Validation and routing
 

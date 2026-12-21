@@ -1,6 +1,6 @@
 ---
 name: llm-conversation-engineering
-description: Designs product conversation state and session continuity across model calls. Use when implementing multi-turn chat history and conversation lifecycle. Do not use when persisting long-term agent memories or checkpointing workflow execution.
+description: "Use for product, session, continuity, calls, multi-turn, chat, history. Do not use when persisting long-term agent or checkpointing workflow execution."
 ---
 
 # Llm Conversation Engineering

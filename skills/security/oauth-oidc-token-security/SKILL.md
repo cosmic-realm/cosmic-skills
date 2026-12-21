@@ -1,6 +1,6 @@
 ---
 name: oauth-oidc-token-security
-description: Hardens OAuth/OIDC token issuance, validation, refresh and revocation boundaries. Use when reviewing token trust, OAuth flow security or resource-server token validation. Do not use when building initial sign-in UX or general role authorization.
+description: "Use for issuance, refresh, revocation, trust, resource-server, validation. Do not use when initial sign-in UX or role authorization."
 ---
 
 # OAuth OIDC and Token Security

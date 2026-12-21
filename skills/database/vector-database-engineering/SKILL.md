@@ -1,6 +1,6 @@
 ---
 name: vector-database-engineering
-description: Designs and tunes vector storage, approximate similarity indexes, filtering and embedding lifecycle. Use when choosing or optimizing pgvector or a dedicated vector database. Do not use when designing RAG answer grounding or text-search analyzers.
+description: "Use for storage, approximate, similarity, indexes, filtering, embedding, pgvector. Do not use when RAG answer grounding or text-search analyzers."
 ---
 
 # Vector Database Engineering

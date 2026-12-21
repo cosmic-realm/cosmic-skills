@@ -1,6 +1,6 @@
 ---
 name: llm-release-engineering
-description: Promotes versioned model, prompt and retrieval configurations using evidence and rollback gates. Use when releasing AI behavior changes into production. Do not use when building generic CI pipelines or authoring prompt versions.
+description: "Use for Promotes, versioned, prompt, configurations, rollback, gates, releasing. Do not use when generic CI pipelines or authoring prompt versions."
 ---
 
 # Llm Release Engineering

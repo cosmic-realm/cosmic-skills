@@ -1,6 +1,6 @@
 ---
 name: disaster-recovery-engineering
-description: Plans and verifies backups, restore, failover and failback against business RTO and RPO objectives. Use when designing or rehearsing recovery from data loss or regional failure. Do not use when mitigating an active incident or injecting faults for a resilience hypothesis.
+description: "Use for backups, failback, RTO, RPO, rehearsing, loss, regional. Do not use when mitigating active incident or injecting faults for."
 ---
 
 # Disaster Recovery Engineering

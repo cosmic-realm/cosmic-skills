@@ -1,6 +1,6 @@
 ---
 name: testing-testcontainers
-description: Builds layered Java backend tests with JUnit, Spring test slices, Testcontainers, contract tests, and realistic database/cache dependencies. Use when adding or reviewing tests. Do not use when the task is unit-level TDD loop or release-readiness audit.
+description: "Use for layered, JUnit, slices, contract, realistic, database/cache, dependencies. Do not use when unit-level TDD loop or release-readiness audit."
 ---
 
 # Testing Testcontainers

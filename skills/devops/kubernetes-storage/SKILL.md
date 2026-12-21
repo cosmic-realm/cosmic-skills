@@ -1,6 +1,6 @@
 ---
 name: kubernetes-storage
-description: Designs and troubleshoots persistent volume claims, CSI storage, StatefulSet data lifecycle and snapshot recovery. Use when a Kubernetes workload needs durable storage or has volume attach, mount or capacity issues. Do not use when designing application database schema or organization-wide recovery strategy.
+description: "Use for troubleshoots, persistent, CSI, StatefulSet, volume, attach, mount. Do not use when database schema or organization-wide recovery strategy."
 ---
 
 # Kubernetes Storage

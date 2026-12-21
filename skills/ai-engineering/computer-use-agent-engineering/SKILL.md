@@ -1,6 +1,6 @@
 ---
 name: computer-use-agent-engineering
-description: Builds bounded visual browser or desktop agent control with user confirmation. Use when implementing a computer-use agent for authorized UI operations. Do not use when writing ordinary browser test automation or generic agent sandboxing.
+description: "Use for bounded, visual, desktop, user, confirmation, authorized, UI. Do not use when browser test automation or generic agent sandboxing."
 ---
 
 # Computer Use Agent Engineering

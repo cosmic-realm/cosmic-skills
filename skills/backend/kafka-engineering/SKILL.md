@@ -1,6 +1,6 @@
 ---
 name: kafka-engineering
-description: Implements Apache Kafka topic, producer and consumer reliability, offsets, partitions and rebalancing. Use when configuring Kafka clients or Spring Kafka message transport. Do not use when processing event-time windows or RabbitMQ queues.
+description: "Use for Apache, topic, producer, offsets, partitions, rebalancing, message. Do not use when processing event-time windows or RabbitMQ queues."
 ---
 
 # Kafka Engineering

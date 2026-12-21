@@ -1,6 +1,6 @@
 ---
 name: saas-multi-tenancy
-description: Designs tenant-aware SaaS data isolation, organization membership, context propagation, quotas, provisioning, and lifecycle operations. Use for B2B SaaS or multi-organization features. Do not use when the task is single-tenant application design or subscription entitlement modelling alone.
+description: "Use for membership, context, propagation, quotas, provisioning, B2B, multi-organization. Do not use when single-tenant design or subscription entitlement modelling."
 ---
 
 # Saas Multi Tenancy

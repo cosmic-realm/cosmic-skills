@@ -1,6 +1,6 @@
 ---
 name: background-jobs-scheduling
-description: Designs reliable scheduled and background jobs in Spring with locking, retries, idempotency, time zones, job state and observability. Use for scheduled integrations, CMS publishing, billing runs, cleanup, or async processing. Do not use when the task is event-stream architecture or ordinary synchronous request handling.
+description: "Use for zones, observability, scheduled, CMS, publishing, billing, async. Do not use when event-stream architecture or synchronous request handling."
 ---
 
 # Background Jobs Scheduling

@@ -1,6 +1,6 @@
 ---
 name: frontend-realtime
-description: Implements browser WebSocket, server-sent events and streaming interactions with lifecycle, reconnect and reconciliation. Use when wiring live frontend updates or handling disconnection, duplicates or stale events. Do not use when designing backend event infrastructure or agent orchestration.
+description: "Use for WebSocket, server-sent, reconnect, updates, disconnection, duplicates, stale. Do not use when backend event infrastructure or agent orchestration."
 ---
 
 # Frontend Realtime

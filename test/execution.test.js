@@ -14,7 +14,7 @@ const id=p.schedule[0].sessionId,rid=hash('request');
 const u={requestId:rid,complete:true,inputTokens:3,outputTokens:2,reasoningTokens:1,totalTokens:5,billedMicroUsd:0};
 function temp(t){const d=fs.mkdtempSync(path.join(os.tmpdir(),'cosmic-test-'));t.after(()=>fs.rmSync(d,{recursive:true,force:true}));return d;}
 function begin(t){const d=temp(t),l=ledger(d,p,m);l.begin(id);return {d,l};}
-test('P7 invariant preservation and all catalog counts',()=>{const r=baseline();assert.equal(r.mode,'invariant-checks');assert.deepEqual(r.counts,{skills:284,packs:58,agents:6,profiles:5});});
+test('P7 invariant preservation and all catalog counts',()=>{const r=baseline();assert.equal(r.mode,'invariant-checks');assert.deepEqual(r.counts,{skills:284,packs:58,agents:6,profiles:7});});
 test('CLI rejects all live commands and extra arguments',()=>{assert.throws(()=>main(['live']));assert.throws(()=>main(['rehearse','--live']));});
 test('custody domain separation, salt and tamper',()=>{const b=Buffer.from('synthetic'),s=Buffer.alloc(32,3),h=commitment('task',b,s);assert.ok(match('task',b,s,h));assert.ok(!match('oracle',b,s,h));assert.ok(!match('task',Buffer.from('changed'),s,h));assert.throws(()=>commitment('task',b,Buffer.alloc(1)));});
 test('usage rejects unknown incomplete or malformed values',()=>{for(const x of [{...u,complete:false},{...u,reasoningTokens:3},{...u,totalTokens:6},{...u,inputTokens:-1},{...u,billedMicroUsd:0.5}])assert.throws(()=>reconcile(x,5));assert.throws(()=>reconcile(u,4));assert.equal(reconcile(u,5).tokens,5);});

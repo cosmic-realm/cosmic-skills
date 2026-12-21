@@ -1,6 +1,6 @@
 ---
 name: kubernetes-scaling-scheduling
-description: Diagnoses and configures Kubernetes resource sizing, autoscaling, placement and disruption constraints. Use when workloads are pending, evicted, underprovisioned or need autoscaling. Do not use when forecasting overall service demand or debugging network routing.
+description: "Use for sizing, placement, disruption, pending, evicted, underprovisioned, autoscaling. Do not use when forecasting overall service or debugging network routing."
 ---
 
 # Kubernetes Scaling and Scheduling

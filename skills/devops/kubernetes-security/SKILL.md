@@ -1,6 +1,6 @@
 ---
 name: kubernetes-security
-description: Hardens Kubernetes workload and control-plane access using RBAC, Pod Security Standards, admission and isolation. Use when reviewing Kubernetes permissions, workload identities or runtime security controls. Do not use when designing cloud IAM or writing general infrastructure policy tests.
+description: "Use for control-plane, RBAC, Pod, Standards, admission, permissions, identities. Do not use when cloud IAM or writing infrastructure policy."
 ---
 
 # Kubernetes Security

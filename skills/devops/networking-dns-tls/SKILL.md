@@ -1,6 +1,6 @@
 ---
 name: networking-dns-tls
-description: Diagnoses host and cloud connectivity across routing, DNS, transport, TLS, reverse proxies and load balancers. Use when a service endpoint cannot be resolved or reached or has certificate errors. Do not use when the problem is Kubernetes-specific service routing or browser CORS.
+description: "Use for reverse, proxies, balancers, cannot, resolved, reached, certificate. Do not use when problem is Kubernetes-specific or browser CORS."
 ---
 
 # Networking DNS and TLS

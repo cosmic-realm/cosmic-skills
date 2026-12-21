@@ -1,6 +1,6 @@
 ---
 name: redis-cluster-operations
-description: Plans Redis topology, replication, failover, slot placement, persistence and safe cluster changes. Use when operating Redis Cluster or Sentinel deployments. Do not use when designing application cache keys and TTLs.
+description: "Use for replication, failover, slot, placement, operating, Sentinel, deployments. Do not use when cache keys and TTLs."
 ---
 
 # Redis Cluster Operations

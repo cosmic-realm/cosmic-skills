@@ -1,6 +1,6 @@
 ---
 name: regression-testing
-description: Selects and maintains smoke, sanity and regression suites based on change impact and prior failures. Use when deciding what to retest after a change or release. Do not use when choosing repository-wide CI workflow mechanics or diagnosing a flaky individual test.
+description: "Use for smoke, sanity, suites, prior, deciding, what, retest. Do not use when choosing repository-wide CI or diagnosing flaky individual."
 ---
 
 # Regression Testing

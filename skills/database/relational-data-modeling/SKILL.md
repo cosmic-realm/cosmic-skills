@@ -1,6 +1,6 @@
 ---
 name: relational-data-modeling
-description: Designs vendor-neutral logical relational models, entity relationships and enforceable data invariants. Use when turning domain requirements into a logical relational schema. Do not use when choosing engine-specific types or optimizing existing queries.
+description: "Use for vendor-neutral, entity, relationships, enforceable, turning, domain, logical. Do not use when choosing engine-specific types or optimizing queries."
 ---
 
 # Relational Data Modeling

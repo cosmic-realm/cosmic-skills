@@ -1,6 +1,6 @@
 ---
 name: saas-tenant-isolation-testing
-description: Verifies cross-tenant and role boundaries across application data, caches, files, background work and UI. Use when testing multi-tenant isolation as an end-to-end QA requirement. Do not use when designing multi-tenant architecture or performing a broad API threat review.
+description: "Use for role, caches, files, background, as, end-to-end, requirement. Do not use when multi-tenant architecture or performing broad API."
 ---
 
 # SaaS Tenant Isolation Testing

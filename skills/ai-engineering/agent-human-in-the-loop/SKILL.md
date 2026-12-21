@@ -1,6 +1,6 @@
 ---
 name: agent-human-in-the-loop
-description: Implements human review gates with bound approval artifacts and safe continuation. Use when adding approval or rejection steps to agent actions. Do not use when mapping an entire business process or implementing generic policy hooks.
+description: "Use for bound, artifacts, continuation, approval, rejection, steps, actions. Do not use when mapping entire business or implementing generic policy."
 ---
 
 # Agent Human In The Loop

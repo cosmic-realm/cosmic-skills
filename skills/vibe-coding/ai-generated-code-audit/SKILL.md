@@ -1,6 +1,6 @@
 ---
 name: ai-generated-code-audit
-description: Reviews AI-produced patches for fabricated behavior unnecessary code and unsupported assumptions using independent evidence. Use when auditing an AI-generated change before approval. Do not use when performing ordinary general code review or a focused security assessment.
+description: "Use for AI-produced, patches, fabricated, unnecessary, unsupported, assumptions, approval. Do not use when code review or focused security assessment."
 ---
 
 # Ai Generated Code Audit

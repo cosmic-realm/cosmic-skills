@@ -1,6 +1,6 @@
 ---
 name: subscription-entitlements
-description: Models SaaS plans, subscriptions, trials, billing state, entitlements, feature limits, and webhook-driven lifecycle changes. Use when implementing subscription-based SaaS access control. Do not use when the task is authentication implementation or rate limits unrelated to plans.
+description: "Use for subscriptions, trials, billing, limits, webhook-driven, subscription-based, SaaS. Do not use when authentication implementation or rate limits to."
 ---
 
 # Subscription Entitlements

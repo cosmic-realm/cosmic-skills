@@ -1,6 +1,6 @@
 ---
 name: accessibility-testing
-description: Designs and executes accessibility regression checks using automated scanning and manual assistive-technology scenarios. Use when validating accessibility of rendered product journeys with test evidence. Do not use when implementing accessibility fixes or choosing visual design.
+description: "Use for executes, automated, manual, assistive-technology, scenarios, rendered, journeys. Do not use when accessibility fixes or choosing visual design."
 ---
 
 # Accessibility Testing

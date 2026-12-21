@@ -1,6 +1,6 @@
 ---
 name: authentication-sso
-description: Implements authentication and enterprise identity integration with Spring Security, OAuth 2.0, OpenID Connect, SSO, and social login. Use when building sign-in, account linking, or identity-provider integration. Do not use when the task is tenant authorization or general Spring request authorization.
+description: "Use for OAuth, OpenID, Connect, social, sign-in, account, linking. Do not use when tenant authorization or Spring request authorization."
 ---
 
 # Authentication Sso

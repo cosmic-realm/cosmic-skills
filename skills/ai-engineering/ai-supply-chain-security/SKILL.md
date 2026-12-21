@@ -1,6 +1,6 @@
 ---
 name: ai-supply-chain-security
-description: Review provenance of AI artifacts. Use when admitting models, plugins or datasets. Do not use when reviewing runtime tool grants.
+description: "Use for Review, provenance, artifacts, admitting, plugins, datasets. Do not use when runtime tool grants."
 ---
 
 # AI Supply Chain Security

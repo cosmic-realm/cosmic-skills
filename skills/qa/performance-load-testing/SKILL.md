@@ -1,6 +1,6 @@
 ---
 name: performance-load-testing
-description: Designs and runs bounded load, stress, spike and soak tests using k6, JMeter or equivalent tools. Use when verifying system throughput, latency and reliability under an agreed workload. Do not use when profiling a single application's internals or injecting infrastructure faults.
+description: "Use for stress, spike, soak, k6, JMeter, throughput, agreed. Do not use when profiling single application's or injecting infrastructure faults."
 ---
 
 # Performance Load Testing

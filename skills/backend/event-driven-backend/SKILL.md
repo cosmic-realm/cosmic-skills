@@ -1,6 +1,6 @@
 ---
 name: event-driven-backend
-description: Designs asynchronous backend workflows with event contracts, outbox, idempotent consumers, ordering, retries, and dead-letter handling. Use when adding queues, streams, or event-driven integrations. Do not use when the task is cron-style jobs or synchronous external API calls.
+description: "Use for outbox, idempotent, consumers, ordering, dead-letter, queues, streams. Do not use when cron-style jobs or synchronous external API."
 ---
 
 # Event Driven Backend

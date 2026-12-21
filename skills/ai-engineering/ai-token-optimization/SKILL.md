@@ -1,6 +1,6 @@
 ---
 name: ai-token-optimization
-description: Reduces LLM token consumption and latency through prompt caching, context selection, compact outputs, model routing, and measurement. Use when optimizing AI coding or product-agent cost without degrading quality. Do not use when the task is database query tuning or JVM performance investigations.
+description: "Use for Reduces, LLM, consumption, latency, caching, compact, degrading. Do not use when database query tuning or JVM performance investigations."
 ---
 
 # Ai Token Optimization

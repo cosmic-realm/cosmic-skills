@@ -1,6 +1,6 @@
 ---
 name: object-storage-engineering
-description: Implements S3-compatible object storage clients, private buckets, multipart transfers, lifecycle and tenant-scoped object operations. Use when integrating S3 or MinIO object storage. Do not use when the primary task is upload threat modeling or relational persistence.
+description: "Use for S3-compatible, private, buckets, multipart, transfers, S3, MinIO. Do not use when upload threat modeling or relational persistence."
 ---
 
 # Object Storage Engineering

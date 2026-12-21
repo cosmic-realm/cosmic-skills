@@ -1,6 +1,6 @@
 ---
 name: mongodb-query-optimization
-description: Improves MongoDB find and aggregation workloads using explain statistics, index selectivity and measured execution. Use when diagnosing slow MongoDB queries or aggregations. Do not use when choosing initial document schema or operating shard topology.
+description: "Use for Improves, find, aggregation, explain, statistics, selectivity, aggregations. Do not use when choosing initial document or operating shard topology."
 ---
 
 # MongoDB Query Optimization

@@ -1,6 +1,6 @@
 ---
 name: ai-content-safety
-description: Implements application content-safety classification and escalation workflows. Use when moderating AI inputs or outputs against a documented usage policy. Do not use when validating JSON output or reviewing general AI governance.
+description: "Use for classification, escalation, moderating, inputs, outputs, documented, usage. Do not use when validating JSON output or reviewing AI governance."
 ---
 
 # Ai Content Safety

@@ -1,6 +1,6 @@
 ---
 name: agent-skills-engineering
-description: Authors portable task-specific agent skill packages with routing and measurable workflow gates. Use when creating or maintaining SKILL.md based capabilities. Do not use when planning a product feature or configuring agent prompts alone.
+description: "Use for portable, packages, measurable, gates, maintaining, SKILL.md, capabilities. Do not use when planning product feature or configuring agent prompts."
 ---
 
 # Agent Skills Engineering

@@ -1,10 +1,12 @@
 # P3: Context and token optimization
 
-This additive layer preserves all 272 canonical skills, their checksums, 57 packs,
-P0 installation integrity, P1 evaluation fixtures, and P2 agent targets. It does
-not install a router, change agent configuration, launch a model, publish
-packages, or apply description/compression proposals. The default installer still
-selects the original four targets and complete catalogue.
+This additive layer covers all 284 canonical skills, their checksums, 58 packs,
+P0 installation integrity, P1 evaluation fixtures, and P2 agent targets. Canonical
+frontmatter descriptions are compact (~7,843 estimated metadata tokens across all
+284 skills, down from 13,887 — 43.5% reduction), scoped workspace profiles cut
+discovery metadata by ~81%–88% further, `--auto` detects project stacks
+automatically, and `--mcp` provides a ~225-token on-demand MCP skill router. The default no-flag installer still selects the original four
+targets and complete catalogue for backward compatibility.
 
 ## Measurement and review
 
@@ -49,11 +51,13 @@ node bin/install.js --tool codex --profile java-saas
 node bin/install.js --tool codex --profile agent-rag --doctor --json
 ```
 
-Profiles are explicit, additive unions of existing packs, not new packs or skill
-copies. `complete` covers the entire catalogue; `java-saas`, `frontend-delivery`,
-`agent-rag`, and `production-platform` are optional starter scopes. Combine a
-profile with a `--skill` subset; do not combine with `--pack`, uninstall or
-recovery. Changing profiles never removes an existing skill. Use explicit P2
+Profiles are explicit, additive unions of existing packs with optional `include`
+and `exclude` skill refinements, not skill copies. `complete` covers the entire
+catalogue; `java-saas`, `node-backend`, `python-ai-backend`, `frontend-delivery`,
+`agent-rag`, and `production-platform` are starter workspace scopes. Use
+`--recommend` to preview stack detection or `--auto` to install only detected
+workspace skills. Combine a profile with a `--skill` subset; do not combine with
+`--pack`, uninstall or recovery. Changing profiles never removes an existing skill. Use explicit P2
 uninstall commands and shared-directory confirmation for intentional removals.
 Existing ownership, checksum and transaction controls still apply. A profile
 is not a guarantee that all tasks in the workspace are covered: broaden when
@@ -78,7 +82,7 @@ mentions and explicit `--include name,name` are signals; explicit selection is
 retained beyond the display limit. Negative overlap is a warning, not a hard
 rule; related entries are suggestions from the P1 graph, never automatic
 dependencies. Empty/tied/negative-overlap results require review. Increase
-`--limit` (up to 272), broaden profiles, or invoke a known skill explicitly.
+`--limit` (up to 284), broaden profiles, or invoke a known skill explicitly.
 Prompts are data only; no prompt paths are read, commands executed, or prompt text
 echoed in the report. Use synthetic task text rather than private logs.
 
@@ -96,7 +100,7 @@ supports evaluating relevance rather than maximizing prompt size.
 
 `node context/cli.js import-counts --file /local/counts.json` validates a JSON
 envelope with schema_version 1, kind external-local-tokenizer-counts, tokenizer,
-version, encoding, artifact_sha256, and all 272 skill rows. Each row requires
+version, encoding, artifact_sha256, and all 284 skill rows. Each row requires
 name, source_sha256, metadata_sha256, body_sha256, metadataTokens and bodyTokens.
 Measure the exact strings defined in measurement.js with a separately verified
 local tokenizer, e.g. a pinned [tiktoken](https://github.com/openai/tiktoken)

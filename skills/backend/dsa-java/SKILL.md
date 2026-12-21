@@ -1,6 +1,6 @@
 ---
 name: dsa-java
-description: Solves and explains data structures and algorithms in Java with complexity analysis, edge cases, and test-driven verification. Use for DSA practice, interviews, or algorithm implementation. Do not use when the task is database modelling or ordinary backend feature implementation.
+description: "Use for algorithms, complexity, edge, test-driven, practice, interviews, algorithm. Do not use when database modelling or backend feature implementation."
 ---
 
 # Dsa Java

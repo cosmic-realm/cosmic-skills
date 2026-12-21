@@ -1,6 +1,6 @@
 ---
 name: spec-change-control
-description: Maintains versioned feature specification changes and reconciles downstream plans and acceptance evidence. Use when revising approved requirements after planning or implementation has begun. Do not use when drafting a first specification or decomposing unchanged requirements.
+description: "Use for Maintains, reconciles, downstream, revising, approved, after, begun. Do not use when drafting first specification or decomposing unchanged requirements."
 ---
 
 # Spec Change Control

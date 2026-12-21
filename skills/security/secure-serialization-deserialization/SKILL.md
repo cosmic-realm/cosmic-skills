@@ -1,6 +1,6 @@
 ---
 name: secure-serialization-deserialization
-description: Hardens application parsing and object serialization with safe formats, schemas and resource bounds. Use when handling untrusted serialized objects or complex structured payloads. Do not use when designing API contracts generally or fuzzing a parser.
+description: "Use for formats, bounds, untrusted, serialized, objects, complex, payloads. Do not use when API contracts generally or fuzzing parser."
 ---
 
 # Secure Serialization and Deserialization

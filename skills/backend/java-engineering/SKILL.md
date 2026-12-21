@@ -1,6 +1,6 @@
 ---
 name: java-engineering
-description: Applies modern Java language, concurrency, collections, JVM, and maintainability practices. Use when writing, reviewing, or optimizing Java application code. Do not use when the task is Spring framework configuration or ORM persistence mapping.
+description: "Use for language, concurrency, collections, JVM. Do not use when Spring configuration or ORM persistence mapping."
 ---
 
 # Java Engineering

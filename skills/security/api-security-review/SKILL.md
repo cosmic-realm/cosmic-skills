@@ -1,6 +1,6 @@
 ---
 name: api-security-review
-description: Reviews APIs for broken object-level authorization, authentication failures, excessive data exposure, injection, SSRF, and abuse controls. Use before exposing or changing API endpoints. Do not use when the task is general code-quality review or identity-provider integration implementation.
+description: "Use for broken, excessive, exposure, SSRF, abuse, exposing, endpoints. Do not use when code-quality review or identity-provider integration implementation."
 ---
 
 # Api Security Review

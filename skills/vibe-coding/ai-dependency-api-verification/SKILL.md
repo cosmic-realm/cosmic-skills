@@ -1,6 +1,6 @@
 ---
 name: ai-dependency-api-verification
-description: Verifies AI-proposed library identities versions imports and API signatures before adopting code. Use when checking generated code for fabricated dependencies or unsupported API calls. Do not use when scanning known dependency vulnerabilities or choosing a generic documentation source.
+description: "Use for AI-proposed, imports, signatures, adopting, checking, fabricated, unsupported. Do not use when scanning known dependency or choosing generic documentation."
 ---
 
 # Ai Dependency Api Verification

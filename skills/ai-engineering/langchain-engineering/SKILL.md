@@ -1,6 +1,6 @@
 ---
 name: langchain-engineering
-description: Implements LangChain model adapters, prompt composition, tool schemas, structured outputs and retrieval pipelines. Use when implementing LangChain library integrations. Do not use when the primary task is LangGraph state persistence or provider-neutral RAG design.
+description: "Use for adapters, prompt, composition, outputs, pipelines, library, integrations. Do not use when LangGraph state persistence or provider-neutral RAG design."
 ---
 
 # Langchain Engineering

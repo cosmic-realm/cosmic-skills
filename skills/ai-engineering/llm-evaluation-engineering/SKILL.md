@@ -1,6 +1,6 @@
 ---
 name: llm-evaluation-engineering
-description: Builds repeatable outcome-based evaluations for non-agent LLM application responses. Use when comparing model or prompt quality for text and structured outputs. Do not use when scoring retrieval grounding or multi-step tool trajectories.
+description: "Use for repeatable, outcome-based, evaluations, non-agent, responses, comparing, outputs. Do not use when scoring retrieval grounding or multi-step tool trajectories."
 ---
 
 # Llm Evaluation Engineering

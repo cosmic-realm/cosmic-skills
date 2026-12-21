@@ -1,6 +1,6 @@
 ---
 name: document-parsing-ocr
-description: Extracts document text, layout and tables into provenance-rich intermediate records. Use when preparing PDFs or scans for search and ingestion. Do not use when selecting chunk boundaries or reasoning over images in user conversations.
+description: "Use for Extracts, provenance-rich, intermediate, records, preparing, PDFs, scans. Do not use when selecting chunk boundaries or reasoning over images."
 ---
 
 # Document Parsing Ocr

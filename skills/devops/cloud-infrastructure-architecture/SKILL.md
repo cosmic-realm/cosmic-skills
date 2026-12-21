@@ -1,6 +1,6 @@
 ---
 name: cloud-infrastructure-architecture
-description: Designs cloud workload topology, managed services, network isolation, availability and operational tradeoffs. Use when choosing a cloud infrastructure design for an application. Do not use when writing a specific IaC module or optimizing an existing cost report.
+description: "Use for topology, managed, network, availability, operational, tradeoffs, design. Do not use when specific IaC module or optimizing cost report."
 ---
 
 # Cloud Infrastructure Architecture

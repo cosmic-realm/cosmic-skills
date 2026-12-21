@@ -1,6 +1,6 @@
 ---
 name: change-verification-evidence
-description: Assembles revision-bound build test runtime and acceptance evidence for a development change. Use when documenting what was actually verified before handing off or reviewing code. Do not use when designing QA strategy or running production-readiness assessments.
+description: "Use for Assembles, revision-bound, documenting, what, actually, handing, off. Do not use when QA strategy or running production-readiness assessments."
 ---
 
 # Change Verification Evidence

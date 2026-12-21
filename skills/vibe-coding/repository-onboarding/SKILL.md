@@ -1,6 +1,6 @@
 ---
 name: repository-onboarding
-description: Produces an evidence-based repository orientation and verified entry-point map for a new contributor or coding agent. Use when starting work in an unfamiliar repository before choosing implementation files. Do not use when optimizing context for an already understood task or designing architecture.
+description: "Use for orientation, entry-point, map, contributor, starting, unfamiliar, files. Do not use when optimizing context for or designing architecture."
 ---
 
 # Repository Onboarding

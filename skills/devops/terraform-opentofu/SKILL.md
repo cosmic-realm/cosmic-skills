@@ -1,6 +1,6 @@
 ---
 name: terraform-opentofu
-description: Builds and reviews declarative infrastructure modules, state handling, drift and safe execution plans. Use when authoring or changing Terraform or OpenTofu configuration. Do not use when designing cloud architecture or configuring server software.
+description: "Use for declarative, infrastructure, state, drift, execution, authoring, configuration. Do not use when cloud architecture or configuring server software."
 ---
 
 # Terraform and OpenTofu

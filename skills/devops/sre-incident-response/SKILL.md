@@ -1,6 +1,6 @@
 ---
 name: sre-incident-response
-description: Coordinate impact assessment and recovery. Use when an active outage needs mitigation. Do not use when planning a resilience drill.
+description: "Use for Coordinate, impact, assessment, recovery, active, outage, mitigation. Do not use when planning resilience drill."
 ---
 
 # SRE Incident Response

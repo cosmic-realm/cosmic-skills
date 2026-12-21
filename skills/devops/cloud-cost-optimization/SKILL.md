@@ -1,6 +1,6 @@
 ---
 name: cloud-cost-optimization
-description: Analyzes cloud resource cost allocation, utilization, unit economics and rightsizing opportunities. Use when optimizing existing cloud spend using usage and billing evidence. Do not use when choosing infrastructure topology or forecasting capacity for reliability.
+description: "Use for allocation, utilization, economics, rightsizing, opportunities, spend, billing. Do not use when choosing infrastructure topology or forecasting capacity for."
 ---
 
 # Cloud Cost Optimization

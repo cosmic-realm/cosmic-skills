@@ -1,6 +1,6 @@
 ---
 name: mcp-authorization-engineering
-description: Implements version-aware MCP transport authorization and per-operation enforcement. Use when securing protected MCP clients and servers. Do not use when implementing MCP tool schemas or generic application login.
+description: "Use for version-aware, per-operation, enforcement, securing, protected, clients, servers. Do not use when MCP tool schemas or generic login."
 ---
 
 # Mcp Authorization Engineering

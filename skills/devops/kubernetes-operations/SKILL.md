@@ -1,6 +1,6 @@
 ---
 name: kubernetes-operations
-description: Deploys and operates Java backend workloads on Kubernetes with probes, resources, rollout strategy, secrets, autoscaling and network controls. Use when creating or reviewing Kubernetes manifests. Do not use when the task is container image build instructions or CI workflow authoring.
+description: "Use for Deploys, operates, probes, resources, secrets, autoscaling, manifests. Do not use when container image build or CI workflow authoring."
 ---
 
 # Kubernetes Operations

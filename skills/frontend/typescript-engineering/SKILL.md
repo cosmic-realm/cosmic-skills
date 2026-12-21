@@ -1,6 +1,6 @@
 ---
 name: typescript-engineering
-description: Models frontend contracts with TypeScript inference, narrowing, generics and strict compiler settings. Use when creating types, correcting compiler diagnostics or validating type boundaries. Do not use when the primary task is runtime network behavior or build configuration.
+description: "Use for narrowing, generics, strict, correcting, compiler, diagnostics, type. Do not use when runtime network behavior or build configuration."
 ---
 
 # TypeScript Engineering

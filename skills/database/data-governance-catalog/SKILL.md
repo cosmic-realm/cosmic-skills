@@ -1,6 +1,6 @@
 ---
 name: data-governance-catalog
-description: Designs dataset ownership, metadata, classification, business glossary and governed data discovery processes. Use when establishing a data catalog or stewardship and classification model. Do not use when implementing application deletion or configuring lineage collection.
+description: "Use for metadata, glossary, governed, discovery, processes, stewardship, classification. Do not use when deletion or configuring lineage collection."
 ---
 
 # Data Governance and Catalog

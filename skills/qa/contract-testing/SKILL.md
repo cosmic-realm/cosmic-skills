@@ -1,6 +1,6 @@
 ---
 name: contract-testing
-description: Verifies consumer-provider compatibility using executable interaction contracts and version-aware provider verification. Use when testing service compatibility or gating independent deployments with Pact or equivalent tools. Do not use when testing endpoint functionality broadly or defining a new API specification alone.
+description: "Use for consumer-provider, executable, gating, deployments, Pact, equivalent, tools. Do not use when testing endpoint functionality or defining API specification."
 ---
 
 # Contract Testing

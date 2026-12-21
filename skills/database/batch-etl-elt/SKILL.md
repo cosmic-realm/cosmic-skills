@@ -1,6 +1,6 @@
 ---
 name: batch-etl-elt
-description: Implements repeatable batch extraction, transformation and load with checkpoints, idempotence and reconciliation. Use when building or correcting a specific batch data ingestion/transform job. Do not use when designing whole data platform architecture or stream event-time windows.
+description: "Use for repeatable, extraction, transformation, idempotence, correcting, ingestion/transform, job. Do not use when whole data platform or stream event-time windows."
 ---
 
 # Batch ETL and ELT

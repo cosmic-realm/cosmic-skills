@@ -1,6 +1,6 @@
 ---
 name: database-partitioning
-description: Designs table-level partition schemes, pruning and bounded partition lifecycle for relational workloads. Use when partitioning a large table or managing partition retention. Do not use when distributing records among independent database shards.
+description: "Use for table-level, schemes, pruning, table, managing, partition, retention. Do not use when distributing records among independent database shards."
 ---
 
 # Database Partitioning

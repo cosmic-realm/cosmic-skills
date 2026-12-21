@@ -1,6 +1,6 @@
 ---
 name: data-pipeline-architecture
-description: Designs source-to-destination data flow with ingestion, processing, storage, ownership and reliability contracts. Use when planning a new analytical or operational data pipeline architecture. Do not use when implementing one ETL job or scheduling an existing pipeline.
+description: "Use for source-to-destination, ingestion, processing, ownership, reliability, analytical, operational. Do not use when one ETL job or scheduling pipeline."
 ---
 
 # Data Pipeline Architecture

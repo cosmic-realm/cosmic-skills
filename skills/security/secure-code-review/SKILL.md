@@ -1,6 +1,6 @@
 ---
 name: secure-code-review
-description: Reviews source changes for security defects with traceable findings, risk and remediation verification. Use when performing a security-focused manual review of application code. Do not use when conducting general maintainability review or configuring SAST.
+description: "Use for source, defects, traceable, findings, risk, security-focused, manual. Do not use when maintainability review or configuring SAST."
 ---
 
 # Secure Code Review

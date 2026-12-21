@@ -1,6 +1,6 @@
 ---
 name: security-audit-logging
-description: Designs security-relevant application audit events, retention, integrity and access policies. Use when adding or reviewing authentication, authorization or privileged-action audit trails. Do not use when configuring a centralized logging platform or writing alert detection rules.
+description: "Use for security-relevant, events, retention, integrity, authentication, privileged-action, trails. Do not use when centralized logging platform or writing alert detection."
 ---
 
 # Security Audit Logging

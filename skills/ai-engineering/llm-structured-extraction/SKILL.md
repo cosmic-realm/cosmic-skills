@@ -1,6 +1,6 @@
 ---
 name: llm-structured-extraction
-description: Extracts typed business records from unstructured model inputs with semantic validation. Use when mapping text or documents to structured application data. Do not use when enforcing a generic output safety policy or parsing document layout.
+description: "Use for Extracts, typed, records, unstructured, inputs, mapping, documents. Do not use when enforcing generic output or parsing document layout."
 ---
 
 # Llm Structured Extraction

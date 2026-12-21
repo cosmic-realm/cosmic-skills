@@ -1,6 +1,6 @@
 ---
 name: agent-checkpoint-engineering
-description: Implements versioned durable agent execution checkpoints and controlled replay. Use when persisting execution state across faults and restarts. Do not use when designing the overall agent loop or long-term memory.
+description: "Use for durable, checkpoints, controlled, replay, persisting, faults, restarts. Do not use when overall agent loop or long-term memory."
 ---
 
 # Agent Checkpoint Engineering

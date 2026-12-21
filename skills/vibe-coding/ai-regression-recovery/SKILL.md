@@ -1,6 +1,6 @@
 ---
 name: ai-regression-recovery
-description: Isolates and repairs regressions introduced by AI-generated change batches while preserving user edits. Use when locating an unwanted behavior or build regression after AI-assisted changes. Do not use when debugging an unrelated defect or reviewing a healthy patch.
+description: "Use for Isolates, repairs, introduced, batches, preserving, locating, unwanted. Do not use when defect or reviewing healthy patch."
 ---
 
 # Ai Regression Recovery

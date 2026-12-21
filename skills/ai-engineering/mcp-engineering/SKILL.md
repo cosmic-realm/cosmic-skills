@@ -1,6 +1,6 @@
 ---
 name: mcp-engineering
-description: Implement a scoped MCP tool contract. Use when integrating MCP clients or servers. Do not use when delegating tasks between agents.
+description: "Use for Implement, scoped, tool, contract, integrating, clients, servers. Do not use when delegating tasks between agents."
 ---
 
 # MCP Engineering and Security

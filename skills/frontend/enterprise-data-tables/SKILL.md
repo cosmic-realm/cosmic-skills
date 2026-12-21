@@ -1,6 +1,6 @@
 ---
 name: enterprise-data-tables
-description: Implements accessible data tables and grids with filtering, sorting, pagination, selection and virtualization. Use when building or optimizing complex data-heavy frontend table interactions. Do not use when designing database queries or general cache behavior.
+description: "Use for grids, sorting, virtualization, complex, data-heavy, table, interactions. Do not use when database queries or cache behavior."
 ---
 
 # Enterprise Data Tables

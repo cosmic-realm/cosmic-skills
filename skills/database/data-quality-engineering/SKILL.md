@@ -1,6 +1,6 @@
 ---
 name: data-quality-engineering
-description: Defines and executes dataset quality checks, reconciliation and exception handling across pipeline boundaries. Use when validating analytics or pipeline datasets for completeness, freshness and correctness. Do not use when testing application database transaction integrity or observing pipeline runtime health.
+description: "Use for executes, exception, analytics, datasets, completeness, freshness, correctness. Do not use when testing database transaction or observing pipeline runtime."
 ---
 
 # Data Quality Engineering

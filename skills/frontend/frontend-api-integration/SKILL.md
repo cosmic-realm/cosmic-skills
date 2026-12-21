@@ -1,6 +1,6 @@
 ---
 name: frontend-api-integration
-description: Implements typed browser HTTP clients, response mapping, cancellation, error handling and backend contract consumption. Use when wiring a frontend to REST endpoints or fixing transport-level failures. Do not use when designing backend endpoints or remote-data cache policy.
+description: "Use for response, cancellation, consumption, wiring, REST, endpoints, failures. Do not use when backend endpoints or remote-data cache policy."
 ---
 
 # Frontend API Integration

@@ -1,6 +1,6 @@
 ---
 name: embedding-engineering
-description: Selects and validates embedding model representations and migration compatibility. Use when choosing embedding models or generating versioned representations. Do not use when tuning ANN storage indexes or designing full RAG systems.
+description: "Use for Selects, migration, compatibility, choosing, generating, versioned, representations. Do not use when tuning ANN storage or designing RAG systems."
 ---
 
 # Embedding Engineering

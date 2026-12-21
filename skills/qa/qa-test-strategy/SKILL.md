@@ -1,6 +1,6 @@
 ---
 name: qa-test-strategy
-description: Plans risk-based QA scope, test levels, coverage, responsibilities and release evidence. Use when defining a project or feature test strategy and acceptance gates. Do not use when the main task is designing individual test cases or configuring CI jobs.
+description: "Use for risk-based, scope, levels, responsibilities, defining, acceptance, gates. Do not use when designing individual test or configuring CI jobs."
 ---
 
 # QA Test Strategy

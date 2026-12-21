@@ -1,6 +1,6 @@
 ---
 name: llm-model-routing
-description: Choose models under cost and quality limits. Use when routing tasks across model tiers. Do not use when reducing prompt size only.
+description: "Use for Choose, under, cost, quality, limits, tiers. Do not use when reducing prompt size only."
 ---
 
 # LLM Model Routing

@@ -1,6 +1,6 @@
 ---
 name: spring-data-jpa
-description: Implements Spring Data JPA and Hibernate persistence safely, including entity modelling, transactions, fetching, pagination, and query performance. Use when changing ORM mappings or database access code. Do not use when the task is standalone SQL performance tuning or general Spring Boot configuration.
+description: "Use for JPA/Hibernate ORM mappings, fetching, transactions, query performance. Do not use when standalone SQL performance tuning or Spring Boot config."
 ---
 
 # Spring Data Jpa

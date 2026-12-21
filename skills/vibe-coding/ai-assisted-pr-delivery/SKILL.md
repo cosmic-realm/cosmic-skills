@@ -1,6 +1,6 @@
 ---
 name: ai-assisted-pr-delivery
-description: Prepares scoped AI-assisted pull requests with verified diff provenance and current CI review status. Use when submitting completed AI-assisted changes for review. Do not use when conducting code review itself or designing CI pipelines.
+description: "Use for pull, requests, diff, current, status, submitting, completed. Do not use when code review itself or designing CI pipelines."
 ---
 
 # Ai Assisted Pr Delivery

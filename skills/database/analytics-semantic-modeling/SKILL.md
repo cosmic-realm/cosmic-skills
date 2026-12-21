@@ -1,6 +1,6 @@
 ---
 name: analytics-semantic-modeling
-description: Defines reusable business metrics, entity relationships and aggregation semantics for governed reporting. Use when building a shared semantic layer or standardizing analytical metric definitions. Do not use when designing physical fact tables or implementing general frontend dashboards.
+description: "Use for entity, aggregation, reporting, layer, standardizing, metric, definitions. Do not use when physical fact tables or implementing frontend dashboards."
 ---
 
 # Analytics Semantic Modeling

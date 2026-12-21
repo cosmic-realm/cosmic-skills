@@ -1,6 +1,6 @@
 ---
 name: sca-dependency-security
-description: Analyzes application dependencies and known vulnerability advisories, then plans compatible remediation. Use when reviewing direct or transitive dependency CVEs or configuring software composition analysis. Do not use when verifying signed build provenance or prioritizing all asset vulnerabilities.
+description: "Use for advisories, then, compatible, direct, transitive, CVEs, composition. Do not use when verifying signed build or prioritizing all asset."
 ---
 
 # SCA and Dependency Security

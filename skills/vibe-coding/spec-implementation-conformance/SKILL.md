@@ -1,6 +1,6 @@
 ---
 name: spec-implementation-conformance
-description: Reconciles delivered behavior against approved specification revisions and acceptance criteria. Use when checking whether a completed implementation conforms to its current spec. Do not use when writing a feature specification or deriving standalone QA test cases.
+description: "Use for Reconciles, delivered, revisions, checking, whether, completed, conforms. Do not use when feature specification or deriving QA test."
 ---
 
 # Spec Implementation Conformance

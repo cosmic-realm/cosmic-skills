@@ -1,6 +1,6 @@
 ---
 name: data-orchestration
-description: Defines dependency-aware data workflow scheduling, retries, interval semantics and controlled backfills. Use when implementing Airflow, Dagster or Prefect data orchestration. Do not use when designing data transformation logic or general application cron jobs.
+description: "Use for scheduling, retries, interval, backfills, Airflow, Dagster, Prefect. Do not use when data transformation logic or cron jobs."
 ---
 
 # Data Orchestration

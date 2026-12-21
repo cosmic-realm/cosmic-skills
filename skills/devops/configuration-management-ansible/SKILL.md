@@ -1,6 +1,6 @@
 ---
 name: configuration-management-ansible
-description: Creates idempotent host configuration playbooks, roles, inventories and controlled rollout validation. Use when configuring fleets of existing servers with Ansible. Do not use when provisioning cloud infrastructure or debugging a single service.
+description: "Use for idempotent, host, playbooks, roles, inventories, fleets, servers. Do not use when provisioning cloud infrastructure or debugging single service."
 ---
 
 # Ansible Configuration Management

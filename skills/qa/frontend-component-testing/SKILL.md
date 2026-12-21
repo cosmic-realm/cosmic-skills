@@ -1,6 +1,6 @@
 ---
 name: frontend-component-testing
-description: Tests JavaScript and React component behavior with the existing unit or component runner, including Vitest and Testing Library. Use when verifying a UI component or hook in isolation. Do not use when the main task is implementing the component or testing a complete browser journey.
+description: "Use for JavaScript, React, unit, Vitest, Library, verifying, hook. Do not use when implementing component or testing complete browser."
 ---
 
 # Frontend Component Testing

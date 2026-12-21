@@ -1,6 +1,6 @@
 ---
 name: tdd
-description: Applies test-driven development using a focused red-green-refactor loop for Java and Spring backend features. Use when implementing business rules, bug fixes, or behaviour changes. Do not use when the task is test-environment architecture or DSA problem solving.
+description: "Use for test-driven, development, red-green-refactor, loop, rules, bug, fixes. Do not use when test-environment architecture or DSA problem solving."
 ---
 
 # Tdd

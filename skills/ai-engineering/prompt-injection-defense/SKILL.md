@@ -1,6 +1,6 @@
 ---
 name: prompt-injection-defense
-description: Designs layered controls against untrusted instruction influence in AI applications. Use when protecting models that consume external text or tool results. Do not use when running adversarial evaluations or general tool authorization policy.
+description: "Use for layered, untrusted, instruction, influence, protecting, consume, results. Do not use when running adversarial evaluations or tool authorization policy."
 ---
 
 # Prompt Injection Defense

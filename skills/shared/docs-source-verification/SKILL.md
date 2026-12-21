@@ -1,6 +1,6 @@
 ---
 name: docs-source-verification
-description: Verifies technical decisions against current official documentation and version-specific release notes. Use when APIs, framework versions, security guidance, or cloud behaviour may have changed. Do not use when the task is general product planning or tasks with no external/version-sensitive claims.
+description: "Use for technical, current, official, documentation, notes, guidance, changed. Do not use when product planning or tasks with no."
 ---
 
 # Docs Source Verification

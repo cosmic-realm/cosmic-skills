@@ -1,6 +1,6 @@
 ---
 name: api-contracts-openapi
-description: Defines and validates OpenAPI contracts for backend REST APIs, including schemas, security schemes, error responses and compatibility. Use when publishing or evolving APIs. Do not use when the task is database schema design or API vulnerability assessment.
+description: "Use for REST, schemes, error, responses, publishing, evolving, APIs. Do not use when database schema design or API vulnerability assessment."
 ---
 
 # Api Contracts Openapi

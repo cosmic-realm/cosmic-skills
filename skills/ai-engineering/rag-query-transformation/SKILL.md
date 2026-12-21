@@ -1,6 +1,6 @@
 ---
 name: rag-query-transformation
-description: Rewrites or decomposes retrieval queries while retaining original user intent. Use when improving retrieval for ambiguous or complex queries. Do not use when ranking retrieved documents or optimizing prompt templates generally.
+description: "Use for Rewrites, decomposes, retaining, original, intent, improving, ambiguous. Do not use when ranking retrieved documents or optimizing prompt templates."
 ---
 
 # Rag Query Transformation

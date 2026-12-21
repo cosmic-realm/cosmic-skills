@@ -12,7 +12,9 @@ module.exports=function smoke(out){
     const invoke=(...args)=>run(process.execPath,[cli,...args],d);
     assert.equal(invoke('--version'),m.version);
     assert.equal(Object.keys(JSON.parse(invoke('--list-tools','--json')).agents).length,6);
-    assert.equal(JSON.parse(invoke('--list-profiles','--json')).length,5);
+    assert.equal(JSON.parse(invoke('--list-profiles','--json')).length,7);
+    assert.ok(JSON.parse(invoke('--recommend','--json')).skillCount>0);
+    assert.ok(JSON.parse(invoke('--print-mcp-config','--json')).mcpServers['cosmic-skills']);
     run(process.execPath,[path.join(pkg,'context','cli.js'),'validate'],d);
     run(process.execPath,[path.join(pkg,'evals','cli.js'),'validate'],d);
     const quality=JSON.parse(run(process.execPath,[path.join(pkg,'evals','quality','cli.js'),'validate'],d));
@@ -55,6 +57,6 @@ module.exports=function smoke(out){
     invoke('--tool','all-supported','--skill','tdd','--update');
     invoke('--tool','all-supported','--skill','tdd','--uninstall','--confirm-shared-removal');
     assert.deepEqual(fs.readFileSync(target),edited);
-    return {status:'passed',version:m.version,sha256:m.artifact.sha256,agents:6,profiles:5};
+    return {status:'passed',version:m.version,sha256:m.artifact.sha256,agents:6,profiles:7};
   });
 };

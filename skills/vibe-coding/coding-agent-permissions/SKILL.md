@@ -1,6 +1,6 @@
 ---
 name: coding-agent-permissions
-description: Configures least-privileged permission profiles for existing coding-agent clients. Use when setting development-agent file command network and approval restrictions. Do not use when implementing a sandbox runtime or application tool authorization policy.
+description: "Use for least-privileged, permission, file, command, network, approval, restrictions. Do not use when sandbox runtime or tool authorization policy."
 ---
 
 # Coding Agent Permissions

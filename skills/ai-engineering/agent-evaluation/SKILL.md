@@ -1,6 +1,6 @@
 ---
 name: agent-evaluation
-description: Build a regression suite for agent behavior. Use when comparing tool trajectories or task outcomes. Do not use when only scoring retrieval.
+description: "Use for Build, regression, suite, comparing, tool, trajectories, outcomes. Do not use when scoring retrieval."
 ---
 
 # Agent Evaluation Engineering

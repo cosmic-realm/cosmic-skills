@@ -1,6 +1,6 @@
 ---
 name: cypress-testing
-description: Implements Cypress end-to-end and component tests with isolated state, retryable assertions and network controls. Use when writing or debugging tests in an existing Cypress project. Do not use when using Playwright or defining cross-layer workflow coverage.
+description: "Use for end-to-end, component, state, retryable, assertions, network. Do not use when using Playwright or defining cross-layer workflow."
 ---
 
 # Cypress Testing

@@ -1,6 +1,6 @@
 ---
 name: hybrid-retrieval-engineering
-description: Combines lexical and dense retrieval using explicit fusion and filtering. Use when improving first-stage search with complementary retrieval signals. Do not use when tuning underlying text indexes or reranking retrieved candidates.
+description: "Use for Combines, lexical, dense, fusion, first-stage, complementary, signals. Do not use when tuning underlying text or reranking retrieved candidates."
 ---
 
 # Hybrid Retrieval Engineering

@@ -1,6 +1,6 @@
 ---
 name: sre-capacity-planning
-description: Estimates service capacity, demand growth, saturation and headroom against reliability objectives. Use when planning production resource capacity or forecasting demand and bottlenecks. Do not use when running a load test or configuring a Kubernetes HPA.
+description: "Use for Estimates, growth, saturation, headroom, forecasting, demand, bottlenecks. Do not use when running load test or configuring Kubernetes HPA."
 ---
 
 # SRE Capacity Planning

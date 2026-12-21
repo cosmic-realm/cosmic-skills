@@ -1,6 +1,6 @@
 ---
 name: frontend-architecture
-description: Designs frontend feature boundaries, dependency direction, public interfaces and scalable application structure. Use when planning or refactoring modules across multiple UI features. Do not use when fixing one component or designing backend services.
+description: "Use for feature, dependency, public, interfaces, structure, planning, UI. Do not use when fixing one component or designing backend services."
 ---
 
 # Frontend Architecture

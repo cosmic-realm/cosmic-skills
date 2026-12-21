@@ -1,6 +1,6 @@
 ---
 name: agent-hooks-policy
-description: Enforce policy at tool boundaries. Use when adding pre-call checks or post-call auditing. Do not use when designing an entire runtime.
+description: "Use for Enforce, at, tool, pre-call, post-call, auditing. Do not use when entire runtime."
 ---
 
 # Agent Hooks Policy

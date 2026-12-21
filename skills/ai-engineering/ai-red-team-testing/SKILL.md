@@ -1,6 +1,6 @@
 ---
 name: ai-red-team-testing
-description: Designs authorized AI adversarial evaluations using synthetic scenarios and controlled evidence. Use when testing AI-specific abuse resistance in approved environments. Do not use when implementing prompt injection prevention or generic web penetration testing.
+description: "Use for adversarial, evaluations, synthetic, scenarios, abuse, resistance, approved. Do not use when prompt injection prevention or generic web penetration."
 ---
 
 # Ai Red Team Testing

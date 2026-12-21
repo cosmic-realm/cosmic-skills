@@ -1,6 +1,6 @@
 ---
 name: test-case-design
-description: Derives traceable test cases using equivalence partitions, boundary analysis, decision tables and state transitions. Use when translating requirements into test inputs, expected results and coverage. Do not use when planning whole-release strategy or exploring undocumented behavior.
+description: "Use for Derives, traceable, equivalence, partitions, translating, expected, results. Do not use when planning whole-release strategy or exploring undocumented behavior."
 ---
 
 # Test Case Design

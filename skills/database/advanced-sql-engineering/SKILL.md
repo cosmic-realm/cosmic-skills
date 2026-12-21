@@ -1,6 +1,6 @@
 ---
 name: advanced-sql-engineering
-description: Authors correct complex SQL using joins, CTEs, window functions, aggregates and deterministic pagination. Use when implementing analytical or operational SQL expressions. Do not use when tuning a measured engine-specific query bottleneck.
+description: "Use for joins, CTEs, window, functions, aggregates, deterministic, expressions. Do not use when tuning measured engine-specific query bottleneck."
 ---
 
 # Advanced SQL Engineering

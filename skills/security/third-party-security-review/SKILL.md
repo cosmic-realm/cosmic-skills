@@ -1,6 +1,6 @@
 ---
 name: third-party-security-review
-description: Assesses security boundaries and risk of external services, SaaS vendors, APIs and SDK integrations. Use when evaluating a third-party integration before adoption or material scope changes. Do not use when scanning package CVEs or implementing service authorization.
+description: "Use for Assesses, vendors, SDK, integration, adoption, material, scope. Do not use when scanning package CVEs or implementing service authorization."
 ---
 
 # Third-Party Security Review

@@ -1,6 +1,6 @@
 ---
 name: alerting-oncall-engineering
-description: Designs actionable alert rules, routing, deduplication, escalation and runbook ownership. Use when configuring on-call notifications or reducing alert fatigue. Do not use when defining service reliability objectives or coordinating an active incident.
+description: "Use for actionable, deduplication, escalation, runbook, on-call, notifications, fatigue. Do not use when defining service reliability or coordinating active incident."
 ---
 
 # Alerting and On-Call Engineering

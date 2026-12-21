@@ -1,6 +1,6 @@
 ---
 name: frontend-performance
-description: Measures and optimizes browser loading, interaction latency, rendering and resource budgets. Use when profiling frontend performance or addressing Core Web Vitals and bundle regressions. Do not use when the task is backend execution profiling or configuring a build without measured performance issues.
+description: "Use for loading, budgets, profiling, addressing, Vitals, bundle, regressions. Do not use when backend execution profiling or configuring build without."
 ---
 
 # Frontend Performance

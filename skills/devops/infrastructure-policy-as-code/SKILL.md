@@ -1,6 +1,6 @@
 ---
 name: infrastructure-policy-as-code
-description: Implements versioned infrastructure guardrails and allow/deny evaluation with tested exception handling. Use when writing reusable policies for IaC or deployment configuration. Do not use when hardening a single Kubernetes workload or defining QA test gates.
+description: "Use for guardrails, allow/deny, evaluation, tested, exception, reusable, IaC. Do not use when hardening single Kubernetes or defining QA test."
 ---
 
 # Infrastructure Policy as Code

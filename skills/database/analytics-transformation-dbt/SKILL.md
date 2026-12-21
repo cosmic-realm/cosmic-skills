@@ -1,6 +1,6 @@
 ---
 name: analytics-transformation-dbt
-description: Develops tested dbt staging, intermediate and mart models with incremental and snapshot semantics. Use when building or optimizing transformations in a dbt project. Do not use when designing a whole ingestion pipeline or dashboard semantic layer.
+description: "Use for Develops, tested, staging, intermediate, mart, incremental, transformations. Do not use when whole ingestion pipeline or dashboard semantic layer."
 ---
 
 # Analytics Transformation with dbt

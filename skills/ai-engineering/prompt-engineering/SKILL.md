@@ -1,6 +1,6 @@
 ---
 name: prompt-engineering
-description: Designs task-specific prompt templates and versioned prompt experiments. Use when writing or revising model instructions for a product task. Do not use when optimizing token budgets or agent repository context.
+description: "Use for templates, versioned, experiments, revising, model, instructions, product. Do not use when optimizing token budgets or agent repository context."
 ---
 
 # Prompt Engineering

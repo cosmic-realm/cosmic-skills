@@ -1,6 +1,6 @@
 ---
 name: transaction-design
-description: Defines correct transaction boundaries, isolation, locking, retries, and consistency for Spring and relational database workflows. Use when implementing multi-step writes or concurrent business operations. Do not use when the task is read-only query tuning or event-consumer architecture.
+description: "Use for locking, retries, consistency, relational, multi-step, writes, concurrent. Do not use when read-only query tuning or event-consumer architecture."
 ---
 
 # Transaction Design

@@ -1,6 +1,6 @@
 ---
 name: secure-sdlc-engineering
-description: Designs repeatable secure development lifecycle activities, ownership, release gates and improvement metrics. Use when establishing security practices across an engineering lifecycle. Do not use when configuring one CI stage or testing a specific vulnerability.
+description: "Use for repeatable, activities, ownership, release, improvement, metrics, establishing. Do not use when one CI stage or testing specific vulnerability."
 ---
 
 # Secure SDLC Engineering

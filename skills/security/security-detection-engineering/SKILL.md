@@ -1,6 +1,6 @@
 ---
 name: security-detection-engineering
-description: Designs and validates defensive security-event detection and triage rules with controlled synthetic telemetry. Use when developing SIEM security detections or refining alert logic for suspicious activity. Do not use when configuring general service alerts or handling an active incident.
+description: "Use for defensive, developing, SIEM, detections, refining, suspicious, activity. Do not use when service alerts or handling active incident."
 ---
 
 # Security Detection Engineering

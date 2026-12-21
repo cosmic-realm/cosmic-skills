@@ -1,6 +1,6 @@
 ---
 name: nodejs-engineering
-description: Implements Node.js server runtimes, package setup, streams, asynchronous I/O and shutdown. Use when creating or debugging Node.js backend services or command-line runtime behavior. Do not use when the main task is Express middleware or browser JavaScript.
+description: "Use for runtimes, package, setup, streams, shutdown, Node.js, command-line. Do not use when Express middleware or browser JavaScript."
 ---
 
 # Nodejs Engineering

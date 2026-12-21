@@ -1,6 +1,6 @@
 ---
 name: architecture-decision-records
-description: Documents individual architecture decisions with context alternatives tradeoffs and status history. Use when recording a material architecture choice and its rationale. Do not use when designing an entire system or generating a feature specification.
+description: "Use for alternatives, status, recording, material, choice, its, rationale. Do not use when entire system or generating feature specification."
 ---
 
 # Architecture Decision Records

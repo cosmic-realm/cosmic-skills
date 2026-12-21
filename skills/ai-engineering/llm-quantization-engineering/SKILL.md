@@ -1,6 +1,6 @@
 ---
 name: llm-quantization-engineering
-description: Selects reduced-precision model representations with hardware-specific quality benchmarks. Use when reducing model memory or inference cost via quantization. Do not use when training adapters or deploying general serving topology.
+description: "Use for Selects, reduced-precision, representations, hardware-specific, benchmarks, reducing, via. Do not use when training adapters or deploying serving topology."
 ---
 
 # Llm Quantization Engineering

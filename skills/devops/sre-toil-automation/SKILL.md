@@ -1,6 +1,6 @@
 ---
 name: sre-toil-automation
-description: Identifies repetitive operational work and designs safe, auditable remediation automation with outcome measurement. Use when reducing recurring manual operations or automating a known recovery runbook. Do not use when responding to an active incident or writing a standalone shell script.
+description: "Use for Identifies, repetitive, auditable, outcome, recurring, automating, runbook. Do not use when responding to active or writing shell script."
 ---
 
 # SRE Toil Automation

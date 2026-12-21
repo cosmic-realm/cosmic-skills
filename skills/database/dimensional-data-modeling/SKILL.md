@@ -1,6 +1,6 @@
 ---
 name: dimensional-data-modeling
-description: Designs analytical facts, dimensions, grains and history semantics for consistent business analysis. Use when creating star schemas or conformed analytical dimensions. Do not use when designing transactional tables or defining semantic metrics on existing models.
+description: "Use for facts, grains, history, star, conformed, analytical, dimensions. Do not use when transactional tables or defining semantic metrics."
 ---
 
 # Dimensional Data Modeling

@@ -1,6 +1,6 @@
 ---
 name: graph-rag-engineering
-description: Designs graph-assisted retrieval for relationship and corpus-level questions. Use when building graph-grounded evidence retrieval. Do not use when designing relational tables or ordinary vector search.
+description: "Use for graph-assisted, relationship, corpus-level, graph-grounded, evidence, retrieval. Do not use when relational tables or vector search."
 ---
 
 # Graph Rag Engineering

@@ -1,6 +1,6 @@
 ---
 name: git-version-control
-description: Applies Git version control workflows, branches, staging, commits, conflict resolution and safe rollback. Use when managing Git changes or recovering a mistaken commit. Do not use when the primary task is parallel worktree isolation or GitHub CI configuration.
+description: "Use for branches, commits, conflict, resolution, recovering, mistaken, commit. Do not use when parallel worktree isolation or GitHub CI configuration."
 ---
 
 # Git Version Control

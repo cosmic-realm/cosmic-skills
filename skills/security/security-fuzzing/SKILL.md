@@ -1,6 +1,6 @@
 ---
 name: security-fuzzing
-description: Builds isolated local robustness tests for parsers and application input boundaries with bounded mutation and reproducibility. Use when creating local coverage-guided or generative malformed-input tests for owned code. Do not use when executing performance load tests or scanning network targets.
+description: "Use for robustness, parsers, reproducibility, coverage-guided, generative, malformed-input, owned. Do not use when executing performance load or scanning network targets."
 ---
 
 # Security Fuzzing

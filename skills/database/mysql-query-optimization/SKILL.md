@@ -1,6 +1,6 @@
 ---
 name: mysql-query-optimization
-description: Diagnoses and tunes MySQL queries using EXPLAIN, indexes, execution plans, cardinality, and workload measurement. Use when queries are slow or database load is high. Do not use when the task is new relational schema design or migration scripting.
+description: "Use for EXPLAIN, indexes, execution, cardinality, workload, queries, load. Do not use when relational schema design or migration scripting."
 ---
 
 # Mysql Query Optimization

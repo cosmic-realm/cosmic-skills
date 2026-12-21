@@ -1,6 +1,6 @@
 ---
 name: llm-streaming-engineering
-description: Implements reliable model response streaming and lifecycle event handling. Use when delivering incremental model outputs to application clients. Do not use when implementing realtime voice or general frontend rendering.
+description: "Use for response, event, delivering, incremental, model, outputs, clients. Do not use when realtime voice or frontend rendering."
 ---
 
 # Llm Streaming Engineering

@@ -1,6 +1,6 @@
 ---
 name: agent-background-execution
-description: Implements asynchronous agent run lifecycle with queueing, cancellation and bounded recovery. Use when running long-lived agent jobs outside a synchronous request. Do not use when persisting individual graph checkpoints or ordinary batch inference.
+description: "Use for run, queueing, cancellation, long-lived, jobs, outside, synchronous. Do not use when persisting individual graph or batch inference."
 ---
 
 # Agent Background Execution

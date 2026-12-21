@@ -1,6 +1,6 @@
 ---
 name: ai-evaluation-datasets
-description: Builds versioned evaluation datasets with labeling, coverage and leakage controls. Use when curating representative test cases before an AI evaluation. Do not use when implementing scoring logic or production monitoring.
+description: "Use for labeling, coverage, leakage, curating, representative, cases, before. Do not use when scoring logic or production monitoring."
 ---
 
 # Ai Evaluation Datasets

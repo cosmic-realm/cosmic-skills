@@ -1,6 +1,6 @@
 ---
 name: cloud-identity-access-management
-description: Designs and reviews cloud role, workload federation, temporary credential and least-privilege access boundaries. Use when configuring or auditing cloud identities and resource permissions. Do not use when implementing application login or Kubernetes-only RBAC.
+description: "Use for role, federation, temporary, credential, least-privilege, auditing, identities. Do not use when login or Kubernetes-only RBAC."
 ---
 
 # Cloud Identity and Access Management

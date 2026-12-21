@@ -6,5 +6,5 @@ const optimization=require('../registry/optimization-migration.json');
 const audit=require('../registry/audit-hardening-migration.json');
 function apply(entries,key,hash){const x=Object.hasOwn(entries,key)?entries[key]:null;return x&&x.from===hash?x.to:hash;}
 function expectedFileHash(file,hash){return apply(audit.files,file,apply(optimization.files,file,apply(record.files,file,hash)));}
-function expectedSkillHash(name,hash){return apply(optimization.skillHashes,name,apply(record.skillHashes,name,hash));}
+function expectedSkillHash(name,hash){return apply(audit.skillHashes||{},name,apply(optimization.skillHashes,name,apply(record.skillHashes,name,hash)));}
 module.exports={expectedFileHash,expectedSkillHash,newSkills:Object.freeze(record.newSkills.slice()),additionalPackageFiles:Object.freeze([...record.additionalPackageFiles,...optimization.additionalPackageFiles])};

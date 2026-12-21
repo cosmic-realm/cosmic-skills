@@ -1,6 +1,6 @@
 ---
 name: distributed-sql-engineering
-description: Evaluates and implements distributed relational workloads with topology, consensus, locality, transaction retry and failure tradeoffs. Use when choosing or operating distributed SQL for relational consistency across nodes. Do not use when designing application-managed shards or ordinary local transactions.
+description: "Use for consensus, locality, transaction, retry, tradeoffs, operating, nodes. Do not use when application-managed shards or local transactions."
 ---
 
 # Distributed SQL Engineering
