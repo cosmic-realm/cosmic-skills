@@ -7,7 +7,9 @@ const os=require('node:os');
 const {spawnSync}=require('node:child_process');
 const root=path.resolve(__dirname,'..');
 const catalog=require('../registry/skills.json').skills;
-const packs=require('../packs/packs.json');
+const actualPacks=require('../packs/packs.json');
+const {newSkills}=require('../governance/foundation-migration');
+const packs=Object.fromEntries(Object.entries(actualPacks).map(([k,v])=>[k,v.filter(n=>!newSkills.includes(n))]));
 const cases=require('../evals/routing-cases.json').cases;
 const baseline=require('./fixtures/vibe-expansion-baseline.json');
 const topics={
@@ -54,7 +56,7 @@ test('five Vibe topic packs partition the 24 additions and aggregate includes 27
   assert.equal(baseline.packs['vibe-coding'].length,3);
   assert.deepEqual(packs.vibe,baseline.packs.vibe);
   assert.deepEqual([...packs['vibe-coding']].sort(),[...baseline.packs['vibe-coding'],...expansion].sort());
-  assert.deepEqual([...packs['vibe-coding']].sort(),catalog.filter(s=>s.domain==='vibe-coding').map(s=>s.name).sort());
+  assert.deepEqual([...packs['vibe-coding']].sort(),catalog.filter(s=>s.domain==='vibe-coding'&&!newSkills.includes(s.name)).map(s=>s.name).sort());
   assert.equal(packs['vibe-coding'].length,27);
 });
 test('Vibe routing fixtures match positive examples and valid adjacent skill names',()=>{
@@ -91,8 +93,8 @@ test('Vibe dry-run has no side effects and aggregate install preserves bytes',t=
   assert.match(install(dir,'--pack','vibe-coding','--dry-run'),/would add repository-onboarding/);
   assert.deepEqual(fs.readdirSync(dir),[]);
   install(dir,'--pack','vibe-coding');
-  assert.deepEqual(installed(dir),[...packs['vibe-coding']].sort());
-  for(const n of packs['vibe-coding']){
+  assert.deepEqual(installed(dir),[...actualPacks['vibe-coding']].sort());
+  for(const n of actualPacks['vibe-coding']){
     assert.deepEqual(fs.readFileSync(path.join(root,byName.get(n).path,'SKILL.md')),fs.readFileSync(path.join(dir,'.agents/skills',n,'SKILL.md')),n);
   }
 });
@@ -101,7 +103,7 @@ test('Vibe aggregate and overlapping topic deduplicate and honor skill filter',t
   install(dir,'--pack','vibe-coding,coding-agent-workspace','--skill','git-worktree-engineering');
   assert.deepEqual(installed(dir),['git-worktree-engineering']);
   install(dir,'--pack','vibe-coding,coding-agent-workspace');
-  assert.deepEqual(installed(dir),[...packs['vibe-coding']].sort());
+  assert.deepEqual(installed(dir),[...actualPacks['vibe-coding']].sort());
 });
 test('customized legacy Vibe skill survives expanded pack install and uninstall',t=>{
   const dir=fixture(t);
@@ -109,7 +111,7 @@ test('customized legacy Vibe skill survives expanded pack install and uninstall'
   const file=path.join(dir,'.agents/skills/spec-driven-planning/SKILL.md');
   fs.appendFileSync(file,'\nLocal customization\n');
   assert.match(install(dir,'--pack','vibe-coding'),/skip\s+spec-driven-planning/);
-  assert.deepEqual(installed(dir),[...packs['vibe-coding']].sort());
+  assert.deepEqual(installed(dir),[...actualPacks['vibe-coding']].sort());
   install(dir,'--pack','vibe-coding','--uninstall','--confirm-shared-removal');
   assert.deepEqual(installed(dir),['spec-driven-planning']);
   assert.match(fs.readFileSync(file,'utf8'),/Local customization/);

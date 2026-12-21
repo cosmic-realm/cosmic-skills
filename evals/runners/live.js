@@ -4,7 +4,7 @@ const {agents}=require('../adapters');
 // Approve a bounded pilot separately before any real provider execution.
 function plan(cases,{agent,limit,trials,profiles,maxSessions,timeoutMs,maxTokensPerSession,split='held-out'}){
  if(!agents.includes(agent)||!['development','held-out'].includes(split))throw Error('unsupported agent or split');
- for(const [n,v,max] of [['limit',limit,2064],['trials',trials,5],['maxSessions',maxSessions,10000],['timeoutMs',timeoutMs,600000],['maxTokensPerSession',maxTokensPerSession,1000000]])if(!Number.isSafeInteger(v)||v<1||v>max)throw Error('invalid '+n);
+ for(const [n,v,max] of [['limit',limit,2148],['trials',trials,5],['maxSessions',maxSessions,10000],['timeoutMs',timeoutMs,600000],['maxTokensPerSession',maxTokensPerSession,1000000]])if(!Number.isSafeInteger(v)||v<1||v>max)throw Error('invalid '+n);
  if(!Array.isArray(profiles)||!profiles.length||new Set(profiles).size!==profiles.length||profiles.some(p=>!['complete','domain','without-skills'].includes(p)))throw Error('invalid profiles');
  // Round-robin across focus domains and case types instead of taking the first shard.
  const {byName}=require('../lib/catalog'),buckets=new Map();

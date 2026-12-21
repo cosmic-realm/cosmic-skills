@@ -45,7 +45,7 @@ function validate(root){
     walk(dir);
   }
   const counts={skills:catalog.length,packs:Object.keys(read(root,'packs/packs.json')).length,agents:Object.keys(read(root,'registry/agents.json').agents).length,profiles:Object.keys(read(root,'registry/profiles.json').profiles).length};
-  assert.deepEqual(counts,{skills:272,packs:57,agents:6,profiles:5});
+  assert.deepEqual(counts,{skills:284,packs:58,agents:6,profiles:5});
   for(const f of ['LICENSE','SOURCES.md','README.md','CHANGELOG.md','RELEASING.md'])assert.ok(list.includes(f),'missing release document '+f);
   return {name:p.name,version:p.version,counts,files:list,publication:'disabled'};
 }

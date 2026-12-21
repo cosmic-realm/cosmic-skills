@@ -37,8 +37,8 @@ for(const f of core.fixtures)test('benchmark '+f.id+' accepts correct and reject
  assert.equal(core.score(f.id,{}).criticalFailure,f.critical);
 });
 test('catalog inventory maps all skills without assigning fake ratings',()=>{
- const v=core.validate();assert.equal(v.fixtures,24);assert.equal(v.domains,10);assert.equal(v.routing.cases,2064);assert.equal(v.routing.heldOut,584);
- const i=core.inventory();assert.equal(i.length,272);assert.equal(i.filter(x=>x.benchmarkFixtures.length).length,24);
+ const v=core.validate();assert.equal(v.fixtures,24);assert.equal(v.domains,10);assert.equal(v.routing.cases,2148);assert.equal(v.routing.heldOut,608);
+ const i=core.inventory();assert.equal(i.length,284);assert.equal(i.filter(x=>x.benchmarkFixtures.length).length,24);
  assert.ok(i.every(x=>x.score===null&&x.rating==='unverified'&&x.routingCases>=7));
 });
 test('audit reports duplicate development prompts and no blind claim',()=>{
@@ -98,7 +98,7 @@ test('paired comparison distinguishes complete, missing and failed trials',()=>{
  assert.equal(r.missing,1);assert.equal(r.groups['without-skills'].timeout,1);
  assert.equal(r.groups['without-skills'].passAllK,null);assert.equal(r.comparisons['targeted-skills'].matchedPairs,1);
  assert.equal(r.comparisons['targeted-skills'].deltaPercentagePoints,100);
- assert.equal(r.scorecards.length,272);assert.ok(r.scorecards.every(s=>s.rating==='unverified'&&s.score===null));
+ assert.equal(r.scorecards.length,284);assert.ok(r.scorecards.every(s=>s.rating==='unverified'&&s.score===null));
  assert.throws(()=>exp.compare(p,[o[0],o[0]]));
  assert.throws(()=>exp.compare(p,[{...o[0],planSha256:'0'.repeat(64)}]));
  assert.throws(()=>exp.compare(p,[{...o[0],tokens:16001}]));

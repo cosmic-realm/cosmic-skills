@@ -1,4 +1,5 @@
 'use strict';
+const {expectedFileHash}=require('./foundation-migration');
 const assert=require('node:assert/strict'),YAML=require('yaml'),fs=require('node:fs'),path=require('node:path');
 const {root,read,readBytes,exact,date,past,addDays,https,bounded,digest,DIGEST}=require('./common');
 const {RISK}=require('./lifecycle');
@@ -39,10 +40,10 @@ function baseline(base=root,snapshot=read('governance/p5-baseline.json',base)){
  assert.ok(Object.keys(snapshot.files).length>=385,'incomplete preservation snapshot');
  for(const [file,hash] of Object.entries(snapshot.files)){
   assert.ok(DIGEST.test(hash),'invalid snapshot digest');
-  assert.equal(digest(readBytes(file,base)),hash,'P5 baseline change requires explicit review: '+file);
+  assert.equal(digest(readBytes(file,base)),expectedFileHash(file,hash),'P5 baseline change requires explicit review: '+file);
  }
  packagePolicy(read('package.json',base),snapshot);
- return {commit:snapshot.baselineCommit,files:Object.keys(snapshot.files).length,status:'matched'};
+ return {commit:snapshot.baselineCommit,files:Object.keys(snapshot.files).length,status:'matched-with-reviewed-migrations',reviewedMigrations:Object.entries(snapshot.files).filter(([f,h])=>expectedFileHash(f,h)!==h).length};
 }
 const pilotIntegration=require('../evals/pilot/integration');
 const executionIntegration=require('../evals/execution/integration');
@@ -56,7 +57,7 @@ function packagePolicy(pkg,snapshot){
  assert.deepEqual(metadata,snapshot.packageMetadata,'P5 package metadata changed');
  const expected={...snapshot.packageScripts,...Object.fromEntries(governanceCommands.map(c=>['governance:'+c,'node governance/cli.js '+c])),...pilotIntegration.scripts,...executionIntegration.scripts,...sandboxIntegration.scripts};
  assert.deepEqual(scripts,expected,'package command set changed');
- assert.deepEqual([...files].sort(),[...snapshot.packageFiles,...addedFiles,...pilotIntegration.files,...executionIntegration.files,...sandboxIntegration.files].sort(),'package allowlist changed');
+ assert.deepEqual([...files].sort(),[...snapshot.packageFiles,...addedFiles,...pilotIntegration.files,...executionIntegration.files,...sandboxIntegration.files,...require('./foundation-migration').additionalPackageFiles].sort(),'package allowlist changed');
 }
 const steps={
  candidate:['npm ci --ignore-scripts','npm run governance:validate','npm run pilot:validate','npm run execution:validate','npm run sandbox:validate','node local-verification/evidence.js','npm run sandbox:ci-probe','node local-verification/runner.js ci-probe','npm run release:validate','npm run release:build','npm run release:verify'],

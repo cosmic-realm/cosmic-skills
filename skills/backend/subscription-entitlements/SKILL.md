@@ -25,6 +25,8 @@ Positive example: “Model SaaS plans, trials, subscription lifecycle, webhook u
 8. Keep provider secrets and payment data out of logs; use provider-hosted payment collection or tokenization to reduce PCI scope.
 9. Audit entitlement changes and test revoked, past-due, concurrent seat, webhook retry and plan-version migration cases.
 
+- For Stripe or Razorpay, inspect the authorized provider API and webhook version; verify signatures over the original request bytes with the correct secret, persist provider event IDs, reconcile authoritative subscription/payment state, and test delayed, duplicate and out-of-order events with test-mode fixtures. Grant entitlements only after verified state transition; never initiate live charges without approval.
+
 ## Success criteria (measurable)
 Pass this skill only when every applicable item below is evidenced by a code change, test result, measured value, or an explicit documented decision.
 - [ ] Plan versions and entitlements are explicit.
@@ -46,3 +48,4 @@ Do not authorize solely from frontend state or JWT claims that outlive billing c
 ## References
 - https://docs.stripe.com/billing/subscriptions/overview
 - https://docs.stripe.com/webhooks
+- https://razorpay.com/docs/webhooks

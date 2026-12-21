@@ -26,6 +26,8 @@ Also applicable: "Review frontend build configuration so production assets and p
 4. Configure assets, code splitting and source maps according to hosting and debugging policy; verify output and browser compatibility.
 5. Build from a clean dependency install, preview production output at the target path and exercise route refresh, asset loads and environment-specific behavior.
 
+- Detect the existing npm, pnpm or Yarn lockfile and packageManager field; use the matching frozen/CI install and avoid producing competing lockfiles. For Vite inspect env exposure, proxy configuration, build target and bundle output; never embed server secrets in client variables.
+
 ## Success criteria (measurable)
 
 - [ ] Documented clean install, typecheck and production build succeed with the selected toolchain.
@@ -47,3 +49,6 @@ Also applicable: "Review frontend build configuration so production assets and p
 - https://vite.dev/guide/
 - https://vite.dev/guide/build
 - https://vite.dev/guide/env-and-mode
+- https://docs.npmjs.com/cli/commands/npm-ci
+- https://pnpm.io/cli/install
+- https://yarnpkg.com/cli/install

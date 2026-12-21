@@ -7,7 +7,9 @@ const os = require('node:os');
 const {spawnSync} = require('node:child_process');
 const root = path.resolve(__dirname,'..');
 const catalog = require('../registry/skills.json').skills;
-const packs = require('../packs/packs.json');
+const actualPacks=require('../packs/packs.json');
+const {newSkills}=require('../governance/foundation-migration');
+const packs=Object.fromEntries(Object.entries(actualPacks).map(([k,v])=>[k,v.filter(n=>!newSkills.includes(n))]));
 const cases = require('../evals/routing-cases.json').cases;
 const baseline = require('./fixtures/devops-expansion-baseline.json');
 const topics = {

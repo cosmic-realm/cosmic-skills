@@ -1,6 +1,7 @@
 # Changelog
 
 ## 0.2.0-rc.1 — unpublished candidate
+- Add 12 targeted technology skills, improve six existing skills, preserve historical evaluation cases, and integrate exact reviewed catalog migration; 284 canonical skills and 58 packs. Local laptop evidence remains historical.
 - Add lightweight actual offline Docker probe/supervisor, constrained laptop profile and cross-platform regression coverage; live evaluation remains disabled.
 - Add independent reviewer, custody, sandbox planning and persistent offline budget infrastructure; no live evaluation or release actions.
 - P7: offline benchmark custody, evidence contracts, matched simulation, budget and release-readiness gates. Private benchmark tasks and live evaluation remain unexecuted.

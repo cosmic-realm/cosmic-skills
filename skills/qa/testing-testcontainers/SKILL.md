@@ -25,6 +25,8 @@ Positive example: “Add integration tests using Testcontainers for MySQL and Re
 8. Avoid sleeps; use polling with deadlines or deterministic synchronization for async tests.
 9. Ensure CI executes tests and publishes useful reports; measure flaky tests and fix causes rather than adding retries blindly.
 
+- Use JUnit lifecycle/parameterized tests and Mockito for narrow unit isolation; assert interactions only where observable behavior requires them. Do not mock away transaction, serialization or database behavior that needs a Spring slice or Testcontainers integration test.
+
 ## Success criteria (measurable)
 Pass this skill only when every applicable item below is evidenced by a code change, test result, measured value, or an explicit documented decision.
 - [ ] Tests fail before implementation for the intended reason (when using TDD).
@@ -47,3 +49,4 @@ Do not mock away the database behaviour under test. Do not assert private implem
 - https://java.testcontainers.org/
 - https://junit.org/junit5/docs/current/user-guide/
 - https://docs.spring.io/spring-boot/reference/testing/
+- https://site.mockito.org/

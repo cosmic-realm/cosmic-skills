@@ -1,19 +1,20 @@
 'use strict';
+const {expectedFileHash}=require('../../governance/foundation-migration');
 const {assert,exact,sha,hash,read,readBytes,root,crypto}=require('./common');
 const {validateSlots}=require('./custody');
 const {verifyEnvelope,trustRegistry}=require('./evidence');
 const {validate:releaseValidate}=require('../../release/policy');
 const {baseline:governanceBaseline}=require('../../governance/maintenance');
 const {collect,readiness:governanceReadiness}=require('../../governance/cli');
-const expectedCounts={skills:272,packs:57,agents:6,profiles:5};
+const expectedCounts={skills:284,packs:58,agents:6,profiles:5};
 function preserve(base=root,s=read('evals/pilot/p6-baseline.json',base)){
  exact(s,['schemaVersion','baselineCommit','baselineTree','files','integrationBase']);assert.equal(s.schemaVersion,1);
  assert.equal(s.baselineCommit,'6d05f2471c24971e37ea690cc0fc6771798ef024');assert.equal(s.baselineTree,'9e11b55e8de011f624266424ea51ccffbfc53eb5');
  assert.equal(Object.keys(s.files).length,428);assert.deepEqual(Object.keys(s.integrationBase).sort(),['.github/workflows/validate.yml','CHANGELOG.md','README.md','governance/maintenance.js','package.json']);
- for(const [f,h] of Object.entries(s.files)){assert.ok(sha(h));assert.equal(crypto.createHash('sha256').update(readBytes(f,base)).digest('hex'),h,'P6 baseline mismatch: '+f);}
+ for(const [f,h] of Object.entries(s.files)){assert.ok(sha(h));assert.equal(crypto.createHash('sha256').update(readBytes(f,base)).digest('hex'),expectedFileHash(f,h),'P6 baseline mismatch: '+f);}
  for(const h of Object.values(s.integrationBase))assert.ok(sha(h));
  const p5=governanceBaseline(base),release=releaseValidate(base);assert.deepEqual(release.counts,expectedCounts);
- return {commit:s.baselineCommit,tree:s.baselineTree,unchangedFiles:428,reviewedIntegrationPaths:5,p5,counts:release.counts,publication:release.publication};
+ return {commit:s.baselineCommit,tree:s.baselineTree,baselineFiles:428,unchangedFiles:Object.entries(s.files).filter(([f,h])=>expectedFileHash(f,h)===h).length,reviewedMigrations:Object.entries(s.files).filter(([f,h])=>expectedFileHash(f,h)!==h).length,reviewedIntegrationPaths:5,p5,counts:release.counts,publication:release.publication};
 }
 function validatePolicy(p=read('registry/evaluation-policy.json')){
  assert.deepEqual(p,{schemaVersion:1,privateTaskSlots:24,publicCanarySessions:8,blindPilotSessions:144,maxTokensPerSession:16000,reviewersPerTask:2,taskClusterResamples:10000,minimumLiftPercentagePoints:5,confidenceLevel:.95,liveExecution:'disabled',publication:'disabled',signing:'disabled',privateDataset:'not-created',reviewIdentityVerification:'external-required'});

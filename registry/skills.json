@@ -18,7 +18,7 @@
       "description": "Applies modern Java language, concurrency, collections, JVM, and maintainability practices. Use when writing, reviewing, or optimizing Java application code. Do not use when the task is Spring framework configuration or ORM persistence mapping.",
       "source": "original",
       "license": "MIT",
-      "sha256": "d56fda2bf5e91c543be3df611fa7727e09264104bf3e9bf461ab7c5e8116b9d8",
+      "sha256": "89aa05c5d0df17ac35c4d9d9ac07cfc7a6a40471334461750e022efe36eb1e39",
       "domain": "backend",
       "path": "skills/backend/java-engineering"
     },
@@ -38,7 +38,7 @@
       "description": "Implements Spring Data JPA and Hibernate persistence safely, including entity modelling, transactions, fetching, pagination, and query performance. Use when changing ORM mappings or database access code. Do not use when the task is standalone SQL performance tuning or general Spring Boot configuration.",
       "source": "original",
       "license": "MIT",
-      "sha256": "988582ef1869a83db097ec2987623b48d858bc22ea998aa2f5bca0447ce4f9e1",
+      "sha256": "8d121afa2117d25677bbfef50bad1bcf38b030e1f757e569707c00417630038e",
       "domain": "backend",
       "path": "skills/backend/spring-data-jpa"
     },
@@ -168,7 +168,7 @@
       "description": "Builds layered Java backend tests with JUnit, Spring test slices, Testcontainers, contract tests, and realistic database/cache dependencies. Use when adding or reviewing tests. Do not use when the task is unit-level TDD loop or release-readiness audit.",
       "source": "original",
       "license": "MIT",
-      "sha256": "89cb948dd2eb7f7a93b82781b5fd9e2c57e27ff67723faae2d51577256d8b5f4",
+      "sha256": "7afd0bb1626815703d7ac1224ff921d1ca6416fe0329b5cf3935754c88c72561",
       "domain": "qa",
       "path": "skills/qa/testing-testcontainers"
     },
@@ -178,7 +178,7 @@
       "description": "Containerizes Java backend services using reproducible multi-stage builds, non-root runtime, health checks, and secure image practices. Use when creating or reviewing Dockerfiles and Compose environments. Do not use when the task is Kubernetes cluster operations or CI pipeline design.",
       "source": "original",
       "license": "MIT",
-      "sha256": "d751a2b624185eae4503a44b5334fc920e45269a5a0ba0512dda5aed01b311b3",
+      "sha256": "93f7967fa4de0dd7b11f54510ed5bd5531ac42e0b4a240b98452e228e255acd3",
       "domain": "devops",
       "path": "skills/devops/devops-docker"
     },
@@ -418,7 +418,7 @@
       "description": "Models SaaS plans, subscriptions, trials, billing state, entitlements, feature limits, and webhook-driven lifecycle changes. Use when implementing subscription-based SaaS access control. Do not use when the task is authentication implementation or rate limits unrelated to plans.",
       "source": "original",
       "license": "MIT",
-      "sha256": "aba66867ac9e8b4583d7b950ea9650911e48ee69e3909bb462987574653b5555",
+      "sha256": "f71bd1d72869d10f599471322b7a91a28854d6ed16cd8fe554be7a56bf0fe7ba",
       "domain": "backend",
       "path": "skills/backend/subscription-entitlements"
     },
@@ -698,7 +698,7 @@
       "description": "Configures frontend bundlers, build scripts, browser targets, environment modes and assets. Use when repairing Vite or framework build output, dependency resolution or production configuration. Do not use when diagnosing measured browser runtime performance or deployment infrastructure.",
       "source": "original",
       "license": "MIT",
-      "sha256": "4c74564e2b1b3f07587e803dfad490662a5963e476453841579760f7411e87ed",
+      "sha256": "24f865922c9d98a433cc1b35acd8eba34952a9e0536e7bb1ed47df412c8ce65e",
       "domain": "frontend",
       "path": "skills/frontend/frontend-build-tooling"
     },
@@ -2721,6 +2721,126 @@
       "sha256": "4b435d3f1ead9c1441190a53c6710725093d4724523eff4c64542191257b47a4",
       "domain": "vibe-coding",
       "path": "skills/vibe-coding/coding-agent-config-regression"
+    },
+    {
+      "name": "nodejs-engineering",
+      "pack": "essential-technology-foundation",
+      "description": "Implements Node.js server runtimes, package setup, streams, asynchronous I/O and shutdown. Use when creating or debugging Node.js backend services or command-line runtime behavior. Do not use when the main task is Express middleware or browser JavaScript.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "a29be1e2abb47124089973ab0072b85c094e5ee6527ee3781bb1253f66ec295a",
+      "domain": "backend",
+      "path": "skills/backend/nodejs-engineering"
+    },
+    {
+      "name": "expressjs-engineering",
+      "pack": "essential-technology-foundation",
+      "description": "Implements Express.js API routing, middleware, request validation, error handling and secure proxy behavior. Use when adding or debugging Express HTTP handlers. Do not use when the task is generic Node process management or FastAPI endpoints.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "77fbd75f72c6b72589eb4db3f97a800f72e2803de9cfa7ec03933612444db23d",
+      "domain": "backend",
+      "path": "skills/backend/expressjs-engineering"
+    },
+    {
+      "name": "python-engineering",
+      "pack": "essential-technology-foundation",
+      "description": "Implements Python packages, typed application code, virtual environments, asynchronous tasks and maintainable testing. Use when building Python backend modules or scripts. Do not use when the task is FastAPI route wiring or LangChain orchestration.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "a55d48522af21d4bd7e587c88256c810c040be6db04a10fb4470dca519ba8de7",
+      "domain": "backend",
+      "path": "skills/backend/python-engineering"
+    },
+    {
+      "name": "fastapi-engineering",
+      "pack": "essential-technology-foundation",
+      "description": "Implements FastAPI routes, Pydantic boundaries, dependency injection, ASGI lifespan and asynchronous persistence. Use when adding or reviewing FastAPI endpoints. Do not use when the main task is Python language code or identity provider administration.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "d2747ceeaf8c9f425a9a42cdb9c51cca705a5fefc908a1c49230fee7d9b04904",
+      "domain": "backend",
+      "path": "skills/backend/fastapi-engineering"
+    },
+    {
+      "name": "rabbitmq-engineering",
+      "pack": "essential-technology-foundation",
+      "description": "Implements RabbitMQ AMQP topology, queue delivery, publisher confirms, bounded consumers and retry policies. Use when configuring RabbitMQ or Spring AMQP. Do not use when designing broker-neutral event contracts or Kafka partition processing.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "e19278e7c28fac71b3c837dc8f4638c77efa6ff85be8ad6e52d8556c16d7b884",
+      "domain": "backend",
+      "path": "skills/backend/rabbitmq-engineering"
+    },
+    {
+      "name": "kafka-engineering",
+      "pack": "essential-technology-foundation",
+      "description": "Implements Apache Kafka topic, producer and consumer reliability, offsets, partitions and rebalancing. Use when configuring Kafka clients or Spring Kafka message transport. Do not use when processing event-time windows or RabbitMQ queues.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "93c2ffa32afbf0bd0f7f420e8d1660cac13e692c3832ccb69456f4c0c37febe6",
+      "domain": "backend",
+      "path": "skills/backend/kafka-engineering"
+    },
+    {
+      "name": "langchain-engineering",
+      "pack": "essential-technology-foundation",
+      "description": "Implements LangChain model adapters, prompt composition, tool schemas, structured outputs and retrieval pipelines. Use when implementing LangChain library integrations. Do not use when the primary task is LangGraph state persistence or provider-neutral RAG design.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "5aa9876aa748c1e6e9b5fccc306c86abebad7509aa5cdef199f44b1a9d3a9dd5",
+      "domain": "ai-engineering",
+      "path": "skills/ai-engineering/langchain-engineering"
+    },
+    {
+      "name": "langgraph-engineering",
+      "pack": "essential-technology-foundation",
+      "description": "Implements LangGraph typed state graphs, routing, persistence, interrupts and durable execution. Use when building LangGraph workflows and checkpoint recovery. Do not use when the task is LangChain model adapter integration or generic agent security review.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "625b1b8f2ddf0eed60bd5e29b8789c087deceb0606f3cf1e8b8e515f0bfe61eb",
+      "domain": "ai-engineering",
+      "path": "skills/ai-engineering/langgraph-engineering"
+    },
+    {
+      "name": "keycloak-engineering",
+      "pack": "essential-technology-foundation",
+      "description": "Configures Keycloak realms, OIDC clients, roles, groups, service accounts and secure identity federation. Use when integrating Keycloak with SaaS applications. Do not use when designing provider-neutral OAuth or application authorization policy alone.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "dc8f48270e02e6f77cbf2eec0cdf6cd4767f73bdd26815db84d8f63994366e42",
+      "domain": "security",
+      "path": "skills/security/keycloak-engineering"
+    },
+    {
+      "name": "redis-streams-engineering",
+      "pack": "essential-technology-foundation",
+      "description": "Implements Redis Streams consumer groups, pending entry recovery, acknowledgement and retention. Use when implementing Redis XADD, XREADGROUP or XAUTOCLAIM workflows. Do not use when configuring Redis caches or Kafka event-time streams.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "e66983c81e5e617b906a3d62a4ac580c4c3329f2cf9e369ae0848ccd8dac2336",
+      "domain": "database",
+      "path": "skills/database/redis-streams-engineering"
+    },
+    {
+      "name": "object-storage-engineering",
+      "pack": "essential-technology-foundation",
+      "description": "Implements S3-compatible object storage clients, private buckets, multipart transfers, lifecycle and tenant-scoped object operations. Use when integrating S3 or MinIO object storage. Do not use when the primary task is upload threat modeling or relational persistence.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "740abd9cbee3b4c78a9ec085f0e2e9bb458756d26ca68ddeb9d99ad45b9b5f4b",
+      "domain": "backend",
+      "path": "skills/backend/object-storage-engineering"
+    },
+    {
+      "name": "git-version-control",
+      "pack": "essential-technology-foundation",
+      "description": "Applies Git version control workflows, branches, staging, commits, conflict resolution and safe rollback. Use when managing Git changes or recovering a mistaken commit. Do not use when the primary task is parallel worktree isolation or GitHub CI configuration.",
+      "source": "original",
+      "license": "MIT",
+      "sha256": "bfce0db20578764b83e664cda68f3dfb97bcdb398d2247837840871088f2a575",
+      "domain": "vibe-coding",
+      "path": "skills/vibe-coding/git-version-control"
     }
   ],
   "source_repository": "https://github.com/cosmic-realm/backend-engineering-agent-skills",

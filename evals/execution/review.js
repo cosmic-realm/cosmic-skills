@@ -19,7 +19,7 @@ function onboard(entries,records,asOf=today()){
 function subject(skill){return hash({name:skill.name,sourceSha256:skill.sha256});}
 function reviewSkills(entries,onboarding,records,asOf=today()){
  const {trust,onboarded}=onboard(entries,onboarding,asOf),skills=new Map(catalog.map(s=>[s.name,s])),groups=new Map();
- assert.ok(Array.isArray(records)&&records.length<=2720);
+ assert.ok(Array.isArray(records)&&records.length<=2840);
  for(const r of records){
   const p=verifyEnvelope(r,trust,'reviewer');
   exact(p,['kind','skill','subjectSha256','author','sourceEvidenceSha256','reviewEvidenceSha256','date','conflict','decision']);

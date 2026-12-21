@@ -29,7 +29,7 @@ function mock(opts={}){
   return {stdout:Buffer.from(opts.badArtifact?'invalid':'COSMIC-PROBE-V1 '+input.toString().trim()+' uid caps nnp seccomp readonly tmpfs network no-host\n'),samples:opts.noSample?0:1};
  }};
 }
-test('PR21 preservation and immutable skill counts',()=>assert.deepEqual(baseline().counts,{skills:272,packs:57,agents:6,profiles:5}));
+test('PR21 preservation and reviewed catalog expansion',()=>assert.deepEqual(baseline().counts,{skills:284,packs:58,agents:6,profiles:5}));
 test('laptop profile limits reject excess resources and concurrency',()=>{assert.deepEqual(limits(),laptop);for(const p of [{cpu:2},{memoryMiB:2048},{concurrency:2},{workMiB:200,memoryMiB:256},{timeoutMs:120001}])assert.throws(()=>limits({...laptop,...p}));});
 test('preflight requires local Linux and resource enforcement',()=>{assert.ok(preflight('npipe:////./pipe/dockerDesktopLinuxEngine',info).localEndpoint);for(const bad of [{OSType:'windows'},{NCPU:1},{MemTotal:1},{SecurityOptions:[]},{SwapLimit:false},{PidsLimit:false},{CpuCfsQuota:false}])assert.throws(()=>preflight('unix:///var/run/docker.sock',{...info,...bad}));assert.throws(()=>preflight('tcp://remote:2375',info));});
 test('command fixed entry point, immutable image, no mounts, no pull',()=>{const a=createArgs(image,name,nonce,laptop);for(const flag of ['--pull=never','--network=none','--cap-drop=ALL','--read-only','--memory=1024m','--memory-swap=1024m','--entrypoint=/cosmic-probe','--log-driver=none','--pids-limit=64'])assert.ok(a.includes(flag));assert.throws(()=>createArgs('node:latest',name,nonce,laptop));assert.throws(()=>createArgs(image,'--privileged',nonce,laptop));});

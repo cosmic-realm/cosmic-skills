@@ -16,7 +16,7 @@ function collect(asOf=today(),records=[]){
  const p=read('registry/maintenance-policy.json');validatePolicy(p,asOf);
  const skills=inventory({asOf}),compat=compatibility(p,read('registry/agents.json'),asOf);
  const preserved=baseline(),deps=dependencies(root,p),quality=qualityValidate(),reviews=reviewQueue({asOf,records});
- assert.equal(skills.length,272);assert.equal(compat.agents.length,6);
+ assert.equal(skills.length,284);assert.equal(compat.agents.length,6);
  return {asOf,skills,compat,preserved,deps,quality,reviews};
 }
 function report(data){

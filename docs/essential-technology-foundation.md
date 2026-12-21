@@ -1,0 +1,13 @@
+# Essential technology foundation
+
+The December 2026 coverage review prioritizes technologies in the owner's Java/Spring, Node/Express, Python/FastAPI, SaaS and agentic-AI stack. Twelve focused skills supplement existing generic engineering guidance: Node.js, Express.js, Python, FastAPI, RabbitMQ, Kafka, LangChain, LangGraph, Keycloak, Redis Streams, S3-compatible object storage and Git. These are original concise workflows, not copies of provider documentation. They direct agents to installed-version documentation and isolated tests. They do not install the technologies, certify them or prove agent quality.
+
+Six existing skills gain targeted coverage: Java (Maven/Gradle), Spring Data JPA (Hibernate), frontend tooling (Vite/npm/pnpm/Yarn), Java testing (Mockito/JUnit), Docker (Node/Python and Compose), and subscription entitlements (Stripe/Razorpay test-mode webhooks). Shared event-driven, security, storage and RAG skills remain useful for cross-cutting design. Activate the specific technology skill only when its trigger matches.
+
+Install the focused pack: `node bin/install.js --tool codex --pack essential-technology-foundation`. The canonical domain packs also include the relevant additions. Legacy topic packs remain unchanged. Scoped Java SaaS profile continues to inherit the backend domain; the focused pack can be selected separately instead of preloading all 284 skills.
+
+## Validation and history
+
+The exact reviewed migration record binds prior and current bytes for changed files and prior/new skill digests for the six deliberate enhancements. Historical snapshots are not replaced; prior routes and public cases are preserved and 84 synthetic-draft cases added. All original skills remain present, 266 of them byte-identical. Existing 24 public benchmark fixtures remain; none is fabricated as reviewed or private. Independent review and live execution remain pending. The submitted laptop evidence is still byte-for-byte historical and is not evidence of the expanded checkout; altered runtime metadata is explicitly marked as migrated rather than recertified.
+
+Official references are listed in each skill. Key delivery and runtime details were checked against provider docs (RabbitMQ confirms/quorum, Kafka client documentation, Redis reclaim, Node event loop, Express security, Python environments, FastAPI lifespan, LangChain/LangGraph persistence, Keycloak, S3 presigned URLs, Git rollback). Version-specific API examples require checking the actual project dependency version. No provider calls, software deployment, releases or publication are authorized by this change.

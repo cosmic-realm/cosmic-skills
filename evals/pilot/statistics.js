@@ -15,7 +15,7 @@ function observation(o,p,session,task){
  const t=o.telemetry;exact(t,['coverage','installed','discovered','loaded','applied']);
  assert.ok(['complete','partial','unknown'].includes(t.coverage));
  for(const key of ['installed','discovered','loaded','applied']){
-  assert.ok(t[key]===null||Array.isArray(t[key])&&t[key].length<=272&&new Set(t[key]).size===t[key].length&&t[key].every(n=>allSkills.has(n)),'invalid telemetry');
+  assert.ok(t[key]===null||Array.isArray(t[key])&&t[key].length<=284&&new Set(t[key]).size===t[key].length&&t[key].every(n=>allSkills.has(n)),'invalid telemetry');
   if(t.coverage==='complete')assert.ok(Array.isArray(t[key]),'complete telemetry missing stage');
  }
  if(t.coverage==='complete'){
