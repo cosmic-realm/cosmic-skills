@@ -24,3 +24,15 @@ test('Windows PowerShell wrapper parses and self-tests without deployment',{skip
  assert.equal(r.status,0,r.stderr?.toString());
  assert.match(r.stdout.toString(),/PowerShell verifier loaded/);
 });
+test('real npm loads distinct isolated user and global configuration offline',()=>{
+ const os=require('node:os'),path=require('node:path');
+ const {isolatedNpmConfig,npmPath,child}=require('./runner');
+ const dir=fs.mkdtempSync(path.join(os.tmpdir(),'cosmic-npm-config-test-'));
+ try{
+  const cfg=isolatedNpmConfig(dir,true);
+  assert.notEqual(cfg.npm_config_userconfig,cfg.npm_config_globalconfig);
+  assert.equal(fs.readFileSync(cfg.npm_config_userconfig,'utf8'),'');
+  assert.equal(fs.readFileSync(cfg.npm_config_globalconfig,'utf8'),'');
+  assert.ok(child([npmPath(),'config','get','registry','--offline'],cfg),'real npm must load both configs without double-loading');
+ }finally{fs.rmSync(dir,{recursive:true,force:true});}
+});

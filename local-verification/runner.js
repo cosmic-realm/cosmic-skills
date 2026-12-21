@@ -42,17 +42,23 @@ function child(args,extra={}){
  const r=spawnSync(process.execPath,args,{cwd:root,env:{...env(),...extra},shell:false,windowsHide:true,timeout:900000,maxBuffer:16*1024*1024});
  return !r.error&&r.status===0;
 }
+function isolatedNpmConfig(base,create=false){
+ const user=path.join(base,'empty-user.npmrc'),global=path.join(base,'empty-global.npmrc'),cache=path.join(base,'npm-cache');
+ if(create){fs.writeFileSync(user,'',{flag:'wx'});fs.writeFileSync(global,'',{flag:'wx'});}
+ return {npm_config_userconfig:user,npm_config_globalconfig:global,npm_config_cache:cache};
+}
 function prepare(){
- const npm=npmPath();
- const base=path.dirname(root),conf=path.join(base,'empty-npmrc');fs.writeFileSync(conf,'',{flag:'wx'});
- assert.ok(child([npm,'ci','--ignore-scripts','--no-audit','--no-fund','--registry=https://registry.npmjs.org','--userconfig='+conf,'--globalconfig='+conf,'--cache='+path.join(base,'npm-cache')]),'dependency setup failed');
+ const npm=npmPath(),config=isolatedNpmConfig(path.dirname(root),true);
+ assert.ok(child([npm,'ci','--ignore-scripts','--no-audit','--no-fund','--registry=https://registry.npmjs.org'],config),'dependency setup failed');
  return {passed:true};
 }
 function tests(){
  const files=fs.readdirSync(path.join(root,'test')).filter(f=>f.endsWith('.test.js')).map(f=>'test/'+f);
  const offline={npm_execpath:npmPath(),npm_config_offline:'true',npm_config_ignore_scripts:'true',npm_config_audit:'false',npm_config_fund:'false'};
- const base=path.dirname(root),conf=path.join(base,'empty-npmrc');
- if(fs.existsSync(conf))Object.assign(offline,{npm_config_userconfig:conf,npm_config_globalconfig:conf,npm_config_cache:path.join(base,'npm-cache')});
+ const config=isolatedNpmConfig(path.dirname(root));
+ if(fs.existsSync(config.npm_config_userconfig)||fs.existsSync(config.npm_config_globalconfig)){
+  assert.ok(fs.existsSync(config.npm_config_userconfig)&&fs.existsSync(config.npm_config_globalconfig),'isolated npm configuration incomplete');Object.assign(offline,config);
+ }
  const checks={registry:child(['scripts/verify.js']),regression:child(['--test','--test-concurrency=1',...files],offline),sandbox:child(['evals/sandbox/cli.js','validate']),rehearsal:child(['evals/execution/cli.js','rehearse']),localVerifier:child(['--test','local-verification/runner.test.js'])};
  return {checks,passed:Object.values(checks).every(Boolean)};
 }
@@ -66,4 +72,4 @@ async function main(args){
  throw Error('unsupported operation');
 }
 if(require.main===module)main(process.argv.slice(2)).then(r=>console.log(JSON.stringify(r))).catch(()=>{console.error('Local verification stage failed; no raw logs retained.');process.exitCode=1;});
-module.exports={bundle,probe,main};
+module.exports={bundle,probe,main,npmPath,isolatedNpmConfig,child};
