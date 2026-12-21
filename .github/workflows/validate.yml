@@ -20,6 +20,7 @@ jobs:
       - run: npm run execution:validate
       - run: npm run sandbox:validate
       - run: npm run sandbox:ci-probe
+      - run: node local-verification/runner.js ci-probe
       - run: npm run release:validate
       - run: npm run release:build
       - run: npm run release:verify
@@ -46,6 +47,7 @@ jobs:
           node-version: ${{ matrix.node }}
       - run: npm ci --ignore-scripts
       - run: npm test
+      - run: node --test local-verification/runner.test.js
       - run: npm run governance:validate
       - run: npm run pilot:validate
       - run: npm run execution:validate
