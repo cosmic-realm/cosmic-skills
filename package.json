@@ -45,6 +45,7 @@
     "docs/migration.md",
     "docs/pilot/engineering.md",
     "docs/pilot/execution-infrastructure.md",
+    "docs/pilot/local-sandbox.md",
     "docs/qa-engineering-research.md",
     "docs/quality-evaluation-engineering.md",
     "docs/release/engineering.md",
@@ -119,6 +120,16 @@
     "evals/routing-cases.json",
     "evals/runners/live.js",
     "evals/runners/offline.js",
+    "evals/sandbox/Dockerfile",
+    "evals/sandbox/cli.js",
+    "evals/sandbox/contract.js",
+    "evals/sandbox/image.js",
+    "evals/sandbox/integration.js",
+    "evals/sandbox/pr21-baseline.json",
+    "evals/sandbox/probe.c",
+    "evals/sandbox/profile.js",
+    "evals/sandbox/supervisor.js",
+    "evals/sandbox/transport.js",
     "evals/schemas/case.schema.json",
     "evals/schemas/observation.schema.json",
     "evals/scorers/outcomes.js",
@@ -450,6 +461,7 @@
     "test/quality-evaluation.test.js",
     "test/release.test.js",
     "test/routing-framework.test.js",
+    "test/sandbox.test.js",
     "test/security-pack.test.js",
     "test/skill-quality.test.js",
     "test/vibe-pack.test.js"
@@ -492,7 +504,11 @@
     "pilot:report": "node evals/pilot/cli.js report",
     "release:readiness": "node evals/pilot/cli.js release-readiness",
     "execution:validate": "node evals/execution/cli.js validate",
-    "execution:rehearse": "node evals/execution/cli.js rehearse"
+    "execution:rehearse": "node evals/execution/cli.js rehearse",
+    "sandbox:validate": "node evals/sandbox/cli.js validate",
+    "sandbox:preflight": "node evals/sandbox/cli.js preflight",
+    "sandbox:probe": "node evals/sandbox/cli.js probe",
+    "sandbox:ci-probe": "node evals/sandbox/cli.js ci-probe"
   },
   "devDependencies": {
     "yaml": "2.9.1"

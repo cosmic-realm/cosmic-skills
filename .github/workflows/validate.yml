@@ -18,6 +18,8 @@ jobs:
       - run: npm run governance:validate
       - run: npm run pilot:validate
       - run: npm run execution:validate
+      - run: npm run sandbox:validate
+      - run: npm run sandbox:ci-probe
       - run: npm run release:validate
       - run: npm run release:build
       - run: npm run release:verify
@@ -47,6 +49,7 @@ jobs:
       - run: npm run governance:validate
       - run: npm run pilot:validate
       - run: npm run execution:validate
+      - run: npm run sandbox:validate
       - run: npm run pilot:rehearse
       - run: npm run execution:rehearse
       - run: npm run eval:validate

@@ -46,6 +46,7 @@ function baseline(base=root,snapshot=read('governance/p5-baseline.json',base)){
 }
 const pilotIntegration=require('../evals/pilot/integration');
 const executionIntegration=require('../evals/execution/integration');
+const sandboxIntegration=require('../evals/sandbox/integration');
 const governanceCommands=['validate','audit','review-queue','compatibility','report','release-readiness'];
 const addedFiles=['GOVERNANCE.md','MAINTAINERS.md','docs/governance/engineering.md','docs/governance/incident-response.md',
  'governance/cli.js','governance/common.js','governance/evaluation.js','governance/lifecycle.js','governance/maintenance.js','governance/p5-baseline.json',
@@ -53,13 +54,13 @@ const addedFiles=['GOVERNANCE.md','MAINTAINERS.md','docs/governance/engineering.
 function packagePolicy(pkg,snapshot){
  const {files,scripts,...metadata}=pkg;
  assert.deepEqual(metadata,snapshot.packageMetadata,'P5 package metadata changed');
- const expected={...snapshot.packageScripts,...Object.fromEntries(governanceCommands.map(c=>['governance:'+c,'node governance/cli.js '+c])),...pilotIntegration.scripts,...executionIntegration.scripts};
+ const expected={...snapshot.packageScripts,...Object.fromEntries(governanceCommands.map(c=>['governance:'+c,'node governance/cli.js '+c])),...pilotIntegration.scripts,...executionIntegration.scripts,...sandboxIntegration.scripts};
  assert.deepEqual(scripts,expected,'package command set changed');
- assert.deepEqual([...files].sort(),[...snapshot.packageFiles,...addedFiles,...pilotIntegration.files,...executionIntegration.files].sort(),'package allowlist changed');
+ assert.deepEqual([...files].sort(),[...snapshot.packageFiles,...addedFiles,...pilotIntegration.files,...executionIntegration.files,...sandboxIntegration.files].sort(),'package allowlist changed');
 }
 const steps={
- candidate:['npm ci --ignore-scripts','npm run governance:validate','npm run pilot:validate','npm run execution:validate','npm run release:validate','npm run release:build','npm run release:verify'],
- test:['npm ci --ignore-scripts','npm test','npm run governance:validate','npm run pilot:validate','npm run execution:validate','npm run pilot:rehearse','npm run execution:rehearse','npm run eval:validate','npm run quality:validate','npm run context:validate','npm run context:benchmark','npm run package:smoke','npm run release:smoke -- release-candidate']
+ candidate:['npm ci --ignore-scripts','npm run governance:validate','npm run pilot:validate','npm run execution:validate','npm run sandbox:validate','npm run sandbox:ci-probe','npm run release:validate','npm run release:build','npm run release:verify'],
+ test:['npm ci --ignore-scripts','npm test','npm run governance:validate','npm run pilot:validate','npm run execution:validate','npm run sandbox:validate','npm run pilot:rehearse','npm run execution:rehearse','npm run eval:validate','npm run quality:validate','npm run context:validate','npm run context:benchmark','npm run package:smoke','npm run release:smoke -- release-candidate']
 };
 function workflow(w,p){
  exact(w,['name','on','permissions','jobs']);assert.deepEqual(Object.keys(w.on).sort(),['pull_request','push']);
