@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "baseCommit": "a8e7ecbbb6f6a2b1a6fb2cfc3e711b9678e21a36",
+  "files": {
+    "README.md": {
+      "from": "a9bac0157da566beab28087f636f80e7ae177891221f81932dcf4802c8f6cf50",
+      "to": "8c6c5652d303f5e3cc44e7ad4bc227b8cd6962d1ed65e0ec3e09ca1f81e3f0f0"
+    },
+    "evals/execution/cli.js": {
+      "from": "eaa59c3a770972ea6dd3d28ad6252baf9b78736e85eb0673b0ed5ae1bb8cee2d",
+      "to": "2e289fd8d670c8c97403cf920b6784a327cca93a2baa3c09a603b4dd4f0eaf41"
+    },
+    "evals/pilot/readiness.js": {
+      "from": "e94b2fb714582baacf705051060a6696b2a449899dcc633f1c969722e5e4e8b5",
+      "to": "88bdfa5e897f9a3df1d8baf97538ac77e0e7602f2ab30ff1090e61286067f1dd"
+    },
+    "evals/sandbox/cli.js": {
+      "from": "56b1c46fa4cc17be1eea389863e3f9f383d1fb1a836b936a8b9a0d0cc219bcf9",
+      "to": "06d4949a6ce27212164e134380fa7311affa70f799ec1dc665a098716b13eeed"
+    },
+    "evals/sandbox/supervisor.js": {
+      "from": "7b41beef615d421996fdf983b774a5ae8e8f5636dd01d9a5535e313d9357af95",
+      "to": "0ad7c8a9fe0a6da073239e9ab8ee6da63b7826d60cd8a244cf9ffc920ab92b0e"
+    },
+    "evals/sandbox/transport.js": {
+      "from": "eb226a820fdc188ade506246231f47de30c5309e3735162f2510300ad2e41cce",
+      "to": "147a423db4d8540dedb975985165430c6722a6397b4f8dfaa9788e9dbf90d135"
+    },
+    "governance/common.js": {
+      "from": "177c9ae3d79c1b7945f7b9c430d51d4ed8b56c206660732b6765a0736a87f671",
+      "to": "6e4607f95ac35477dd0522ced13a3fd2d14f9d674174e6f29f198de25ebec073"
+    },
+    "governance/foundation-migration.js": {
+      "from": "53f2e67c1331bc6c795dd2eeabc8405c6627757fcafb93df44292c5bcfd29cd3",
+      "to": "05be747dce6b55fa777ec80602af26a63293437fd2551b1545364d2027d47cfc"
+    },
+    "governance/maintenance.js": {
+      "from": "61339b9d16e6d3a1ed7298c81a923727fe65815000273d87216a68b372b477f6",
+      "to": "2ad301c906e42031f26cde9ac4dc86d874b2431124961863f0bd4a1484d2383d"
+    },
+    "package.json": {
+      "from": "794be6559e296f7331b0629b64fed2a1a930773557f76ba6d6b9ae9c1a480f62",
+      "to": "ca0ec32ba0fe19fac9afaaaf92be4c25ba503968888f62e6470a51b9999ac14d"
+    },
+    "release/policy.js": {
+      "from": "7bf67700bf7a33beeb352e0f33990f99ce1b761ccc4d78d90313924d873d0829",
+      "to": "73fcab7ee2b7df953a304752dc0e33147ecc6250978c6e9ed699ed444fa002d5"
+    },
+    "release/smoke.js": {
+      "from": "9a7996b519893e9c8df8e4c27a27e5be92c780c13be0e2d3d7a74f256de0ef63",
+      "to": "990b642fc79f2e16057f521cf39a560a7f23d32ae8426f43644d43fea0578b24"
+    },
+    "test/execution.test.js": {
+      "from": "a0e1a39f5ef7a650d95dc3b8d4903192294bfef7485a771652ffb0455d53246a",
+      "to": "e399f96b76e62fa9142c7a8242ad6c86ac3845eb5791cc18321bc9bb39bf6d10"
+    },
+    "test/governance.test.js": {
+      "from": "c4c72d0093dad0ce72dadb20706a95bcd7ed0875bd2518265785a46fca96611a",
+      "to": "983af48cd2ebf42f591c2b7f73083c16a2dfd0da825a06d7d6bdb29c8b58e209"
+    },
+    "test/pilot.test.js": {
+      "from": "095161567a1ec1cb7a0e7cb8bda78906be79f9210dc110c34b716e401f9789d2",
+      "to": "2ffd564cce43dce9cc31e180add8fd270d91756f52738078101eadce399c09cb"
+    },
+    "test/release.test.js": {
+      "from": "3906ff8f1718dfc159a76cf9c09735e99ff2572c9f4abbd56814acd883e153ea",
+      "to": "c22ce3f7bfe7d685240b140fc64550712b56c53d4961eee9526660ad76f84c4e"
+    },
+    "test/sandbox.test.js": {
+      "from": "1fc07b8199405da31932c81d7197af7da97661cfd135859369dbf2cdb5e95a8b",
+      "to": "3df0c2ef85c7b6c8624342794bb038edd43151fd4209925e8ea1318bed54d79d"
+    }
+  }
+}

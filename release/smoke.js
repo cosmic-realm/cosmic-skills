@@ -14,6 +14,7 @@ module.exports=function smoke(out){
     assert.equal(Object.keys(JSON.parse(invoke('--list-tools','--json')).agents).length,6);
     assert.equal(JSON.parse(invoke('--list-profiles','--json')).length,5);
     run(process.execPath,[path.join(pkg,'context','cli.js'),'validate'],d);
+    run(process.execPath,[path.join(pkg,'evals','cli.js'),'validate'],d);
     const quality=JSON.parse(run(process.execPath,[path.join(pkg,'evals','quality','cli.js'),'validate'],d));
     assert.equal(quality.fixtures,24);assert.equal(quality.skillsMapped,284);
     invoke('--tool','codex','--profile','java-saas','--dry-run');

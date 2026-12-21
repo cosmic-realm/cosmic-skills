@@ -21,7 +21,12 @@ test('SemVer accepts canonical versions, rejects ambiguous versions',()=>{
   for(const v of ['v1.2.3','01.2.3','1.2','1.2.3-01','1.2.3-','1.2.3+'])assert.ok(!semver.test(v));
 });
 test('unsafe or sensitive path names rejected',()=>{
-  for(const p of ['../escape','/etc/passwd','a/../b','a\\b','docs/.env','evals/local-runs/report.json','docs/key.pem','a/aux.txt','a/secret.log','a/node_modules/x','a//b','a/dir.'])assert.ok(!validPath(p),p);
+  for(const p of ['../escape','/etc/passwd','a/../b','a\\b','docs/.env','evals/local-runs/report.json','docs/key.pem','a/aux.txt','a/com¹.txt','a/secret.log','a/node_modules/x','a//b','a/dir.'])assert.ok(!validPath(p),p);
+});
+test('package allowlist excludes dev-only and repo-internal paths',()=>{
+  const p=validate(root);
+  for(const prefix of ['test/','governance/','scripts/','release/','evals/pilot/','evals/execution/','evals/sandbox/'])
+    assert.ok(!p.files.some(f=>f.startsWith(prefix)),'unexpected dev path prefix: '+prefix);
 });
 test('metadata validation rejects missing privacy guard and lock drift',()=>temp(d=>{
   clone(d);const file=path.join(d,'package.json'),p=JSON.parse(fs.readFileSync(file));

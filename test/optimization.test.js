@@ -12,8 +12,8 @@ test('optimization migration maps exactly 108 skills without weakening unrelated
   assert.equal(expectedSkillHash(n,r.from),r.to);assert.equal(expectedSkillHash(n,'0'.repeat(64)),'0'.repeat(64));
  }
  for(const [p,r] of Object.entries(record.files)){
-  assert.notEqual(r.from,r.to);assert.equal(sha(fs.readFileSync(path.join(root,p))),r.to,p);
-  assert.equal(expectedFileHash(p,r.from),r.to);assert.equal(expectedFileHash(p,'0'.repeat(64)),'0'.repeat(64));
+  assert.notEqual(r.from,r.to);assert.equal(sha(fs.readFileSync(path.join(root,p))),expectedFileHash(p,r.to),p);
+  assert.equal(expectedFileHash(p,r.from),expectedFileHash(p,r.to));assert.equal(expectedFileHash(p,'0'.repeat(64)),'0'.repeat(64));
  }
  assert.equal(sum(context.skills,'document').estimatedTokens,123324);
  assert.equal(sum(context.skills,'metadata').estimatedTokens,13887);

@@ -131,7 +131,7 @@ Repository tests verify content and installation integrity, not live client comp
 
 - Evaluate frontend, QA, DevOps/SRE, Cybersecurity/AppSec, Database/Data Engineering, AI/Agentic AI Engineering and Vibe Coding skills against real applications.
 - Evaluate routing accuracy with actual agents.
-- Verify platform-specific adapters and add Cursor support.
+- Verify native discovery and activation across all six supported adapters (Claude Code, Codex, Gemini CLI, Google Antigravity, Cursor, and GitHub Copilot).
 - Add installation workflows and versioned releases as the library matures.
 
 MIT license.

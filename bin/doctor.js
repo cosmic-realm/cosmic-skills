@@ -31,7 +31,7 @@ function inspectRoot(base,relativePath,scope,catalog,chosen) {
       const expected=catalog.get(name),owned=Object.hasOwn(manifest,name);
       try {
         const fp=fingerprint(safePath(dir,path.join(dir,name)));
-        if(!owned && !fp?.startsWith('dir:'))continue;
+        if(!owned && !fp?.startsWith('dir:') && !expected)continue;
         const state=!fp?'missing':!owned?'unmanaged':fp!=='dir:'+manifest[name]?'modified':!expected?'retired':manifest[name]===expected.sha256?'current':'outdated';
         row.skills.push({name,state});
       }catch(e){row.skills.push({name,state:'unsafe'});row.warnings.push(name+': '+e.message);}

@@ -24,7 +24,9 @@ const handle=s=>typeof s==='string'&&/^[a-z0-9](?:[a-z0-9-]{0,37}[a-z0-9])?$/.te
 function https(s){
  assert.ok(bounded(s,2048),'invalid source URL');
  const u=new URL(s);
- assert.ok(u.protocol==='https:'&&!u.username&&!u.password&&!u.port&&u.hostname.includes('.')&&!/[\\]/.test(s),'source must be a public HTTPS reference');
+ const h=u.hostname.toLowerCase();
+ const isPrivate=h.startsWith('[')||/^(?:127\.|10\.|192\.168\.|169\.254\.|0\.|172\.(?:1[6-9]|2\d|3[01])\.)/.test(h)||/\.(?:local|internal)$/.test(h);
+ assert.ok(u.protocol==='https:'&&!u.username&&!u.password&&!u.port&&h.includes('.')&&!isPrivate&&!/[\\]/.test(s),'source must be a public HTTPS reference');
  return s;
 }
 function readBytes(file,base=root,limit=4*1024*1024){

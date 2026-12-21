@@ -6,7 +6,7 @@ const read=(root,file)=>JSON.parse(fs.readFileSync(path.join(root,file),'utf8'))
 const hash=(bytes,algorithm='sha256')=>crypto.createHash(algorithm).update(bytes).digest('hex');
 const semver=/^(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)(?:-((?:0|[1-9]\d*|\d*[a-zA-Z-][0-9a-zA-Z-]*)(?:\.(?:0|[1-9]\d*|\d*[a-zA-Z-][0-9a-zA-Z-]*))*))?(?:\+[0-9a-zA-Z-]+(?:\.[0-9a-zA-Z-]+)*)?$/;
 function validPath(p){
-  return typeof p==='string' && p.split('/').every(x=>/^[A-Za-z0-9][A-Za-z0-9._-]*$/.test(x)&&!x.endsWith('.')&&!/^(?:con|prn|aux|nul|com[1-9]|lpt[1-9])(?:\.|$)/i.test(x)) &&
+  return typeof p==='string' && p.split('/').every(x=>/^[A-Za-z0-9][A-Za-z0-9._-]*$/.test(x)&&!x.endsWith('.')&&!/^(?:con|prn|aux|nul|com[1-9¹²³]|lpt[1-9¹²³])(?:\.|$)/i.test(x)) &&
     !/(?:^|\/)(?:local-runs|node_modules|dist|credentials|secrets)(?:\/|$)/i.test(p) && !/\.(?:log|pem|key|p12|pfx|tgz|tmp)$/i.test(p);
 }
 function files(root){

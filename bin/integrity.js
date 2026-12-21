@@ -5,7 +5,7 @@ const crypto = require('node:crypto');
 const DIGEST = /^[a-f0-9]{64}$/;
 const SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const stat = p => fs.lstatSync(p, { throwIfNoEntry: false });
-const portableName = name => typeof name==='string' && !/[<>:"/\\|?*\x00-\x1f]/.test(name) && !/[. ]$/.test(name) &&
+const portableName = name => typeof name==='string' && name.length>0 && !/[<>:"/\\|?*\x00-\x1f]/.test(name) && !/[. ]$/.test(name) &&
   !/^(?:con|prn|aux|nul|com[1-9¹²³]|lpt[1-9¹²³])(?:\.|$)/i.test(name);
 const portableSlug = name => typeof name==='string' && SLUG.test(name) && name.length<=64 && portableName(name);
 const sha = bytes => crypto.createHash('sha256').update(bytes).digest('hex');

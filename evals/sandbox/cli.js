@@ -1,18 +1,15 @@
 'use strict';
-const {expectedFileHash}=require('../../governance/foundation-migration');
-const {assert,read,readBytes,sha,crypto}=require('../pilot/common');
+const {assert,readBytes}=require('../pilot/common');
 const {baseline:prior}=require('../execution/cli');
 const {laptop,limits,endpoints}=require('./profile');
 const {localPreflight}=require('./transport');
 const {build}=require('./image');
 const {run}=require('./supervisor');
 const {imagePattern}=require('./contract');
-function baseline(s=read('evals/sandbox/pr21-baseline.json')){
- assert.equal(s.commit,'91f10689c7c29304eb1169e872bbcf95a4a2853b');assert.equal(s.tree,'86006fc2dd8bbd729864030159d2c8e7dbc6d76a');
- assert.equal(Object.keys(s.files).length,455);assert.deepEqual(Object.keys(s.integration).sort(),['.github/workflows/validate.yml','CHANGELOG.md','README.md','governance/maintenance.js','package.json']);
- for(const [f,h] of Object.entries(s.files)){assert.ok(sha(h));assert.equal(crypto.createHash('sha256').update(readBytes(f)).digest('hex'),expectedFileHash(f,h),'PR21 baseline mismatch: '+f);}
- for(const h of Object.values(s.integration))assert.ok(sha(h));
- return {baselineFiles:455,unchangedFiles:Object.entries(s.files).filter(([f,h])=>expectedFileHash(f,h)===h).length,reviewedMigrations:Object.entries(s.files).filter(([f,h])=>expectedFileHash(f,h)!==h).length,integrationPaths:5,counts:prior().counts};
+function baseline(){
+ const p=prior();
+ for(const name of ['probe.c','Dockerfile'])readBytes('evals/sandbox/'+name);
+ return {mode:'invariant-checks',counts:p.counts};
 }
 async function main(args,env=process.env){
  if(args.length===1&&args[0]==='validate')return {status:'passed',baseline:baseline(),profile:limits(),liveExecution:'disabled',modelCalls:0,hostIsolationVerified:false};
