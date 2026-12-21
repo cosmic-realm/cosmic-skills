@@ -152,3 +152,11 @@ node bin/install.js --tool codex --profile java-saas --dry-run
 npm run context:plan -- --task "Implement tenant isolation" --profile java-saas
 npm run context:benchmark
 ```
+
+### Distribution and release candidates
+
+The npm package is private by design until separately approved for publication.
+Use `npm run release:validate` and `npm run release:smoke` for offline
+validation; see [RELEASING.md](RELEASING.md) and the
+[distribution engineering guide](docs/release/engineering.md) for the complete
+candidate process. Release candidate preparation never publishes packages.
