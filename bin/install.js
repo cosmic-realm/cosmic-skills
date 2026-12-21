@@ -46,7 +46,7 @@ function main() {
     console.log(opts.json?JSON.stringify(registry,null,2):ids.map(id=>id+' — '+registry.agents[id].label).join('\n'));
     return;
   }
-  if (opts.list) { for (const p of PACKS) { console.log(`\n${p}`); for (const s of CATALOG.filter(x=>PACK_MEMBERS[p].includes(x.name))) console.log(`  ${s.name.padEnd(32)} ${s.description}`); } return; }
+  if (opts.list) { if (Object.keys(opts).some(k => k !== 'list')) fail('--list does not take filters or actions'); for (const p of PACKS) { console.log(`\n${p}`); for (const s of CATALOG.filter(x=>PACK_MEMBERS[p].includes(x.name))) console.log(`  ${s.name.padEnd(32)} ${s.description}`); } return; }
   if (opts.global && opts.dir) fail('use --global or --dir, not both');
   const selectedTools=selectTools(opts.tool || (opts.doctor?'all-supported':'all'));
   let chosen=opts.profile!==undefined?selectProfile(opts.profile):CATALOG;
@@ -87,7 +87,7 @@ function main() {
       if (updating && state==='missing') continue;
       if (opts.uninstall) {
         if (state==='missing') {
-          if (Object.hasOwn(manifest,skill.name)) {delete manifest[skill.name];manifestChanged=true;}
+          if (Object.hasOwn(manifest,skill.name)) {console.log(`  ${opts['dry-run']?'would prune':'prune    '} ${skill.name} (missing on disk; removing stale manifest entry)`);delete manifest[skill.name];manifestChanged=true;}
           continue;
         }
         if (state!=='ours') { console.log(`  keep     ${skill.name} (${state}; not removing user-owned/edited files)`); skipped++; continue; }

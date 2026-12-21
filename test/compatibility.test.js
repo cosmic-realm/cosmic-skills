@@ -65,8 +65,19 @@ test('diagnostics reject mutation flags and do not create directories',t=>{
  assert.equal(Object.keys(JSON.parse(ok(run(d,'--list-tools','--json'))).agents).length,6);
 });
 test('portable names reject reserved devices, trailing dots, alternate streams',()=>{
- for(const n of ['CON','aux.txt','COM1','LPT9','x:stream','bad.','bad ','foo\\bar','bad?'])assert.equal(portableName(n),false,n);
+ for(const n of ['','CON','aux.txt','COM1','LPT9','x:stream','bad.','bad ','foo\\bar','bad?'])assert.equal(portableName(n),false,n);
  assert.equal(portableSlug('nul'),false);assert.equal(portableSlug('tdd'),true);
+});
+test('doctor reports unmanaged regular file colliding with a known skill slug',t=>{
+ const d=temp(t),dir=path.join(d,'.agents','skills');fs.mkdirSync(dir,{recursive:true});
+ const file=path.join(dir,'tdd');fs.writeFileSync(file,'regular file');
+ const report=doctor(d,'--tool','codex','--skill','tdd');
+ assert.equal(report.roots.find(r=>r.path==='.agents/skills').skills.find(s=>s.name==='tdd').state,'unmanaged');
+ assert.equal(fs.readFileSync(file,'utf8'),'regular file');
+});
+test('list command rejects conflicting filters and actions',t=>{
+ const d=temp(t);
+ for(const args of [['--list','--uninstall'],['--list','--pack','backend'],['--list','--skill','tdd']])assert.equal(run(d,...args).status,1,args.join(' '));
 });
 test('case collision is rejected before replacement on every OS',t=>{
  const d=temp(t),p=path.join(d,'.agents','skills','TDD');fs.mkdirSync(p,{recursive:true});fs.writeFileSync(path.join(p,'SKILL.md'),'sentinel');

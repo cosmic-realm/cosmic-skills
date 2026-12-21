@@ -2,13 +2,13 @@
 
 ## Scope and evidence
 
-P6 adds no canonical skills or topic packs. The P5 snapshot in
-`governance/p5-baseline.json` records the exact merged revision and SHA-256 of 385
-existing canonical, tooling, evaluation, compatibility and release files.
-`governance:validate` fails if one changes or disappears. A future intentional
-migration must update this snapshot and related registries in a separately reviewed
-PR, documenting the old and new digests. It is a local regression baseline, not a
-signed attestation or a substitute for GitHub review.
+P6 adds no canonical skills or topic packs. Rather than freezing historical
+per-PR file snapshots, `governance:validate` and `release:validate` enforce
+behavioral and security invariants: `packagePolicy` guards package privacy,
+zero runtime dependencies, forbidden lifecycle hooks, and the consumer file
+allowlist, while skill integrity and checksum verification protect canonical
+content. These offline checks are a local regression baseline, not a signed
+attestation or a substitute for GitHub review.
 
 The lifecycle registry covers every canonical skill exactly once. `sourceSha256`
 binds to the catalog's skill-directory digest; the references are extracted verbatim

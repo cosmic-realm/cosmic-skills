@@ -50,7 +50,6 @@ for(const skill of data.skills){
  const required=['## Activation','## When not to use','## Workflow','## Success criteria (measurable)','## Guardrails','## Context budget','## References'];
  for(const heading of required) if(!content.includes(heading)) bad(`missing required section ${heading}`);
  if(!/Positive example:/i.test(content)) bad('missing positive activation example');
- const negative=(content.match(/^-\s+/gm)||[]).length;
  const noUse=(content.match(/^-\s+(?:Do not activate|Route )/gmi)||[]).length;
  if(noUse<2) bad('requires at least two explicit negative routing examples');
  const criteria=(content.match(/^- \[ \] /gm)||[]).length;

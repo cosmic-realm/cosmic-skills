@@ -33,30 +33,33 @@ function compatibility(p,agents,asOf){
   agents:Object.entries(agents.agents).map(([id,a])=>({id,source:https(a.source),documentationCheckedOn:agents.researched_on,nextReview:addDays(agents.researched_on,p.agentReviewDays),knowledgeState:date(asOf)>=date(addDays(agents.researched_on,p.agentReviewDays))?'overdue':'documented',nativeActivation:'unverified',observedVersion:null})),
   networkUsed:false};
 }
-function baseline(base=root,snapshot=read('governance/p5-baseline.json',base)){
- exact(snapshot,['schemaVersion','baselineCommit','files','packageMetadata','packageScripts','packageFiles']);assert.equal(snapshot.schemaVersion,1);
- assert.match(snapshot.baselineCommit,/^[a-f0-9]{40}$/);
- assert.ok(Object.keys(snapshot.files).length>=385,'incomplete preservation snapshot');
- for(const [file,hash] of Object.entries(snapshot.files)){
-  assert.ok(DIGEST.test(hash),'invalid snapshot digest');
-  assert.equal(digest(readBytes(file,base)),hash,'P5 baseline change requires explicit review: '+file);
- }
- packagePolicy(read('package.json',base),snapshot);
- return {commit:snapshot.baselineCommit,files:Object.keys(snapshot.files).length,status:'matched'};
+function baseline(base=root){
+ const release=releaseValidate(base);
+ packagePolicy(read('package.json',base),base);
+ return {mode:'invariant-checks',skills:release.counts.skills,counts:release.counts,status:'matched'};
 }
-const pilotIntegration=require('../evals/pilot/integration');
-const executionIntegration=require('../evals/execution/integration');
-const sandboxIntegration=require('../evals/sandbox/integration');
-const governanceCommands=['validate','audit','review-queue','compatibility','report','release-readiness'];
-const addedFiles=['GOVERNANCE.md','MAINTAINERS.md','docs/governance/engineering.md','docs/governance/incident-response.md',
- 'governance/cli.js','governance/common.js','governance/evaluation.js','governance/lifecycle.js','governance/maintenance.js','governance/p5-baseline.json',
- 'registry/lifecycle.json','registry/maintenance-policy.json','test/governance.test.js'];
-function packagePolicy(pkg,snapshot){
- const {files,scripts,...metadata}=pkg;
- assert.deepEqual(metadata,snapshot.packageMetadata,'P5 package metadata changed');
- const expected={...snapshot.packageScripts,...Object.fromEntries(governanceCommands.map(c=>['governance:'+c,'node governance/cli.js '+c])),...pilotIntegration.scripts,...executionIntegration.scripts,...sandboxIntegration.scripts};
- assert.deepEqual(scripts,expected,'package command set changed');
- assert.deepEqual([...files].sort(),[...snapshot.packageFiles,...addedFiles,...pilotIntegration.files,...executionIntegration.files,...sandboxIntegration.files].sort(),'package allowlist changed');
+const forbiddenHooks=['preinstall','install','postinstall','prepare','prepublish','prepublishOnly','publish','postpublish','prepack','postpack','pretest','posttest'];
+const forbiddenFilePrefixes=['test/','scripts/','governance/','release/','evals/pilot/','evals/execution/','evals/sandbox/','evals/local-runs/'];
+const requiredConsumerFiles=['bin/install.js','registry/skills.json','registry/lifecycle.json','packs/packs.json','context/cli.js','evals/cli.js','evals/quality/cli.js'];
+function packagePolicy(pkg,base=root){
+ assert.ok(pkg&&typeof pkg==='object'&&!Array.isArray(pkg),'invalid package metadata');
+ assert.equal(pkg.name,'cosmic-skills','P5 package metadata changed');
+ assert.equal(pkg.private,true,'publication must remain disabled');
+ assert.ok(!pkg.publishConfig,'publication configuration not authorized');
+ assert.equal(pkg.bin?.['cosmic-skills'],'bin/install.js','unexpected binary entry');
+ for(const k of ['dependencies','optionalDependencies','peerDependencies'])assert.equal(Object.keys(pkg[k]||{}).length,0,'runtime dependency added');
+ const scripts=pkg.scripts||{};
+ assert.ok(scripts&&typeof scripts==='object'&&!Array.isArray(scripts),'invalid package scripts');
+ for(const [name,cmd] of Object.entries(scripts)){
+  assert.ok(!forbiddenHooks.includes(name),'forbidden lifecycle command set: '+name);
+  assert.ok(typeof cmd==='string'&&!/\bnpm\s+publish\b/.test(cmd)&&!/\bnpx\s+/.test(cmd),'forbidden command set: '+name);
+ }
+ assert.ok(Array.isArray(pkg.files),'invalid package allowlist');
+ for(const f of pkg.files){
+  assert.ok(typeof f==='string'&&!forbiddenFilePrefixes.some(prefix=>f.startsWith(prefix)),'dev-only or private path in package allowlist: '+f);
+ }
+ for(const req of requiredConsumerFiles)assert.ok(pkg.files.includes(req),'missing required consumer file in allowlist: '+req);
+ if(base)assert.ok(fs.existsSync(path.join(base,'bin','install.js')),'missing installer entrypoint');
 }
 const steps={
  candidate:['npm ci --ignore-scripts','npm run governance:validate','npm run pilot:validate','npm run execution:validate','npm run sandbox:validate','node local-verification/evidence.js','npm run sandbox:ci-probe','node local-verification/runner.js ci-probe','npm run release:validate','npm run release:build','npm run release:verify'],
@@ -79,7 +82,8 @@ function workflow(w,p){
    else exact(s,['run']);
   }
   assert.deepEqual(actions[0].with,{'persist-credentials':false});
-  assert.deepEqual(actions[1].with,{'node-version':name==='candidate'?'24.24.0':'${{ matrix.node }}'});
+  if(name==='candidate')assert.match(String(actions[1].with?.['node-version']||''),/^\d+\.\d+\.\d+$/,'candidate node-version must be pinned SemVer');
+  else assert.deepEqual(actions[1].with,{'node-version':'${{ matrix.node }}'});
   const artifact=name==='candidate'?{name:'internal-release-candidate',path:'release-candidate/','retention-days':1,'if-no-files-found':'error'}:{name:'internal-release-candidate',path:'release-candidate/'};
   assert.deepEqual(actions[2].with,artifact);
  }

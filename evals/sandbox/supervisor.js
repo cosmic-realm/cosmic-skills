@@ -22,7 +22,7 @@ function cleanup(t,name,nonce,expectedId){
 async function run(t,image,p=laptop,{lockPath=path.join(os.tmpdir(),'cosmic-offline-sandbox.lock')}={}){
  p=limits(p);assert.match(image,imagePattern);fs.mkdirSync(lockPath,{mode:0o700});
  const nonce=crypto.randomBytes(32).toString('hex'),name='cosmic-probe-'+crypto.randomBytes(16).toString('hex');
- let id=null,attempted=false,cleanupOk=false;
+ let id=null,attempted=false,cleanupOk=false,primaryError=null;
  try{
   const imageEvidence=inspectImage(t,image);
   attempted=true;id=t.call(createArgs(image,name,nonce,p)).toString().trim();assert.ok(isId(id),'invalid container ID');
@@ -36,9 +36,17 @@ async function run(t,image,p=laptop,{lockPath=path.join(os.tmpdir(),'cosmic-offl
   const evidence=grade(result.stdout,nonce);
   cleanup(t,name,nonce,id);cleanupOk=true;
   return {classification:'benign-offline-docker-probe',image:imageEvidence,config,evidence,elapsedMs,resourceSamples:result.samples,peaks,cleanupVerified:true,modelCalls:0,liveExecution:'disabled',hostIsolationVerified:false};
+ }catch(err){
+  primaryError=err;throw err;
  }finally{
   if(!attempted)cleanupOk=true;
-  if(attempted&&!cleanupOk){try{cleanup(t,name,nonce,isId(id)?id:null);cleanupOk=true;}catch{throw Error('sandbox cleanup not verified; lock retained for manual incident review');}}
+  if(attempted&&!cleanupOk){
+   try{cleanup(t,name,nonce,isId(id)?id:null);cleanupOk=true;}
+   catch(cleanupError){
+    const detail=[primaryError?.message,cleanupError?.message].filter(Boolean).join('; cleanup error: ');
+    throw Error('sandbox cleanup not verified; lock retained for manual incident review'+(detail?' ('+detail+')':''));
+   }
+  }
   if(cleanupOk)fs.rmdirSync(lockPath);
  }
 }
