@@ -176,3 +176,10 @@ Run `npm run governance:validate`, `npm run governance:report` and
 272 skill lifecycle records, compatibility and review gaps. See [governance](GOVERNANCE.md)
 and [maintenance engineering](docs/governance/engineering.md). Reports are offline
 and advisory; no independent certification or publication authorization is implied.
+
+### Independent benchmark pilot (P7)
+
+Run `npm run pilot:validate`, `npm run pilot:rehearse` and
+`npm run release:readiness` for offline preservation, simulation and readiness
+contracts. See [P7 engineering](docs/pilot/engineering.md). The 24 private
+benchmark slots are unassigned; no live execution or release is authorized.
