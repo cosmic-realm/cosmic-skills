@@ -11,9 +11,9 @@ Thanks for improving Cosmic Skills.
 5. Give a short workflow with version-aware, authoritative references.
 6. Add at least three binary, evidence-based success criteria.
 7. Keep the file below 1,200 estimated tokens. Move deep references/examples into separate files and load them only when needed.
-8. Update `evals/routing-cases.json` when activation boundaries change.
-9. Run `npm ci --ignore-scripts` and `npm test`; also run the routing fixtures against supported agent/model versions before proposing a release.
-10. Update `registry/skills.json` entries and `packs/packs.json` membership. Update hashes by running `node scripts/verify.js --update` after reviewing the changes.
+8. Update the P1 routing dataset and registry when activation boundaries change; preserve legacy fixtures and the held-out split.
+9. Run `npm ci --ignore-scripts`, `npm test`, `npm run eval:validate`, `npm run quality:validate` and `npm run governance:validate`. Live routing/model runs require separate approval; offline checks are not model evidence.
+10. Update `registry/skills.json` entries and `packs/packs.json` membership. Update hashes by running `node scripts/verify.js --update` after reviewing the changes. Update lifecycle evidence and the P5 baseline only in an explicitly approved migration; never mark reviews complete without evidence.
 
 ## Pull request checklist
 
@@ -27,3 +27,5 @@ Thanks for improving Cosmic Skills.
 - [ ] `npm test` passes.
 
 This repository is a curated set of instructions, not a substitute for official documentation, application tests, threat modelling, or human review.
+
+See [governance](GOVERNANCE.md), [maintainers](MAINTAINERS.md) and the [maintenance guide](docs/governance/engineering.md) for approvals, dependency review, lifecycle and independent review procedure.
