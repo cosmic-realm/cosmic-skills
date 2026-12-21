@@ -5,3 +5,6 @@ Thumbs.db
 
 # Private evaluation captures and reports
 evals/local-runs/
+
+# Local release candidates
+release-candidate/
