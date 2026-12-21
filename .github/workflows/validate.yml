@@ -17,6 +17,7 @@ jobs:
       - run: npm ci --ignore-scripts
       - run: npm run governance:validate
       - run: npm run pilot:validate
+      - run: npm run execution:validate
       - run: npm run release:validate
       - run: npm run release:build
       - run: npm run release:verify
@@ -45,7 +46,9 @@ jobs:
       - run: npm test
       - run: npm run governance:validate
       - run: npm run pilot:validate
+      - run: npm run execution:validate
       - run: npm run pilot:rehearse
+      - run: npm run execution:rehearse
       - run: npm run eval:validate
       - run: npm run quality:validate
       - run: npm run context:validate

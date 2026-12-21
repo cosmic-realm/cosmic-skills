@@ -1,6 +1,7 @@
 # Changelog
 
 ## 0.2.0-rc.1 — unpublished candidate
+- Add independent reviewer, custody, sandbox planning and persistent offline budget infrastructure; no live evaluation or release actions.
 - P7: offline benchmark custody, evidence contracts, matched simulation, budget and release-readiness gates. Private benchmark tasks and live evaluation remain unexecuted.
 - P6: additive lifecycle registry, governance controls and offline maintenance reports; no skill, pack or release version changes.
 - P5: 24 public draft benchmark scenarios, independent review contracts, matched plan and evidence scorecards; no live evaluations.

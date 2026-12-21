@@ -44,6 +44,7 @@
     "docs/macos.md",
     "docs/migration.md",
     "docs/pilot/engineering.md",
+    "docs/pilot/execution-infrastructure.md",
     "docs/qa-engineering-research.md",
     "docs/quality-evaluation-engineering.md",
     "docs/release/engineering.md",
@@ -85,6 +86,16 @@
     "evals/datasets/held-out/vibe-coding.jsonl",
     "evals/datasets/outcomes.json",
     "evals/datasets/scenario-seeds.json",
+    "evals/execution/budget.js",
+    "evals/execution/cli.js",
+    "evals/execution/custody.js",
+    "evals/execution/integration.js",
+    "evals/execution/journal.js",
+    "evals/execution/p7-baseline.json",
+    "evals/execution/review.js",
+    "evals/execution/runner.js",
+    "evals/execution/sandbox.js",
+    "evals/execution/usage.js",
     "evals/lib/catalog.js",
     "evals/lib/dataset.js",
     "evals/pilot/cli.js",
@@ -422,6 +433,7 @@
     "test/context.test.js",
     "test/database-pack.test.js",
     "test/devops-pack.test.js",
+    "test/execution.test.js",
     "test/fixtures/ai-expansion-baseline.json",
     "test/fixtures/approved-checksum-migrations.js",
     "test/fixtures/database-expansion-baseline.json",
@@ -478,7 +490,9 @@
     "pilot:review": "node evals/pilot/cli.js review",
     "pilot:analyze": "node evals/pilot/cli.js analyze",
     "pilot:report": "node evals/pilot/cli.js report",
-    "release:readiness": "node evals/pilot/cli.js release-readiness"
+    "release:readiness": "node evals/pilot/cli.js release-readiness",
+    "execution:validate": "node evals/execution/cli.js validate",
+    "execution:rehearse": "node evals/execution/cli.js rehearse"
   },
   "devDependencies": {
     "yaml": "2.9.1"
