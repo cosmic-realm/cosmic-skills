@@ -7,7 +7,9 @@ const os=require('node:os');
 const {spawnSync}=require('node:child_process');
 const root=path.resolve(__dirname,'..');
 const catalog=require('../registry/skills.json').skills;
-const packs=require('../packs/packs.json');
+const actualPacks=require('../packs/packs.json');
+const {newSkills}=require('../governance/foundation-migration');
+const packs=Object.fromEntries(Object.entries(actualPacks).map(([k,v])=>[k,v.filter(n=>!newSkills.includes(n))]));
 const cases=require('../evals/routing-cases.json').cases;
 const baseline=require('./fixtures/security-expansion-baseline.json');
 const topics={
@@ -50,7 +52,7 @@ test('six security topics partition the 30 new skills and full security includes
       assert.equal(s.source,'original',name);
     }
   }
-  const domain=catalog.filter(s=>s.domain==='security').map(s=>s.name);
+  const domain=catalog.filter(s=>s.domain==='security'&&!newSkills.includes(s.name)).map(s=>s.name);
   assert.deepEqual([...packs.security].sort(),[...baseline.packs.security,...expansion].sort());
   assert.deepEqual([...packs.security].sort(),domain.sort());
 });
@@ -87,8 +89,8 @@ test('security dry-run has no side effects and full pack install preserves bytes
   assert.match(install(dir,'--pack','security','--dry-run'),/would add threat-modeling/);
   assert.deepEqual(fs.readdirSync(dir),[]);
   install(dir,'--pack','security');
-  assert.deepEqual(installed(dir),[...packs.security].sort());
-  for(const n of packs.security){
+  assert.deepEqual(installed(dir),[...actualPacks['security']].sort());
+  for(const n of actualPacks['security']){
     const source=path.join(root,byName.get(n).path,'SKILL.md');
     const target=path.join(dir,'.agents/skills',n,'SKILL.md');
     assert.deepEqual(fs.readFileSync(source),fs.readFileSync(target),n);
@@ -107,7 +109,7 @@ test('customized legacy security skill survives expanded pack install and uninst
   const file=path.join(dir,'.agents/skills/application-security/SKILL.md');
   fs.appendFileSync(file,'\nLocal customization\n');
   assert.match(install(dir,'--pack','security'),/skip\s+application-security/);
-  assert.deepEqual(installed(dir),[...packs.security].sort());
+  assert.deepEqual(installed(dir),[...actualPacks['security']].sort());
   install(dir,'--pack','security','--uninstall','--confirm-shared-removal');
   assert.deepEqual(installed(dir),['application-security']);
   assert.match(fs.readFileSync(file,'utf8'),/Local customization/);

@@ -7,7 +7,9 @@ const os=require('node:os');
 const {spawnSync}=require('node:child_process');
 const root=path.resolve(__dirname,'..');
 const catalog=require('../registry/skills.json').skills;
-const packs=require('../packs/packs.json');
+const actualPacks=require('../packs/packs.json');
+const {newSkills}=require('../governance/foundation-migration');
+const packs=Object.fromEntries(Object.entries(actualPacks).map(([k,v])=>[k,v.filter(n=>!newSkills.includes(n))]));
 const cases=require('../evals/routing-cases.json').cases;
 const baseline=require('./fixtures/ai-expansion-baseline.json');
 const topics={
@@ -53,7 +55,7 @@ test('six AI topic packs partition the 40 additions and aggregate includes 57 AI
   }
   assert.equal(baseline.packs['ai-engineering'].length,17);
   assert.deepEqual([...packs['ai-engineering']].sort(),[...baseline.packs['ai-engineering'],...expansion].sort());
-  assert.deepEqual([...packs['ai-engineering']].sort(),catalog.filter(s=>s.domain==='ai-engineering').map(s=>s.name).sort());
+  assert.deepEqual([...packs['ai-engineering']].sort(),catalog.filter(s=>s.domain==='ai-engineering'&&!newSkills.includes(s.name)).map(s=>s.name).sort());
   assert.equal(packs['ai-engineering'].length,57);
 });
 test('AI routing fixtures match positive examples and valid adjacent skill names',()=>{
@@ -90,8 +92,8 @@ test('AI dry-run has no side effects and aggregate install preserves bytes',t=>{
   assert.match(install(dir,'--pack','ai-engineering','--dry-run'),/would add prompt-engineering/);
   assert.deepEqual(fs.readdirSync(dir),[]);
   install(dir,'--pack','ai-engineering');
-  assert.deepEqual(installed(dir),[...packs['ai-engineering']].sort());
-  for(const n of packs['ai-engineering']){
+  assert.deepEqual(installed(dir),[...actualPacks['ai-engineering']].sort());
+  for(const n of actualPacks['ai-engineering']){
     assert.deepEqual(fs.readFileSync(path.join(root,byName.get(n).path,'SKILL.md')),fs.readFileSync(path.join(dir,'.agents/skills',n,'SKILL.md')),n);
   }
 });
@@ -100,7 +102,7 @@ test('AI aggregate and overlapping topic deduplicate and honor skill filter',t=>
   install(dir,'--pack','ai-engineering,advanced-rag-engineering','--skill','rag-chunking-engineering');
   assert.deepEqual(installed(dir),['rag-chunking-engineering']);
   install(dir,'--pack','ai-engineering,advanced-rag-engineering');
-  assert.deepEqual(installed(dir),[...packs['ai-engineering']].sort());
+  assert.deepEqual(installed(dir),[...actualPacks['ai-engineering']].sort());
 });
 test('customized legacy agent skill survives expanded pack install and uninstall',t=>{
   const dir=fixture(t);
@@ -108,7 +110,7 @@ test('customized legacy agent skill survives expanded pack install and uninstall
   const file=path.join(dir,'.agents/skills/agent-harness-engineering/SKILL.md');
   fs.appendFileSync(file,'\nLocal customization\n');
   assert.match(install(dir,'--pack','ai-engineering'),/skip\s+agent-harness-engineering/);
-  assert.deepEqual(installed(dir),[...packs['ai-engineering']].sort());
+  assert.deepEqual(installed(dir),[...actualPacks['ai-engineering']].sort());
   install(dir,'--pack','ai-engineering','--uninstall','--confirm-shared-removal');
   assert.deepEqual(installed(dir),['agent-harness-engineering']);
   assert.match(fs.readFileSync(file,'utf8'),/Local customization/);

@@ -2934,6 +2934,138 @@
         "Write AGENTS.md instructions for a repo.",
         "Measure selection of domain skill IDs."
       ]
+    },
+    {
+      "skill": "nodejs-engineering",
+      "positive": [
+        "Build a Node.js worker that streams large files and exits cleanly",
+        "Fix Node.js ESM and CommonJS module resolution"
+      ],
+      "negative": [
+        "Add Express route middleware",
+        "Fix browser event handlers"
+      ]
+    },
+    {
+      "skill": "expressjs-engineering",
+      "positive": [
+        "Build an Express tenant API with validated requests and error middleware",
+        "Correct Express proxy trust and rate limits"
+      ],
+      "negative": [
+        "Fix a Node worker shutdown",
+        "Create a FastAPI dependency"
+      ]
+    },
+    {
+      "skill": "python-engineering",
+      "positive": [
+        "Set up a Python service with typed configuration and reproducible dependencies",
+        "Refactor a Python async worker with bounded concurrency"
+      ],
+      "negative": [
+        "Configure FastAPI path operations",
+        "Build a LangChain tool calling agent"
+      ]
+    },
+    {
+      "skill": "fastapi-engineering",
+      "positive": [
+        "Build a FastAPI tenant API with request models and dependency-scoped database sessions",
+        "Test FastAPI application startup and cleanup"
+      ],
+      "negative": [
+        "Refactor Python collections",
+        "Configure Keycloak realm clients"
+      ]
+    },
+    {
+      "skill": "rabbitmq-engineering",
+      "positive": [
+        "Configure RabbitMQ exchanges and quorum queues for an order worker",
+        "Implement Spring AMQP publisher confirms and manual acknowledgements"
+      ],
+      "negative": [
+        "Design a broker-neutral transactional outbox",
+        "Tune Kafka consumer partition offsets"
+      ]
+    },
+    {
+      "skill": "kafka-engineering",
+      "positive": [
+        "Configure Kafka producers and consumer groups for tenant order events",
+        "Fix Kafka consumer offset commits during a rebalance"
+      ],
+      "negative": [
+        "Design event-time watermarks",
+        "Configure RabbitMQ dead lettering"
+      ]
+    },
+    {
+      "skill": "langchain-engineering",
+      "positive": [
+        "Build a LangChain retrieval and structured answer pipeline",
+        "Test a LangChain tool-calling agent using a fake model"
+      ],
+      "negative": [
+        "Implement LangGraph checkpoint recovery",
+        "Choose a provider-neutral chunking strategy"
+      ]
+    },
+    {
+      "skill": "langgraph-engineering",
+      "positive": [
+        "Build a LangGraph approval workflow with checkpoint resume",
+        "Test a LangGraph retry and interrupted side effect"
+      ],
+      "negative": [
+        "Configure LangChain model and prompt adapter",
+        "Threat-model model-driven tool authorization"
+      ]
+    },
+    {
+      "skill": "keycloak-engineering",
+      "positive": [
+        "Configure Keycloak clients and tenant roles for a Spring SaaS service",
+        "Test Keycloak service accounts and OIDC logout"
+      ],
+      "negative": [
+        "Review token validation independently of provider",
+        "Implement tenant authorization in service code"
+      ]
+    },
+    {
+      "skill": "redis-streams-engineering",
+      "positive": [
+        "Implement Redis Streams consumer groups with pending entry recovery",
+        "Prevent Redis stream trimming from losing unprocessed work"
+      ],
+      "negative": [
+        "Tune Redis cache eviction",
+        "Implement Kafka partition consumer offsets"
+      ]
+    },
+    {
+      "skill": "object-storage-engineering",
+      "positive": [
+        "Build a tenant-scoped S3-compatible multipart upload and download workflow",
+        "Configure MinIO-compatible object keys and lifecycle rules"
+      ],
+      "negative": [
+        "Threat-model signed upload permissions",
+        "Design relational document metadata schema"
+      ]
+    },
+    {
+      "skill": "git-version-control",
+      "positive": [
+        "Resolve a Git merge conflict without losing local changes",
+        "Revert a shared Git commit while preserving history"
+      ],
+      "negative": [
+        "Create a parallel isolated worktree",
+        "Configure GitHub Actions validation"
+      ]
     }
   ]
 }

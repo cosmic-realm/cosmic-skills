@@ -11,10 +11,10 @@ const cases=loadCases(),registry=require('../registry/routing.json');
 const find=id=>cases.find(c=>c.id===id);
 const positive=find('authentication-sso-p-hold'),negative=find('authentication-sso-n-dev1'),amb=find('authentication-sso-amb');
 const obs=(c,activated,telemetry='complete',other={})=>({case_id:c.id,trial:1,activated,telemetry,...other});
-test('all behavioral cases and legacy fixtures cover the 272 unchanged skills',()=>{
+test('all behavioral cases and legacy fixtures cover the 284 canonical skills',()=>{
  const stats=validate(cases,registry);
- assert.deepEqual(stats,{skills:272,cases:2064,distinctPrompts:2062,counts:{positive:816,negative:816,ambiguous:272,adversarial:40,'no-skill':60,'multi-skill':60},heldOut:584,reviewed:0});
- assert.equal(require('../evals/routing-cases.json').cases.reduce((n,c)=>n+c.positive.length+c.negative.length,0),1030);
+ assert.deepEqual(stats,{skills:284,cases:2148,distinctPrompts:2146,counts:{positive:852,negative:852,ambiguous:284,adversarial:40,'no-skill':60,'multi-skill':60},heldOut:608,reviewed:0});
+ assert.equal(require('../evals/routing-cases.json').cases.reduce((n,c)=>n+c.positive.length+c.negative.length,0),1078);
 });
 test('registry is reproducible and related references are advisory',()=>assert.deepEqual(registry,buildRegistry(require('../evals/routing-cases.json'))));
 test('reject duplicate IDs, contradictory labels, unknown skills and split leakage',()=>{
@@ -29,7 +29,7 @@ test('missing coverage and stale checksums fail closed',()=>{
 });
 test('diagnostic ranks do not constitute activation results',()=>{
  const r=rank('Google identity login via OIDC');
- assert.equal(r.length,272);assert.ok(r.every(x=>typeof x.score==='number'&&!('activated' in x)));
+ assert.equal(r.length,284);assert.ok(r.every(x=>typeof x.score==='number'&&!('activated' in x)));
 });
 test('required skill scoring separates success, missing and extra',()=>{
  assert.equal(score(positive,obs(positive,['authentication-sso'])).status,'pass');

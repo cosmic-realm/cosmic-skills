@@ -13,7 +13,7 @@ const clone=(dir)=>{
 };
 test('candidate preserves all registry counts and private guard',()=>{
   const p=validate(root);
-  assert.deepEqual(p.counts,{skills:272,packs:57,agents:6,profiles:5});
+  assert.deepEqual(p.counts,{skills:284,packs:58,agents:6,profiles:5});
   assert.equal(p.publication,'disabled');assert.equal(p.version,'0.2.0-rc.1');
 });
 test('SemVer accepts canonical versions, rejects ambiguous versions',()=>{

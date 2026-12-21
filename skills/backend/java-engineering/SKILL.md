@@ -25,6 +25,8 @@ Positive example: “Refactor Java concurrency and collection code while preserv
 8. Profile before optimizing. Inspect allocation, GC, lock contention, and CPU with representative workloads.
 9. Add tests for boundary values, exceptional paths, and concurrency invariants.
 
+- Prefer the existing Maven or Gradle wrapper; check wrapper distribution provenance and toolchain. Inspect effective POM or dependency graph, use dependency management/locking where supported, and run the project-defined verify/check lifecycle. Do not bypass tests to hide dependency conflicts.
+
 ## Success criteria (measurable)
 Pass this skill only when every applicable item below is evidenced by a code change, test result, measured value, or an explicit documented decision.
 - [ ] Compiler and runtime versions match CI and production.
@@ -45,3 +47,5 @@ Avoid premature micro-optimizations, parallel streams on request paths, unbounde
 ## References
 - https://docs.oracle.com/en/java/
 - https://dev.java/learn/
+- https://maven.apache.org/guides/introduction/introduction-to-the-lifecycle.html
+- https://docs.gradle.org/current/userguide/dependency_locking.html

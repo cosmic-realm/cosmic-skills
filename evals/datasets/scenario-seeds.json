@@ -270,5 +270,17 @@
   "coding-agent-benchmarking": "Compare coding assistants on fixed issue-resolution tasks with identical repository snapshots.",
   "skill-routing-evaluation": "Measure whether a large library activates relevant skills without loading unrelated instructions.",
   "ai-development-productivity": "Compare assisted versus manual development effort including review and repair time.",
-  "coding-agent-config-regression": "Verify agent behavior remains within changed repository instructions and permission rules."
+  "coding-agent-config-regression": "Verify agent behavior remains within changed repository instructions and permission rules.",
+  "nodejs-engineering": "A Node worker accumulates memory reading multi-gigabyte exports; implement bounded streaming and termination.",
+  "expressjs-engineering": "An Express service behind a reverse proxy accepts forged forwarded addresses; constrain proxy trust and test abuse.",
+  "python-engineering": "A Python batch worker stalls cancellation while handling concurrent requests; bound tasks and verify resource release.",
+  "fastapi-engineering": "A FastAPI API leaks sessions during exception handling and returns too many fields; repair lifetime and response contracts.",
+  "rabbitmq-engineering": "A Spring order worker duplicates writes after broker reconnect; demonstrate confirms, acknowledgements, durable deduplication and bounded retries.",
+  "kafka-engineering": "A Kafka consumer loses processed offsets during rebalance; repair commit timing and simulate duplicate delivery.",
+  "langchain-engineering": "A LangChain tool returns malformed structured data and an injected tool instruction; add validation and deterministic tests.",
+  "langgraph-engineering": "A graph resumes after an approval interrupt and repeats a charge-like mock effect; implement idempotent replay and denial tests.",
+  "keycloak-engineering": "A Keycloak-backed SaaS accepts a token for a different client; configure audiences and prove tenant denial.",
+  "redis-streams-engineering": "A dead worker leaves pending Redis stream events; reclaim safely and test duplicate-resistant processing.",
+  "object-storage-engineering": "A tenant uploads a large document, loses connection and retries completion; validate ownership, checksum and abandoned multipart cleanup.",
+  "git-version-control": "A shared branch contains a bad migration commit and the working tree has unrelated edits; plan a non-destructive rollback."
 }

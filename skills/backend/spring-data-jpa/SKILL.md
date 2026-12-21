@@ -25,6 +25,8 @@ Positive example: “Map JPA entities and tune Hibernate fetching, transactions,
 8. Keep schema evolution in Flyway/Liquibase; avoid production reliance on `ddl-auto=update`.
 9. Use integration tests against the real database engine/version via Testcontainers for dialect-sensitive behaviour.
 
+- Inspect Hibernate ORM version and mapping ownership before using cascade or orphan removal. Test lazy associations with transaction boundaries, optimistic version conflicts, N+1 query counts and pagination; choose entity graphs or projections without blindly enabling eager loading.
+
 ## Success criteria (measurable)
 Pass this skill only when every applicable item below is evidenced by a code change, test result, measured value, or an explicit documented decision.
 - [ ] DTO mapping prevents accidental lazy-loading and data exposure.
@@ -46,3 +48,4 @@ Do not use `findAll()` for unbounded tables. Do not use cascade remove across ag
 ## References
 - https://docs.spring.io/spring-data/jpa/reference/
 - https://hibernate.org/orm/documentation/
+- https://docs.hibernate.org/orm/current/userguide/html_single/Hibernate_User_Guide.html

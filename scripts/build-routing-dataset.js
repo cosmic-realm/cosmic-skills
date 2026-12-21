@@ -58,10 +58,16 @@ for(const r of rows){
  splits.set(k,r.split);
 }
 const out=path.resolve(__dirname,'../evals/datasets');
+// Preserve already-authored cases verbatim in additive catalogue expansions.
+// New or deliberately revised case IDs require a separately reviewed dataset change.
+const existing=new Map();for(const split of ['development','held-out']){const folder=path.join(out,split);if(fs.existsSync(folder))for(const file of fs.readdirSync(folder).filter(f=>f.endsWith('.jsonl')))for(const line of fs.readFileSync(path.join(folder,file),'utf8').split(/\r?\n/).filter(Boolean)){const c=JSON.parse(line);if(existing.has(c.id))throw Error('duplicate existing case '+c.id);existing.set(c.id,c);}}
+for(let i=0;i<rows.length;i++)if(existing.has(rows[i].id))rows[i]=existing.get(rows[i].id);
+if([...existing.keys()].some(id=>!rows.some(r=>r.id===id)))throw Error('existing case removal requires review');
+const {validate}=require('../evals/lib/dataset');validate(rows,routing);
 fs.writeFileSync(path.resolve(__dirname,'../registry/routing.json'),'{\n  "schema_version": 1,\n  "skills": [\n    '+routing.skills.map(s=>JSON.stringify(s)).join(',\n    ')+'\n  ]\n}\n');
 for(const split of ['development','held-out']){
  const folder=path.join(out,split);fs.mkdirSync(folder,{recursive:true});
  const domains=[...new Set(skills.map(s=>s.domain)),'ecosystem'];
- for(const domain of domains){const shard=rows.filter(r=>r.split===split&&(r.focus?byName.get(r.focus).domain:'ecosystem')===domain);fs.writeFileSync(path.join(folder,domain+'.jsonl'),shard.map(r=>JSON.stringify(r)).join('\n')+'\n');}
+ for(const domain of domains){const shard=rows.filter(r=>r.split===split&&(r.focus?byName.get(r.focus).domain:'ecosystem')===domain);const order=new Map([...existing.keys()].map((id,i)=>[id,i]));shard.sort((a,b)=>(order.get(a.id)??Number.MAX_SAFE_INTEGER)-(order.get(b.id)??Number.MAX_SAFE_INTEGER));fs.writeFileSync(path.join(folder,domain+'.jsonl'),shard.map(r=>JSON.stringify(r)).join('\n')+'\n');}
 }
 console.log('Generated '+rows.length+' draft cases; '+rows.filter(x=>x.split==='held-out').length+' held-out; '+splits.size+' distinct prompt texts.');

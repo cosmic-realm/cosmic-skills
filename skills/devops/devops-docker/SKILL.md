@@ -25,6 +25,8 @@ Positive example: “Create a secure multi-stage Dockerfile for a Spring Boot ap
 8. Use Compose for local dependencies with health conditions and named volumes, not as a production security boundary.
 9. Scan images, generate SBOM/provenance if required, and test the actual built image in CI.
 
+- For Node.js and Python services, use lockfile-driven multi-stage builds, keep development dependencies and compilers out of runtime, and verify non-root shutdown. In Compose declare dependency health checks, local-only bindings where needed and named volumes; application retry still handles runtime outages.
+
 ## Success criteria (measurable)
 Pass this skill only when every applicable item below is evidenced by a code change, test result, measured value, or an explicit documented decision.
 - [ ] Runtime image contains only required artifacts.
@@ -47,3 +49,4 @@ Do not use `latest` as a reproducibility strategy. Do not mount the Docker socke
 - https://docs.docker.com/build/building/multi-stage/
 - https://docs.docker.com/build/building/best-practices/
 - https://docs.docker.com/engine/security/
+- https://docs.docker.com/compose/how-tos/startup-order/

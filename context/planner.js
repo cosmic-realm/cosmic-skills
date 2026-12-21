@@ -9,7 +9,7 @@ function integer(n,name,min=0,max=100000000){if(!Number.isSafeInteger(n)||n<min|
 // in a prompt, read filesystem paths from it or automatically select an install.
 function shortlist(task,{limit=10,profile='complete',include=[]}={}){
  if(typeof task!=='string'||!task.trim()||Buffer.byteLength(task)>16000)throw Error('task must be nonempty and at most 16,000 bytes');
- integer(limit,'limit',1,272);
+ integer(limit,'limit',1,284);
  if(!Array.isArray(include)||include.some(n=>!byName.has(n)))throw Error('unknown explicit skill');
  const allowed=new Set(selectProfile(profile).map(s=>s.name));
  const lower=task.toLowerCase(),exact=skills.filter(s=>new RegExp('(?:^|[^a-z0-9-])'+s.name+'(?:$|[^a-z0-9-])').test(lower)).map(s=>s.name);

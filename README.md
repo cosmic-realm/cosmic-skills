@@ -2,19 +2,23 @@
 
 A modular collection of agent skills for software engineering and AI engineering.
 
-Cosmic Skills contains **272 skills**, including the initial **58 skills** from [backend-engineering-agent-skills](https://github.com/cosmic-realm/backend-engineering-agent-skills), organized into domains. The original skill content is preserved. The frontend domain adds 26 original skills, the QA domain adds 28 original skills alongside the two existing testing skills, DevOps/SRE adds 30 original skills, Cybersecurity/AppSec adds 30 original skills, Database/Data Engineering adds 36 original skills, AI/Agentic AI Engineering adds 40 original skills, and AI-Assisted Development/Vibe Coding adds 24 original skills.
+Cosmic Skills contains **284 skills**, including the initial **58 skills** from [backend-engineering-agent-skills](https://github.com/cosmic-realm/backend-engineering-agent-skills), organized into domains. All original skill names are retained; six existing skills have targeted foundation improvements. The frontend domain adds 26 original skills, the QA domain adds 28 original skills alongside the two existing testing skills, DevOps/SRE adds 30 original skills, Cybersecurity/AppSec adds 30 original skills, Database/Data Engineering adds 36 original skills, AI/Agentic AI Engineering adds 40 original skills, and AI-Assisted Development/Vibe Coding adds 24 original skills.
+
+## Essential technology foundation
+
+Install the 12 focused technology skills with `node bin/install.js --tool codex --pack essential-technology-foundation`. See [coverage and boundaries](docs/essential-technology-foundation.md). The 24-task behavioral pilot is still pending.
 
 ## Browse skills
 
 - [architecture](skills/architecture/) — 2 skills
-- [backend](skills/backend/) — 15 skills
-- [database](skills/database/) — 40 skills
-- [security](skills/security/) — 35 skills
+- [backend](skills/backend/) — 22 skills
+- [database](skills/database/) — 41 skills
+- [security](skills/security/) — 36 skills
 - [qa](skills/qa/) — 30 skills
 - [devops](skills/devops/) — 37 skills
-- [vibe-coding](skills/vibe-coding/) — 27 skills
+- [vibe-coding](skills/vibe-coding/) — 28 skills
 - [shared](skills/shared/) — 3 skills
-- [ai-engineering](skills/ai-engineering/) — 57 skills
+- [ai-engineering](skills/ai-engineering/) — 59 skills
 - [frontend](skills/frontend/) — 26 skills
 
 ## Installation
@@ -94,7 +98,7 @@ Repository tests do not establish live database compatibility, migration safety,
 
 ## AI and Agentic AI Engineering pack
 
-The `ai-engineering` aggregate installs 57 skills (17 retained, 40 new). Choose one of six topic packs: `llm-application-engineering`, `advanced-rag-engineering`, `agent-runtime-engineering`, `ai-evaluation-engineering`, `llmops-engineering`, or `ai-safety-governance`. Legacy `agent-ai` and `agent-engineering` packs retain their existing members. See the [AI catalog](skills/ai-engineering/README.md) and [research and routing notes](docs/ai-agentic-engineering-research.md).
+The `ai-engineering` aggregate installs 59 skills (17 retained, 40 AI expansion, 2 foundation). Choose one of six topic packs: `llm-application-engineering`, `advanced-rag-engineering`, `agent-runtime-engineering`, `ai-evaluation-engineering`, `llmops-engineering`, or `ai-safety-governance`. Legacy `agent-ai` and `agent-engineering` packs retain their existing members. See the [AI catalog](skills/ai-engineering/README.md) and [research and routing notes](docs/ai-agentic-engineering-research.md).
 
 ```sh
 node bin/install.js --tool codex --pack ai-engineering --dry-run
@@ -120,7 +124,7 @@ Repository tests verify content and installation integrity, not live client comp
 - [Packs](packs/packs.json) — domain and original topic groups.
 - [Authoring standard](docs/SKILL_AUTHORING_STANDARD.md) — skill format and routing boundaries.
 - [Migration notes](docs/migration.md) — source and scope.
-- [Routing fixtures](evals/routing-cases.json) — positive and negative cases for all 272 skills.
+- [Routing fixtures](evals/routing-cases.json) — positive and negative cases for all 284 skills.
 - [Contributing](CONTRIBUTING.md) — how to add skills and run validation.
 
 ## Roadmap
@@ -173,7 +177,7 @@ performance. See [quality evaluation engineering](docs/quality-evaluation-engine
 
 Run `npm run governance:validate`, `npm run governance:report` and
 `npm run governance:review-queue` from the repository checkout to inspect
-272 skill lifecycle records, compatibility and review gaps. See [governance](GOVERNANCE.md)
+284 skill lifecycle records, compatibility and review gaps. See [governance](GOVERNANCE.md)
 and [maintenance engineering](docs/governance/engineering.md). Reports are offline
 and advisory; no independent certification or publication authorization is implied.
 

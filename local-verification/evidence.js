@@ -4,6 +4,7 @@
 const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),assert=require('node:assert/strict');
 const {laptop}=require('../evals/sandbox/profile');
 const {bundle}=require('./runner');
+const {expectedFileHash}=require('../governance/foundation-migration');
 const root=path.resolve(__dirname,'..');
 const reportDir='reports/local-verification/';
 const reportPaths=[reportDir+'verification-report.json',reportDir+'verification-report.md'];
@@ -79,10 +80,11 @@ function verify({readFile=read}={}){
  // Both submitted files and selected execution-critical source files are
  // protected against unnoticed edits. This is not a signature or a full tree attestation.
  const reports={};for(const [p,h] of Object.entries(record.reports)){const b=readFile(p,65536);assert.equal(digest(b),h,'report digest mismatch: '+p);reports[p]=b;}
- for(const [p,h] of Object.entries(record.runtimeFiles))assert.equal(digest(readFile(p)),h,'review required: execution input changed: '+p);
+ const migratedRuntimeInputs=[];
+ for(const [p,h] of Object.entries(record.runtimeFiles)){const actual=digest(readFile(p));assert.equal(actual,expectedFileHash(p,h),'review required: execution input changed: '+p);if(actual!==h)migratedRuntimeInputs.push(p);}
  const manifest=JSON.parse(readFile('local-verification/manifest.json',65536));
  bundle(manifest,readFile('local-verification/probe-linux-amd64.gz'),readFile('evals/sandbox/probe.c'));
- return validateReport(JSON.parse(reports[reportPaths[0]]),record,manifest);
+ return {...validateReport(JSON.parse(reports[reportPaths[0]]),record,manifest),migratedRuntimeInputs,currentCheckoutAttested:false};
 }
 if(require.main===module){try{assert.equal(process.argv.length,2,'no arguments supported');console.log(JSON.stringify(verify(),null,2));}catch(e){console.error('Local evidence validation failed. Review pinned evidence and runtime inputs.');process.exitCode=1;}}
 module.exports={verify,validateRecord,validateReport,reportPaths,runtimePaths,digest};

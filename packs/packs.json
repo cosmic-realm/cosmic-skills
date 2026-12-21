@@ -111,7 +111,9 @@
     "prompt-injection-defense",
     "ai-privacy-engineering",
     "ai-content-safety",
-    "ai-governance-engineering"
+    "ai-governance-engineering",
+    "langchain-engineering",
+    "langgraph-engineering"
   ],
   "ai-evaluation-engineering": [
     "llm-evaluation-engineering",
@@ -169,7 +171,14 @@
     "backend-performance-profiling",
     "background-jobs-scheduling",
     "rate-limiting-quotas",
-    "subscription-entitlements"
+    "subscription-entitlements",
+    "nodejs-engineering",
+    "expressjs-engineering",
+    "python-engineering",
+    "fastapi-engineering",
+    "rabbitmq-engineering",
+    "kafka-engineering",
+    "object-storage-engineering"
   ],
   "ci-cd-engineering": [
     "ci-cd-pipeline-engineering",
@@ -275,7 +284,8 @@
     "lakehouse-engineering",
     "analytics-transformation-dbt",
     "analytics-semantic-modeling",
-    "columnar-data-format-engineering"
+    "columnar-data-format-engineering",
+    "redis-streams-engineering"
   ],
   "database-reliability-engineering": [
     "database-replication-ha",
@@ -334,6 +344,20 @@
   ],
   "dsa": [
     "dsa-java"
+  ],
+  "essential-technology-foundation": [
+    "nodejs-engineering",
+    "expressjs-engineering",
+    "python-engineering",
+    "fastapi-engineering",
+    "rabbitmq-engineering",
+    "kafka-engineering",
+    "langchain-engineering",
+    "langgraph-engineering",
+    "keycloak-engineering",
+    "redis-streams-engineering",
+    "object-storage-engineering",
+    "git-version-control"
   ],
   "frontend": [
     "html-engineering",
@@ -576,7 +600,8 @@
     "vulnerability-management",
     "security-incident-response",
     "security-detection-engineering",
-    "vulnerability-disclosure-management"
+    "vulnerability-disclosure-management",
+    "keycloak-engineering"
   ],
   "security-architecture": [
     "threat-modeling",
@@ -659,6 +684,7 @@
     "coding-agent-benchmarking",
     "skill-routing-evaluation",
     "ai-development-productivity",
-    "coding-agent-config-regression"
+    "coding-agent-config-regression",
+    "git-version-control"
   ]
 }

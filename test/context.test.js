@@ -13,9 +13,9 @@ function tmp(t){const d=fs.mkdtempSync(path.join(os.tmpdir(),'cosmic-context-'))
 function cli(d,...args){return spawnSync(process.execPath,[bin,...args],{cwd:d,encoding:'utf8',env:{...process.env,HOME:d,USERPROFILE:d}});}
 function ok(r){assert.equal(r.status,0,r.stderr);return r.stdout;}
 test('context registry is reproducible and exactly covers canonical checksums',()=>{
- assert.deepEqual(buildRegistry(),registry);assert.equal(validateRegistry(registry).skills.length,272);
- assert.equal(sum(registry.skills,'metadata').estimatedTokens,13313);
- assert.equal(sum(registry.skills,'document').estimatedTokens,120527);
+ assert.deepEqual(buildRegistry(),registry);assert.equal(validateRegistry(registry).skills.length,284);
+ assert.equal(sum(registry.skills,'metadata').estimatedTokens,13887);
+ assert.equal(sum(registry.skills,'document').estimatedTokens,126170);
  assert.equal(registry.skills.every(r=>r.sections.Guardrails&&r.sections['Context budget']),true);
 });
 test('text measurement distinguishes UTF-8 bytes, code points, and estimate',()=>{
@@ -32,15 +32,15 @@ test('canonical content checksum checked before measuring source',t=>{
  assert.throws(()=>buildRegistry([s],d),/checksum/);
 });
 test('profiles are explicit deduplicated pack unions and complete covers all skills',()=>{
- assert.deepEqual(listProfiles().map(p=>[p.id,p.skills.length]),[['complete',272],['java-saas',41],['frontend-delivery',45],['agent-rag',39],['production-platform',52]]);
+ assert.deepEqual(listProfiles().map(p=>[p.id,p.skills.length]),[['complete',284],['java-saas',48],['frontend-delivery',45],['agent-rag',39],['production-platform',52]]);
  for(const p of listProfiles())assert.equal(new Set(p.skills).size,p.skills.length);
  assert.throws(()=>selectProfile('__proto__'),/unknown profile/);
  const bad=structuredClone(require('../registry/profiles.json'));bad.profiles.complete.packs=['shared'];assert.throws(()=>validateProfiles(bad),/cover/);
 });
 test('profile metadata reductions exceed 70 percent for starter scoped profiles',()=>{
- const report=audit(registry);assert.equal(report.skillCount,272);assert.equal(report.canonicalChanges,0);
+ const report=audit(registry);assert.equal(report.skillCount,284);assert.equal(report.canonicalChanges,0);
  assert.equal(report.profiles.filter(p=>p.id!=='complete').every(p=>p.estimatedMetadataReduction>=0.7),true);
- assert.equal(report.overBudget.length,0);assert.equal(report.descriptionReview.length,272);
+ assert.equal(report.overBudget.length,0);assert.equal(report.descriptionReview.length,284);
  assert.ok(report.repeatedSections.some(r=>r.section==='Context budget'&&r.skills.length>1));
 });
 test('profile installation uses existing transactions and never removes unrelated files',t=>{
@@ -63,8 +63,8 @@ test('profile filtering works with explicit skill and doctor does not mutate',t=
 });
 test('budget planner accounts for reserves and reports overflow without restricting candidates',()=>{
  const p=plan(registry,{task:'Implement tenant isolation with Spring Boot',profile:'java-saas',contextWindow:100,system:200,output:1000,pathOverhead:20});
- assert.equal(p.overBudget,true);assert.equal(p.profileSkills,41);assert.equal(p.estimatedTotal,Object.values(p.buckets).reduce((a,b)=>a+b,0));
- assert.equal(p.shortlist.automaticActivation,false);assert.equal(p.shortlist.catalogueSize,272);
+ assert.equal(p.overBudget,true);assert.equal(p.profileSkills,48);assert.equal(p.estimatedTotal,Object.values(p.buckets).reduce((a,b)=>a+b,0));
+ assert.equal(p.shortlist.automaticActivation,false);assert.equal(p.shortlist.catalogueSize,284);
  assert.equal(plan(registry,{task:'test'}).capacity,null);
  assert.throws(()=>plan(registry,{task:'test',system:-1}),/invalid/);
  assert.throws(()=>plan(registry,{task:'test',contextWindow:0}),/invalid/);
@@ -87,7 +87,7 @@ test('all six agent context models remain explicitly unverified',()=>{
 });
 test('external local token counts require full checksum-linked identity and measurements',()=>{
  const envelope={schema_version:1,kind:'external-local-tokenizer-counts',tokenizer:'test',version:'1',encoding:'test-encoding',artifact_sha256:'a'.repeat(64),skills:registry.skills.map(r=>({name:r.name,source_sha256:r.source_sha256,metadata_sha256:r.metadata_sha256,body_sha256:r.body_sha256,metadataTokens:20,bodyTokens:100}))};
- assert.equal(validateImportedCounts(envelope,registry).metadataTokens,272*20);
+ assert.equal(validateImportedCounts(envelope,registry).metadataTokens,284*20);
  const bad=structuredClone(envelope);bad.skills[0].body_sha256='b'.repeat(64);assert.throws(()=>validateImportedCounts(bad,registry),/stale/);
  envelope.skills.pop();assert.throws(()=>validateImportedCounts(envelope,registry),/cover/);
 });
