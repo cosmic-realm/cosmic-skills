@@ -160,3 +160,11 @@ Use `npm run release:validate` and `npm run release:smoke` for offline
 validation; see [RELEASING.md](RELEASING.md) and the
 [distribution engineering guide](docs/release/engineering.md) for the complete
 candidate process. Release candidate preparation never publishes packages.
+
+### Independent quality evaluation (P5)
+
+Run `npm run quality:validate`, `npm run quality:inventory` and
+`npm run quality:plan` to inspect synthetic benchmarks and the approval-required
+paired evaluation plan. No live model invocation is implemented. Draft fixtures,
+operator-provided reviews and offline tests are not independently verified skill
+performance. See [quality evaluation engineering](docs/quality-evaluation-engineering.md).

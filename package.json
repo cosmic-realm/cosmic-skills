@@ -40,6 +40,7 @@
     "docs/macos.md",
     "docs/migration.md",
     "docs/qa-engineering-research.md",
+    "docs/quality-evaluation-engineering.md",
     "docs/release/engineering.md",
     "docs/routing-evaluation-engineering.md",
     "docs/vibe-coding-engineering-research.md",
@@ -81,6 +82,12 @@
     "evals/datasets/scenario-seeds.json",
     "evals/lib/catalog.js",
     "evals/lib/dataset.js",
+    "evals/quality/cli.js",
+    "evals/quality/core.js",
+    "evals/quality/experiment.js",
+    "evals/quality/fixtures.json",
+    "evals/quality/review.js",
+    "evals/quality/verifiers.js",
     "evals/routing-cases.json",
     "evals/runners/live.js",
     "evals/runners/offline.js",
@@ -400,6 +407,7 @@
     "test/installer-security.test.js",
     "test/installer.test.js",
     "test/qa-pack.test.js",
+    "test/quality-evaluation.test.js",
     "test/release.test.js",
     "test/routing-framework.test.js",
     "test/security-pack.test.js",
@@ -425,7 +433,11 @@
     "release:build": "node release/cli.js build",
     "release:verify": "node release/cli.js verify",
     "release:sbom": "node release/cli.js sbom",
-    "release:smoke": "node release/cli.js smoke"
+    "release:smoke": "node release/cli.js smoke",
+    "quality:validate": "node evals/quality/cli.js validate",
+    "quality:inventory": "node evals/quality/cli.js inventory",
+    "quality:audit": "node evals/quality/cli.js audit",
+    "quality:plan": "node evals/quality/cli.js plan"
   },
   "devDependencies": {
     "yaml": "2.9.1"

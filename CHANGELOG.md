@@ -1,6 +1,7 @@
 # Changelog
 
 ## 0.2.0-rc.1 — unpublished candidate
+- P5: 24 public draft benchmark scenarios, independent review contracts, matched plan and evidence scorecards; no live evaluations.
 - Secure exact-file distribution allowlist and private package guard.
 - Local reproducible archive builds, checksums, manifest and separate SBOMs.
 - CLI version reporting and cross-platform candidate consumption.

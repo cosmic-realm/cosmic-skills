@@ -42,6 +42,7 @@ jobs:
       - run: npm ci --ignore-scripts
       - run: npm test
       - run: npm run eval:validate
+      - run: npm run quality:validate
       - run: npm run context:validate
       - run: npm run context:benchmark
       - run: npm run package:smoke
