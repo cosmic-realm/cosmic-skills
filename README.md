@@ -190,3 +190,10 @@ Use `npm run execution:validate` and `npm run execution:rehearse` for offline
 preservation, reviewer/custody contracts and a durable synthetic budget
 rehearsal. Live calls, actual sandbox deployment, signing and publication are
 disabled. See [execution infrastructure](docs/pilot/execution-infrastructure.md).
+
+### Lightweight local sandbox
+
+`npm run sandbox:validate` validates the laptop-oriented offline profile and
+PR #21 preservation without contacting Docker. A separate fixed benign Docker
+probe is available for explicitly approved environments; no live agent or
+model access is enabled. See [local sandbox](docs/pilot/local-sandbox.md).
