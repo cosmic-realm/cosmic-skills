@@ -59,8 +59,8 @@ function packagePolicy(pkg,snapshot){
  assert.deepEqual([...files].sort(),[...snapshot.packageFiles,...addedFiles,...pilotIntegration.files,...executionIntegration.files,...sandboxIntegration.files].sort(),'package allowlist changed');
 }
 const steps={
- candidate:['npm ci --ignore-scripts','npm run governance:validate','npm run pilot:validate','npm run execution:validate','npm run sandbox:validate','npm run sandbox:ci-probe','node local-verification/runner.js ci-probe','npm run release:validate','npm run release:build','npm run release:verify'],
- test:['npm ci --ignore-scripts','npm test','node --test local-verification/runner.test.js','npm run governance:validate','npm run pilot:validate','npm run execution:validate','npm run sandbox:validate','npm run pilot:rehearse','npm run execution:rehearse','npm run eval:validate','npm run quality:validate','npm run context:validate','npm run context:benchmark','npm run package:smoke','npm run release:smoke -- release-candidate']
+ candidate:['npm ci --ignore-scripts','npm run governance:validate','npm run pilot:validate','npm run execution:validate','npm run sandbox:validate','node local-verification/evidence.js','npm run sandbox:ci-probe','node local-verification/runner.js ci-probe','npm run release:validate','npm run release:build','npm run release:verify'],
+ test:['npm ci --ignore-scripts','npm test','node --test local-verification/runner.test.js local-verification/evidence.test.js','node local-verification/evidence.js','npm run governance:validate','npm run pilot:validate','npm run execution:validate','npm run sandbox:validate','npm run pilot:rehearse','npm run execution:rehearse','npm run eval:validate','npm run quality:validate','npm run context:validate','npm run context:benchmark','npm run package:smoke','npm run release:smoke -- release-candidate']
 };
 function workflow(w,p){
  exact(w,['name','on','permissions','jobs']);assert.deepEqual(Object.keys(w.on).sort(),['pull_request','push']);

@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "classification": "historical-self-reported-local-evidence",
+  "verifiedCommit": "dfc5f5de1f027671b2480caf9c73dc86e59c2fd2",
+  "submissionCommit": "fd0a1394d928d0b442b5533c037fc2e6ee7309d5",
+  "reports": {
+    "reports/local-verification/verification-report.json": "0c6841f7c4197e2611ee409397dee14c01eb225e3c682d6945e81d31a8a25564",
+    "reports/local-verification/verification-report.md": "dcadbb8d5037af612911c05ec4717e65578dd4e726738da29068635a0b3adddc"
+  },
+  "runtimeFiles": {
+    "evals/pilot/common.js": "7255ab04388a906600b8e1a36176988053e98694c2d9e7f6f21cee119400a270",
+    "evals/sandbox/cli.js": "c61dd2767c3e86ef4acfcba183e1b8e7e2406ea651118bf81a1da7554f812bbc",
+    "evals/sandbox/contract.js": "62b96af2179b35020f91872b418183e8aa6d6f8996b1e18d5b9d9f57e6c42ae4",
+    "evals/sandbox/image.js": "e12dd6a6291ad3487cfd296f8ace8b9cc534574cc0a4c7123c7e13ad58f1ae4c",
+    "evals/sandbox/probe.c": "863ef871aea6657416b7b99e3470ebe2b2e0020e9526dff7abdbc326a5796d35",
+    "evals/sandbox/profile.js": "d0bd00c22d178339b9f24dc4b1b4b2aa2f941570d88bc3ff8e0d5f20bd6293ef",
+    "evals/sandbox/supervisor.js": "7b41beef615d421996fdf983b774a5ae8e8f5636dd01d9a5535e313d9357af95",
+    "evals/sandbox/transport.js": "eb226a820fdc188ade506246231f47de30c5309e3735162f2510300ad2e41cce",
+    "governance/common.js": "177c9ae3d79c1b7945f7b9c430d51d4ed8b56c206660732b6765a0736a87f671",
+    "local-verification/manifest.json": "8596a6f66fae6631656f9345a31ce8ffcc96a65f1f4d2b046380a35692778bf0",
+    "local-verification/probe-linux-amd64.gz": "ba45a6088b19b77f6d65f10da1cbfc050bd03a49ab88e388c9973c1a682b10e9",
+    "local-verification/runner.js": "ba5db3233383542799302c9cc3246fd0a3539ac096c76c97e946d2bf7b2376f2",
+    "package-lock.json": "c45ab77be49ea30f4895bddefdc7c554c02066e31b7a26289567c2869d30a194",
+    "package.json": "8978efb4381d6c825f8e868e0b0a83a1628f00ec7ea08169581ee3fcae75fdda",
+    "scripts/local-sandbox-verify.ps1": "ad4fba3127aab00cc7aeb3304eed18006ae621a40b5f4788bf2abd8589db7322"
+  },
+  "reviewStatus": "recorded-not-independent",
+  "independentValidation": false,
+  "hostIsolationVerified": false,
+  "liveEvaluationAuthorized": false,
+  "publicationAuthorized": false
+}
