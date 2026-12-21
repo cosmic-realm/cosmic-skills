@@ -12,7 +12,7 @@ function preflight(endpoint,info,p=laptop){
  limits(p);assert.ok(endpoints.has(endpoint),'non-local Docker endpoint rejected');
  assert.equal(info.OSType,'linux');assert.ok(integer(info.NCPU,2,512)&&info.NCPU>p.cpu&&integer(info.MemTotal,2*1024*MiB,Number.MAX_SAFE_INTEGER)&&info.MemTotal>=2*p.memoryMiB*MiB,'insufficient daemon resources');
  assert.ok(Array.isArray(info.SecurityOptions)&&info.SecurityOptions.some(x=>typeof x==='string'&&x.startsWith('name=seccomp')&&!x.includes('unconfined')),'seccomp unavailable');
- assert.ok(info.MemoryLimit===true&&info.SwapLimit===true&&info.CPUShares===true&&info.CPUCfsQuota===true&&info.PidsLimit===true,'daemon resource limits unavailable');
+ for(const k of ['MemoryLimit','SwapLimit','CPUShares','CpuCfsQuota','PidsLimit'])assert.equal(info[k],true,'daemon resource limit unavailable: '+k);
  return {linux:true,logicalCpus:info.NCPU,memoryMiB:Math.floor(info.MemTotal/MiB),seccompReported:true,localEndpoint:true,hostSecurityVerified:false};
 }
 module.exports={laptop,limits,preflight,MiB,endpoints};
