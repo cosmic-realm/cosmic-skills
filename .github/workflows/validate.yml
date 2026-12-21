@@ -15,6 +15,7 @@ jobs:
         with:
           node-version: '24.24.0'
       - run: npm ci --ignore-scripts
+      - run: npm run governance:validate
       - run: npm run release:validate
       - run: npm run release:build
       - run: npm run release:verify
@@ -41,6 +42,7 @@ jobs:
           node-version: ${{ matrix.node }}
       - run: npm ci --ignore-scripts
       - run: npm test
+      - run: npm run governance:validate
       - run: npm run eval:validate
       - run: npm run quality:validate
       - run: npm run context:validate

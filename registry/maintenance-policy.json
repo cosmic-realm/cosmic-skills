@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "introducedOn": "2026-12-21",
+  "reviewDays": {"critical":30,"high":90,"standard":180},
+  "runtimeReviewDays": 90,
+  "runtimeWarningDays": 180,
+  "runtimeSource": "https://github.com/nodejs/Release/blob/main/schedule.json",
+  "runtimeSourceCheckedOn": "2026-12-21",
+  "runtimes": [
+    {"major":"22","endOfLife":"2027-04-30"},
+    {"major":"24","endOfLife":"2028-04-30"},
+    {"major":"26","endOfLife":"2029-04-30"}
+  ],
+  "operatingSystems": ["ubuntu-latest","windows-latest","macos-latest"],
+  "agentReviewDays": 90,
+  "deprecationNoticeDays": 90,
+  "independentReviewMinimum": 2,
+  "approvalRequired": ["canonical-removal","breaking-migration","repository-protection","dependency-merge","live-model-evaluation","package-publication","release-tag"],
+  "pendingDependencyReviews": [
+    {"number":14,"action":"actions/checkout","from":"4.2.2","to":"7.0.1","state":"pending","group":"checkout"},
+    {"number":15,"action":"actions/upload-artifact","from":"4.6.2","to":"7.0.2","state":"pending","group":"artifact-pair"},
+    {"number":16,"action":"actions/setup-node","from":"4.4.0","to":"7.2.0","state":"pending","group":"runtime"},
+    {"number":17,"action":"actions/download-artifact","from":"4.3.0","to":"8.0.2","state":"pending","group":"artifact-pair"}
+  ],
+  "incidentTriageTargetsHours": {"critical":24,"high":72,"medium":168,"low":720}
+}

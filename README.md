@@ -168,3 +168,11 @@ Run `npm run quality:validate`, `npm run quality:inventory` and
 paired evaluation plan. No live model invocation is implemented. Draft fixtures,
 operator-provided reviews and offline tests are not independently verified skill
 performance. See [quality evaluation engineering](docs/quality-evaluation-engineering.md).
+
+### Maintenance and governance (P6)
+
+Run `npm run governance:validate`, `npm run governance:report` and
+`npm run governance:review-queue` from the repository checkout to inspect
+272 skill lifecycle records, compatibility and review gaps. See [governance](GOVERNANCE.md)
+and [maintenance engineering](docs/governance/engineering.md). Reports are offline
+and advisory; no independent certification or publication authorization is implied.

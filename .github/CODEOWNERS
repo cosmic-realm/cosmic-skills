@@ -1,0 +1,6 @@
+# Repository owner routes review requests; branch enforcement is not enabled by this file.
+* @cosmic-realm
+/.github/ @cosmic-realm
+/governance/ @cosmic-realm
+/registry/ @cosmic-realm
+/release/ @cosmic-realm
