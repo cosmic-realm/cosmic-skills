@@ -2,6 +2,8 @@
 // Narrow, reviewed catalog migration. Historical snapshots stay immutable.
 // A path/hash not explicitly listed continues to require its original digest.
 const record=require('../registry/foundation-migration.json');
-function expectedFileHash(file,hash){const x=Object.hasOwn(record.files,file)?record.files[file]:null;return x&&x.from===hash?x.to:hash;}
-function expectedSkillHash(name,hash){const x=Object.hasOwn(record.skillHashes,name)?record.skillHashes[name]:null;return x&&x.from===hash?x.to:hash;}
-module.exports={expectedFileHash,expectedSkillHash,newSkills:Object.freeze(record.newSkills.slice()),additionalPackageFiles:Object.freeze(record.additionalPackageFiles.slice())};
+const optimization=require('../registry/optimization-migration.json');
+function apply(entries,key,hash){const x=Object.hasOwn(entries,key)?entries[key]:null;return x&&x.from===hash?x.to:hash;}
+function expectedFileHash(file,hash){return apply(optimization.files,file,apply(record.files,file,hash));}
+function expectedSkillHash(name,hash){return apply(optimization.skillHashes,name,apply(record.skillHashes,name,hash));}
+module.exports={expectedFileHash,expectedSkillHash,newSkills:Object.freeze(record.newSkills.slice()),additionalPackageFiles:Object.freeze([...record.additionalPackageFiles,...optimization.additionalPackageFiles])};

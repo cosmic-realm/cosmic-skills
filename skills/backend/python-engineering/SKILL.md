@@ -31,7 +31,7 @@ Positive example: "Refactor a Python async worker with bounded concurrency".
 Never install arbitrary scripts or packages globally; never deserialize untrusted pickle or execute user strings. Confirm scope, environment and authorization before testing or changing state. Report blocked or unexecuted checks explicitly.
 
 ## Context budget
-Load this skill only when the technology trigger matches. Read only relevant project files and version-specific documentation. Prefer a handoff to a sibling skill over duplicating generic architecture or security guidance.
+Load on technology match; read relevant files and version-specific docs. Hand off generic architecture/security to relevant siblings rather than duplicate guidance.
 
 ## References
 - https://docs.python.org/3/library/venv.html

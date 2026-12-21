@@ -28,8 +28,8 @@ Positive example: “Refactor Java concurrency and collection code while preserv
 - Prefer the existing Maven or Gradle wrapper; check wrapper distribution provenance and toolchain. Inspect effective POM or dependency graph, use dependency management/locking where supported, and run the project-defined verify/check lifecycle. Do not bypass tests to hide dependency conflicts.
 
 ## Success criteria (measurable)
-Pass this skill only when every applicable item below is evidenced by a code change, test result, measured value, or an explicit documented decision.
-- [ ] Compiler and runtime versions match CI and production.
+Require evidence for each applicable criterion: code change, test result, measurement, or documented decision.
+- [ ] Compiler and runtime versions match CI and production; project wrapper verification/check result recorded.
 - [ ] No unsafe shared mutable state or swallowed exceptions.
 - [ ] Resources are closed with try-with-resources.
 - [ ] Thread pools and executors have bounded capacity and lifecycle.
@@ -39,10 +39,9 @@ Pass this skill only when every applicable item below is evidenced by a code cha
 Avoid premature micro-optimizations, parallel streams on request paths, unbounded executors, catching `Throwable`, and blocking the common ForkJoinPool. Keep framework code and domain logic distinguishable.
 
 ## Context budget
-- Load this skill only after its activation conditions match; do not preload sibling skills.
-- Inspect only the files, tests, configuration, and version-specific references needed for this task.
-- Keep this skill body under 1,200 estimated tokens (roughly 600 words); move deep examples to separate resources and open them only when needed.
-- Keep retrieved logs and documentation excerpts bounded; summarize evidence instead of pasting entire files.
+- Load on activation match; do not preload siblings.
+- Read relevant files, tests, configuration and version-specific references; bound logs/excerpts and summarize evidence.
+- Keep body under 1,200 estimated tokens (~600 words); defer deep examples to resources opened only when needed.
 
 ## References
 - https://docs.oracle.com/en/java/

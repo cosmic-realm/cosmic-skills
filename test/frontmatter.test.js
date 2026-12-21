@@ -26,6 +26,15 @@ test('approved legacy YAML repair changes only description quoting, not wording 
   const hash = str => crypto.createHash('sha256').update('SKILL.md\0').update(crypto.createHash('sha256').update(str).digest()).digest('hex');
   const metadata=parseFrontmatter(content);
   assert.equal(metadata.description,s.description);
-  assert.equal(hash(content),NEW);
-  assert.equal(hash(content.replace('description: "'+s.description+'"','description: '+s.description)),OLD);
+  assert.equal(hash(content),require('../governance/foundation-migration').expectedSkillHash('vibe-coding',NEW));
+  // Reconstruct the pre-optimization body to verify the exact historical YAML-only repair.
+  const historical=content.replace(
+    'Require evidence for each applicable criterion: code change, test result, measurement, or documented decision.',
+    'Pass this skill only when every applicable item below is evidenced by a code change, test result, measured value, or an explicit documented decision.'
+  ).replace(
+    '- Load on activation match; do not preload siblings.\n- Read relevant files, tests, configuration and version-specific references; bound logs/excerpts and summarize evidence.\n- Keep body under 1,200 estimated tokens (~600 words); defer deep examples to resources opened only when needed.',
+    '- Load this skill only after its activation conditions match; do not preload sibling skills.\n- Inspect only the files, tests, configuration, and version-specific references needed for this task.\n- Keep this skill body under 1,200 estimated tokens (roughly 600 words); move deep examples to separate resources and open them only when needed.\n- Keep retrieved logs and documentation excerpts bounded; summarize evidence instead of pasting entire files.'
+  );
+  assert.equal(hash(historical),NEW);
+  assert.equal(hash(historical.replace('description: "'+s.description+'"','description: '+s.description)),OLD);
 });

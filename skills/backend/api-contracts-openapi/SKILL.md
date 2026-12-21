@@ -26,7 +26,7 @@ Positive example: “Publish an OpenAPI 3 contract for new endpoints and check b
 9. Publish versioned documentation and deprecation timelines.
 
 ## Success criteria (measurable)
-Pass this skill only when every applicable item below is evidenced by a code change, test result, measured value, or an explicit documented decision.
+Require evidence for each applicable criterion: code change, test result, measurement, or documented decision.
 - [ ] All operations have descriptions and stable IDs.
 - [ ] Auth and error semantics are documented.
 - [ ] Schemas do not expose persistence entities.
@@ -38,10 +38,9 @@ Pass this skill only when every applicable item below is evidenced by a code cha
 Do not claim a field is optional if server validation requires it. Do not remove enum values or narrow accepted input without compatibility analysis. Do not expose internal stack traces in response schemas.
 
 ## Context budget
-- Load this skill only after its activation conditions match; do not preload sibling skills.
-- Inspect only the files, tests, configuration, and version-specific references needed for this task.
-- Keep this skill body under 1,200 estimated tokens (roughly 600 words); move deep examples to separate resources and open them only when needed.
-- Keep retrieved logs and documentation excerpts bounded; summarize evidence instead of pasting entire files.
+- Load on activation match; do not preload siblings.
+- Read relevant files, tests, configuration and version-specific references; bound logs/excerpts and summarize evidence.
+- Keep body under 1,200 estimated tokens (~600 words); defer deep examples to resources opened only when needed.
 
 ## References
 - https://spec.openapis.org/oas/latest.html

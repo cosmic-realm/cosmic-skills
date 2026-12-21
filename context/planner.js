@@ -14,17 +14,23 @@ function shortlist(task,{limit=10,profile='complete',include=[]}={}){
  const allowed=new Set(selectProfile(profile).map(s=>s.name));
  const lower=task.toLowerCase(),exact=skills.filter(s=>new RegExp('(?:^|[^a-z0-9-])'+s.name+'(?:$|[^a-z0-9-])').test(lower)).map(s=>s.name);
  const explicit=new Set(include);
+ // Exact exclusion phrases are stronger evidence than incidental overlap.
+ const normalized=lower.replace(/[^a-z0-9]+/g,' ').trim();
+ const excluded=s=>clauses(s.description).exclusion.toLowerCase().split(/\s+or\s+/).some(phrase=>{
+   const words=phrase.replace(/[^a-z0-9]+/g,' ').trim();
+   return words.split(' ').length>=3&&(' '+normalized+' ').includes(' '+words+' ');
+ });
  // Literal mentions are signals, not authorization; prompts may negate names.
  const rows=rank(task).map(r=>{
    const s=byName.get(r.skill),negative=similarity(task,clauses(s.description).exclusion),exactName=exact.includes(s.name);
-   return {skill:s.name,domain:s.domain,score:r.score,negativeOverlap:negative,explicitSelection:explicit.has(s.name),nameMention:exactName,inProfile:allowed.has(s.name)};
+   return {skill:s.name,domain:s.domain,score:r.score,negativeOverlap:negative,exclusionMatch:excluded(s),explicitSelection:explicit.has(s.name),nameMention:exactName,inProfile:allowed.has(s.name)};
  }).filter(r=>r.score>0||r.nameMention||r.explicitSelection);
- rows.sort((a,b)=>Number(b.explicitSelection)-Number(a.explicitSelection)||Number(b.nameMention)-Number(a.nameMention)||b.score-a.score||a.skill.localeCompare(b.skill));
+ rows.sort((a,b)=>Number(b.explicitSelection)-Number(a.explicitSelection)||Number(a.exclusionMatch)-Number(b.exclusionMatch)||Number(b.nameMention)-Number(a.nameMention)||b.score-a.score||a.skill.localeCompare(b.skill));
  const candidates=rows.slice(0,Math.max(limit,explicit.size));
  const routing=require('../registry/routing.json');
  const related=new Set();
  for(const r of candidates.slice(0,3))for(const x of routing.skills.find(s=>s.name===r.skill).related){if(!candidates.some(c=>c.skill===x.skill))related.add(x.skill);}
- const ambiguous=!candidates.length||candidates[0].score===0||(!candidates[0].explicitSelection&&candidates.length>1&&candidates[0].score-candidates[1].score<0.03)||candidates.some(c=>c.negativeOverlap>c.score);
+ const ambiguous=!candidates.length||candidates[0].score===0||(!candidates[0].explicitSelection&&candidates.length>1&&candidates[0].score-candidates[1].score<0.03)||candidates.some(c=>c.exclusionMatch||c.negativeOverlap>c.score);
  return {mode:'advisory-only',decision:'native-agent-or-human',profile,limit,candidates,relatedReviewCandidates:[...related],ambiguous,otherMatches:Math.max(0,rows.length-candidates.length),outsideProfile:candidates.filter(c=>!c.inProfile).map(c=>c.skill),catalogueSize:skills.length,expandable:true,automaticActivation:false};
 }
 function plan(registry,options){

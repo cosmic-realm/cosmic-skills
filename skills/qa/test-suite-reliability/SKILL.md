@@ -39,8 +39,8 @@ Also applicable: "Identify whether an intermittent integration failure is caused
 
 ## Context budget
 
-- Load this skill after a task match. Inspect only relevant requirements, tests, configurations and version-matched references.
-- Add another skill only for a distinct task. Keep logs, fixtures and retrieved documentation bounded.
+- Load on task match; read relevant requirements, tests, configuration and version-matched references.
+- Add siblings only for distinct tasks; bound logs, fixtures and documentation excerpts.
 
 ## References
 

@@ -26,7 +26,7 @@ Positive example: “Review this backend pull request for correctness, security,
 9. Avoid speculative findings; state uncertainty and request evidence when needed.
 
 ## Success criteria (measurable)
-Pass this skill only when every applicable item below is evidenced by a code change, test result, measured value, or an explicit documented decision.
+Require evidence for each applicable criterion: code change, test result, measurement, or documented decision.
 - [ ] Each finding is reproducible or clearly reasoned.
 - [ ] Severity corresponds to impact and likelihood.
 - [ ] Security and tenant isolation are checked.
@@ -38,10 +38,9 @@ Pass this skill only when every applicable item below is evidenced by a code cha
 Do not approve based only on tests. Do not flag subjective style as a blocker when project conventions allow it. Do not suggest sweeping refactors unrelated to the change.
 
 ## Context budget
-- Load this skill only after its activation conditions match; do not preload sibling skills.
-- Inspect only the files, tests, configuration, and version-specific references needed for this task.
-- Keep this skill body under 1,200 estimated tokens (roughly 600 words); move deep examples to separate resources and open them only when needed.
-- Keep retrieved logs and documentation excerpts bounded; summarize evidence instead of pasting entire files.
+- Load on activation match; do not preload siblings.
+- Read relevant files, tests, configuration and version-specific references; bound logs/excerpts and summarize evidence.
+- Keep body under 1,200 estimated tokens (~600 words); defer deep examples to resources opened only when needed.
 
 ## References
 - https://google.github.io/eng-practices/review/

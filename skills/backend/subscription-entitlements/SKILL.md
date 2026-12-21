@@ -28,7 +28,7 @@ Positive example: “Model SaaS plans, trials, subscription lifecycle, webhook u
 - For Stripe or Razorpay, inspect the authorized provider API and webhook version; verify signatures over the original request bytes with the correct secret, persist provider event IDs, reconcile authoritative subscription/payment state, and test delayed, duplicate and out-of-order events with test-mode fixtures. Grant entitlements only after verified state transition; never initiate live charges without approval.
 
 ## Success criteria (measurable)
-Pass this skill only when every applicable item below is evidenced by a code change, test result, measured value, or an explicit documented decision.
+Require evidence for each applicable criterion: code change, test result, measurement, or documented decision.
 - [ ] Plan versions and entitlements are explicit.
 - [ ] Backend enforces each protected feature.
 - [ ] Lifecycle states and grace rules are documented.
@@ -40,10 +40,9 @@ Pass this skill only when every applicable item below is evidenced by a code cha
 Do not authorize solely from frontend state or JWT claims that outlive billing changes. Do not hardcode business policy for failed payments or refunds. Do not process webhook side effects before signature verification.
 
 ## Context budget
-- Load this skill only after its activation conditions match; do not preload sibling skills.
-- Inspect only the files, tests, configuration, and version-specific references needed for this task.
-- Keep this skill body under 1,200 estimated tokens (roughly 600 words); move deep examples to separate resources and open them only when needed.
-- Keep retrieved logs and documentation excerpts bounded; summarize evidence instead of pasting entire files.
+- Load on activation match; do not preload siblings.
+- Read relevant files, tests, configuration and version-specific references; bound logs/excerpts and summarize evidence.
+- Keep body under 1,200 estimated tokens (~600 words); defer deep examples to resources opened only when needed.
 
 ## References
 - https://docs.stripe.com/billing/subscriptions/overview

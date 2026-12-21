@@ -26,7 +26,7 @@ Positive example: “Build a Spring Boot service with validated configuration, c
 9. Verify startup, configuration binding, test slices, integration tests, and packaged artifact in CI.
 
 ## Success criteria (measurable)
-Pass this skill only when every applicable item below is evidenced by a code change, test result, measured value, or an explicit documented decision.
+Require evidence for each applicable criterion: code change, test result, measurement, or documented decision.
 - [ ] Exact Spring Boot version documented.
 - [ ] No secrets committed or logged.
 - [ ] Constructor injection used.
@@ -39,10 +39,9 @@ Pass this skill only when every applicable item below is evidenced by a code cha
 Do not copy examples from a different Spring major version without checking migration notes. Do not expose all Actuator endpoints publicly. Do not treat a green local startup as evidence of production readiness.
 
 ## Context budget
-- Load this skill only after its activation conditions match; do not preload sibling skills.
-- Inspect only the files, tests, configuration, and version-specific references needed for this task.
-- Keep this skill body under 1,200 estimated tokens (roughly 600 words); move deep examples to separate resources and open them only when needed.
-- Keep retrieved logs and documentation excerpts bounded; summarize evidence instead of pasting entire files.
+- Load on activation match; do not preload siblings.
+- Read relevant files, tests, configuration and version-specific references; bound logs/excerpts and summarize evidence.
+- Keep body under 1,200 estimated tokens (~600 words); defer deep examples to resources opened only when needed.
 
 ## References
 - https://docs.spring.io/spring-boot/reference/
