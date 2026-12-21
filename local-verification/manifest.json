@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "upstreamCommit": "969277879cdaff0cd0abe2e79ad7681a5ec78765",
+  "kind": "benign-offline-probe-v1",
+  "platform": "linux/amd64",
+  "sourceSha256": "863ef871aea6657416b7b99e3470ebe2b2e0020e9526dff7abdbc326a5796d35",
+  "binarySha256": "601ad461a3ca0cd456134bb7c6e2945550ec4d2245563eb65446ebfccbdbe345",
+  "gzipSha256": "ba45a6088b19b77f6d65f10da1cbfc050bd03a49ab88e388c9973c1a682b10e9",
+  "binaryBytes": 676288,
+  "compiler": "cc (Debian 14.2.0-19) 14.2.0",
+  "flags": [
+    "-std=c11",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-O2",
+    "-static",
+    "-s"
+  ],
+  "nodeRuntime": {
+    "version": "24.24.0",
+    "url": "https://nodejs.org/dist/v24.24.0/node-v24.24.0-win-x64.zip",
+    "sha256": "97cde0e6f2bfc44422cdb37ea507ca06f257b8bd70852ee532d44684e46561fc"
+  }
+}

@@ -1,0 +1,70 @@
+{
+    "schemaVersion":  1,
+    "classification":  "self-reported-local-offline-verification",
+    "commit":  "dfc5f5de1f027671b2480caf9c73dc86e59c2fd2",
+    "startedUtc":  "2026-12-21T07:59:07.4368324Z",
+    "host":  {
+                 "windowsBuild":  19045,
+                 "logicalCpus":  4,
+                 "ramMiB":  8102
+             },
+    "hostSecurityAttested":  true,
+    "runtime":  "verified-portable-24.24.0",
+    "dependencies":  "locked-installed-temporarily",
+    "bundle":  "verified",
+    "regression":  {
+                       "checks":  {
+                                      "registry":  true,
+                                      "regression":  true,
+                                      "sandbox":  true,
+                                      "rehearsal":  true,
+                                      "localVerifier":  true
+                                  },
+                       "passed":  true
+                   },
+    "dockerPreflight":  {
+                            "linux":  true,
+                            "logicalCpus":  4,
+                            "memoryMiB":  3872,
+                            "seccompReported":  true,
+                            "localEndpoint":  true,
+                            "hostSecurityVerified":  false
+                        },
+    "probeStatus":  "passed",
+    "probe":  {
+                  "classification":  "benign-offline-docker-probe",
+                  "image":  {
+                                "image":  "sha256:b40a5146b8bd5001e9a5024851c990094aae2cee92289e031a0b8c98a4a141f3",
+                                "sourceSha256":  "863ef871aea6657416b7b99e3470ebe2b2e0020e9526dff7abdbc326a5796d35",
+                                "binarySha256":  "601ad461a3ca0cd456134bb7c6e2945550ec4d2245563eb65446ebfccbdbe345"
+                            },
+                  "config":  {
+                                 "configurationMatched":  true,
+                                 "configurationSha256":  "7fc9ef9fdfed699a7db7cb8476a3cc2c73a61a7cd6d042f320e371af3bbbd5db",
+                                 "hostIsolationVerified":  false
+                             },
+                  "evidence":  {
+                                   "artifactSha256":  "a17fdb2314bbb0c25d98dda548eb2e6554b2d5cdfdb080293fb78f7c3afadff2",
+                                   "benignProbePassed":  true,
+                                   "independentlyVerified":  false
+                               },
+                  "elapsedMs":  7120,
+                  "resourceSamples":  3,
+                  "peaks":  {
+                                "cpuPercent":  0,
+                                "memoryPercent":  0.07,
+                                "pids":  1
+                            },
+                  "cleanupVerified":  true,
+                  "modelCalls":  0,
+                  "liveExecution":  "disabled",
+                  "hostIsolationVerified":  false,
+                  "imageCleanup":  "verified-or-preexisting"
+              },
+    "temporaryCleanup":  "passed",
+    "status":  "passed",
+    "modelCalls":  0,
+    "liveExecution":  "disabled",
+    "independentValidation":  false,
+    "finishedUtc":  "2026-12-21T08:16:28.3389643Z"
+}
