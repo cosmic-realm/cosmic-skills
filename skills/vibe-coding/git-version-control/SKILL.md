@@ -31,7 +31,7 @@ Positive example: "Revert a shared Git commit while preserving history".
 Never use destructive reset, clean, force push or stash/drop on user work without explicit approval; never commit secrets. Confirm scope, environment and authorization before testing or changing state. Report blocked or unexecuted checks explicitly.
 
 ## Context budget
-Load this skill only when the technology trigger matches. Read only relevant project files and version-specific documentation. Prefer a handoff to a sibling skill over duplicating generic architecture or security guidance.
+Load on technology match; read relevant files and version-specific docs. Hand off generic architecture/security to relevant siblings rather than duplicate guidance.
 
 ## References
 - https://git-scm.com/docs/git-revert

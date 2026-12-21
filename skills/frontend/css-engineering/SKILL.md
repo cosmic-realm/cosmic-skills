@@ -39,8 +39,8 @@ Also applicable: "Repair a sticky header and overlapping sidebar using CSS layou
 
 ## Context budget
 
-- Load this skill when its task matches; open only the relevant project files and version-matched references.
-- Add a neighboring skill only for a distinct task. Keep logs and fixtures bounded.
+- Load on task match; read relevant files and version-matched references.
+- Add siblings only for distinct tasks; bound logs/fixtures.
 
 ## References
 

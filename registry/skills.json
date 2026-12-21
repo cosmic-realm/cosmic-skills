@@ -8,7 +8,7 @@
       "description": "Designs maintainable Java backend architecture, module boundaries, dependency direction, and production trade-offs. Use when creating or refactoring backend services, modules, or system boundaries. Do not use when the task is single-defect debugging or end-to-end distributed system design.",
       "source": "original",
       "license": "MIT",
-      "sha256": "6e4a26918d7e99f36146c6f41d8c1e4fc8ad46bf58e7a9a0a028c108d457fe4b",
+      "sha256": "8c3009795a20ce941f077c1ac8f7db07b79c3609ca07e76465288568cfcade59",
       "domain": "architecture",
       "path": "skills/architecture/backend-architecture"
     },
@@ -18,7 +18,7 @@
       "description": "Applies modern Java language, concurrency, collections, JVM, and maintainability practices. Use when writing, reviewing, or optimizing Java application code. Do not use when the task is Spring framework configuration or ORM persistence mapping.",
       "source": "original",
       "license": "MIT",
-      "sha256": "89aa05c5d0df17ac35c4d9d9ac07cfc7a6a40471334461750e022efe36eb1e39",
+      "sha256": "2ccc71216a0f0b55ece55dfac21a13a10b649fd9cc676f1f4b03b0c4b43e959c",
       "domain": "backend",
       "path": "skills/backend/java-engineering"
     },
@@ -28,7 +28,7 @@
       "description": "Builds and reviews Spring Boot services using supported project versions, configuration, dependency injection, Actuator, and production conventions. Use for Spring Boot application implementation or upgrades. Do not use when the task is core Java language questions or dedicated Spring Security configuration.",
       "source": "original",
       "license": "MIT",
-      "sha256": "3a3d0a23a09ecdcfb46804fdd67d6784fad95383703281dec70148a5bf2b9202",
+      "sha256": "280456d032984f5a2b12c20d158ebd762e85663a2c2df816e2ed43275e20ffdb",
       "domain": "backend",
       "path": "skills/backend/spring-boot-engineering"
     },
@@ -38,7 +38,7 @@
       "description": "Implements Spring Data JPA and Hibernate persistence safely, including entity modelling, transactions, fetching, pagination, and query performance. Use when changing ORM mappings or database access code. Do not use when the task is standalone SQL performance tuning or general Spring Boot configuration.",
       "source": "original",
       "license": "MIT",
-      "sha256": "8d121afa2117d25677bbfef50bad1bcf38b030e1f757e569707c00417630038e",
+      "sha256": "38e125ae19e95fc7b188b9c70b23b4ef6d5c59f62e7f5c99231269defaedddac",
       "domain": "backend",
       "path": "skills/backend/spring-data-jpa"
     },
@@ -48,7 +48,7 @@
       "description": "Designs versionable, secure, consistent REST APIs with validation, pagination, problem details, idempotency, and OpenAPI contracts. Use when adding or changing HTTP endpoints. Do not use when the task is API vulnerability assessment or contract-only documentation work.",
       "source": "original",
       "license": "MIT",
-      "sha256": "4151779091b92e0a2d8325668163b89772cc1b8d087bdf4fe263d6af18550e1a",
+      "sha256": "48d9afd60f59de76fd623cf80a4525696b7e6fa2959089675d34cf38e9427e6d",
       "domain": "backend",
       "path": "skills/backend/rest-api-design"
     },
@@ -58,7 +58,7 @@
       "description": "Defines correct transaction boundaries, isolation, locking, retries, and consistency for Spring and relational database workflows. Use when implementing multi-step writes or concurrent business operations. Do not use when the task is read-only query tuning or event-consumer architecture.",
       "source": "original",
       "license": "MIT",
-      "sha256": "561f926853fe7adcd922bfebfcbd5f0180d1fb2d05a2487bb0726dbe865c5600",
+      "sha256": "28583a9a372908d57bc1f4c91bdc9fac339a4ba7902de5618b9f742cd614a349",
       "domain": "backend",
       "path": "skills/backend/transaction-design"
     },
@@ -68,7 +68,7 @@
       "description": "Designs MySQL schemas, constraints, indexes, data types, normalization, and migrations for reliable production workloads. Use when creating or changing relational tables. Do not use when the task is existing query performance tuning or deployment migration execution.",
       "source": "original",
       "license": "MIT",
-      "sha256": "3b7558e8e34e70c311b493d73e8458631e576665e34dbf3fd1cc79e1cc58e28b",
+      "sha256": "c0b0d7fb48621631c783cceda0b48fe98213b14fed47c07b586ecbe20801833a",
       "domain": "database",
       "path": "skills/database/mysql-schema-design"
     },
@@ -78,7 +78,7 @@
       "description": "Diagnoses and tunes MySQL queries using EXPLAIN, indexes, execution plans, cardinality, and workload measurement. Use when queries are slow or database load is high. Do not use when the task is new relational schema design or migration scripting.",
       "source": "original",
       "license": "MIT",
-      "sha256": "a10db0a085455d83bc966dd2b537f26b053d95a52b7a2563122b13d9c20ababd",
+      "sha256": "39e455e9b3cefd9ca6921c6b59c3dfaa26ad5a47af937442c73727abcb4145ea",
       "domain": "database",
       "path": "skills/database/mysql-query-optimization"
     },
@@ -88,7 +88,7 @@
       "description": "Uses Redis data structures, TTLs, eviction, atomic operations, security, and operational controls appropriately. Use when adding Redis-backed caching, counters, sessions, or coordination. Do not use when the task is durable relational schema design or MySQL execution-plan tuning.",
       "source": "original",
       "license": "MIT",
-      "sha256": "334546cd70915b31a033c0e40961c7d0b56c3e7001973f683d117eb8e44ae3df",
+      "sha256": "3969fd4d252a90bb28ff2bedba0f02e3538b6ee765fa5d3513392eaeaeeaca2d",
       "domain": "database",
       "path": "skills/database/redis-engineering"
     },
@@ -98,7 +98,7 @@
       "description": "Designs tenant-aware SaaS data isolation, organization membership, context propagation, quotas, provisioning, and lifecycle operations. Use for B2B SaaS or multi-organization features. Do not use when the task is single-tenant application design or subscription entitlement modelling alone.",
       "source": "original",
       "license": "MIT",
-      "sha256": "603bf71479d8eb78be7aa3ba517bc1907264598233951e7173806c18364d84b0",
+      "sha256": "05d2381728186b57c97e6898cfba410b59526cce19ebe32945a5a7ce2fae7ed7",
       "domain": "backend",
       "path": "skills/backend/saas-multi-tenancy"
     },
@@ -108,7 +108,7 @@
       "description": "Plans a configurable multi-tenant CMS builder with content schemas, revisions, publishing workflows, media, permissions, and extensibility. Use when designing a CMS or no-code page/content platform. Do not use when the task is static website implementation or isolated upload/storage security.",
       "source": "original",
       "license": "MIT",
-      "sha256": "c16f7b15be2d39141a170e8068f1ce7956f16f81652f31d745092e0cbee1bfb3",
+      "sha256": "6196e29c31449363f5e8925d823b62e518728d2ebee265ba2b6d12c5f36b7741",
       "domain": "backend",
       "path": "skills/backend/saas-cms-builder"
     },
@@ -118,7 +118,7 @@
       "description": "Implements authentication and enterprise identity integration with Spring Security, OAuth 2.0, OpenID Connect, SSO, and social login. Use when building sign-in, account linking, or identity-provider integration. Do not use when the task is tenant authorization or general Spring request authorization.",
       "source": "original",
       "license": "MIT",
-      "sha256": "2cf52991def8b0185bedea50760767885405d1f8672c460052a6a93354aaaf70",
+      "sha256": "ff37b7c4855b761da5cd9e6c12e940835fc167144ef2692d5fd7476097787e44",
       "domain": "security",
       "path": "skills/security/authentication-sso"
     },
@@ -128,7 +128,7 @@
       "description": "Applies secure coding, secrets handling, input validation, output encoding, dependency hygiene, and least privilege to backend applications. Use during implementation or a security review. Do not use when the task is API-specific threat assessment or Spring authorization configuration.",
       "source": "original",
       "license": "MIT",
-      "sha256": "3c85b801a34e9da515b31dae3ffab78fceec86b153150cfd0eebc397b17369e5",
+      "sha256": "5ee07ae41487b46e64b509f90ddae4411576660bcbf5319c9904f3daf54d87d2",
       "domain": "security",
       "path": "skills/security/application-security"
     },
@@ -138,7 +138,7 @@
       "description": "Reviews APIs for broken object-level authorization, authentication failures, excessive data exposure, injection, SSRF, and abuse controls. Use before exposing or changing API endpoints. Do not use when the task is general code-quality review or identity-provider integration implementation.",
       "source": "original",
       "license": "MIT",
-      "sha256": "d0c07a53060fd1f941924a3d087970923f8bf6cf6afc237c7664d185e3093ad2",
+      "sha256": "4adbbf59a78af8c55a3e6dabda9aa5e5aa9f2fcba9fced3dcc9dbab9f1aa160e",
       "domain": "security",
       "path": "skills/security/api-security-review"
     },
@@ -148,7 +148,7 @@
       "description": "Integrates third-party APIs with timeouts, retries, circuit breakers, idempotency, bulkheads, and error mapping. Use for payment, identity, notification, scheduling, or external service integrations. Do not use when the task is event-broker architecture or API contract design without an external dependency.",
       "source": "original",
       "license": "MIT",
-      "sha256": "40cefa42457d98b61c298f97c5a32a56f48fd69f71deb001c8bf9ebbc299e511",
+      "sha256": "c4e2640efd55bc8083e07175e0199db1004ef71b4596a7986f40feb4832c2fdf",
       "domain": "backend",
       "path": "skills/backend/integration-resilience"
     },
@@ -158,7 +158,7 @@
       "description": "Designs asynchronous backend workflows with event contracts, outbox, idempotent consumers, ordering, retries, and dead-letter handling. Use when adding queues, streams, or event-driven integrations. Do not use when the task is cron-style jobs or synchronous external API calls.",
       "source": "original",
       "license": "MIT",
-      "sha256": "c4625cf646f9424c091d0c2534dc899097641e177eff9771a43a0798e6f3f375",
+      "sha256": "d4e4a7f6b12e5255a0e56fa4d6e2f92a30836c86ae07d4cab291f9a05739ce1b",
       "domain": "backend",
       "path": "skills/backend/event-driven-backend"
     },
@@ -168,7 +168,7 @@
       "description": "Builds layered Java backend tests with JUnit, Spring test slices, Testcontainers, contract tests, and realistic database/cache dependencies. Use when adding or reviewing tests. Do not use when the task is unit-level TDD loop or release-readiness audit.",
       "source": "original",
       "license": "MIT",
-      "sha256": "7afd0bb1626815703d7ac1224ff921d1ca6416fe0329b5cf3935754c88c72561",
+      "sha256": "f1f83edb761fb8b680ce927a65ff0d94fc488d37358aeff1056321935689855f",
       "domain": "qa",
       "path": "skills/qa/testing-testcontainers"
     },
@@ -178,7 +178,7 @@
       "description": "Containerizes Java backend services using reproducible multi-stage builds, non-root runtime, health checks, and secure image practices. Use when creating or reviewing Dockerfiles and Compose environments. Do not use when the task is Kubernetes cluster operations or CI pipeline design.",
       "source": "original",
       "license": "MIT",
-      "sha256": "93f7967fa4de0dd7b11f54510ed5bd5531ac42e0b4a240b98452e228e255acd3",
+      "sha256": "690233ab84faf410b3d0d3556b0d20c2f01f071d8386ddcff5e02d76f490b800",
       "domain": "devops",
       "path": "skills/devops/devops-docker"
     },
@@ -188,7 +188,7 @@
       "description": "Creates secure GitHub Actions workflows for Java builds, tests, code quality, containers, and deployment gates. Use when building or reviewing CI/CD pipelines. Do not use when the task is Docker image authoring alone or Kubernetes runtime operations.",
       "source": "original",
       "license": "MIT",
-      "sha256": "b248ca0eadc681043717861c64fedafbb417afbe9afac182985f711ccacb9512",
+      "sha256": "e38a8723bf5238f725797d1d6b70ad2c6d2dd284b9af201d03024307687df28a",
       "domain": "devops",
       "path": "skills/devops/ci-cd-github-actions"
     },
@@ -198,7 +198,7 @@
       "description": "Adds useful logs, metrics, and distributed traces to Java/Spring services with OpenTelemetry and production-safe telemetry design. Use when instrumenting or debugging service health. Do not use when the task is JVM profiling or full release-readiness audit.",
       "source": "original",
       "license": "MIT",
-      "sha256": "86a8edb8a9b125066b747d8c5ef7df53676d2479fa32acf336f2e1cfcff01b3c",
+      "sha256": "313ab604129d02c3d83c24c3bf77838ab9c9ab7f7b03777d84be43c4bdf00179",
       "domain": "devops",
       "path": "skills/devops/observability-opentelemetry"
     },
@@ -208,7 +208,7 @@
       "description": "Audits a backend service before production for reliability, security, performance, operational readiness, and safe rollout. Use before release or launch. Do not use when the task is single feature implementation or active incident root-cause debugging.",
       "source": "original",
       "license": "MIT",
-      "sha256": "243e7bf3d06faa3354146665867d93941f01bdeb35b8477f04e7249aeb67d34f",
+      "sha256": "de7db5f4eee811950f249c1215f268524b886fcee534401b09d4a71ddee1119f",
       "domain": "devops",
       "path": "skills/devops/production-readiness"
     },
@@ -218,7 +218,7 @@
       "description": "Solves and explains data structures and algorithms in Java with complexity analysis, edge cases, and test-driven verification. Use for DSA practice, interviews, or algorithm implementation. Do not use when the task is database modelling or ordinary backend feature implementation.",
       "source": "original",
       "license": "MIT",
-      "sha256": "e3b9c0472b7521d429ec21cc0d39ddbb2c3679121fb348f55fc2342acf85a0d0",
+      "sha256": "30de8b53dfb426acf31d670b33f70617a9d2c3fe1b481edffd05b101662f5970",
       "domain": "backend",
       "path": "skills/backend/dsa-java"
     },
@@ -228,7 +228,7 @@
       "description": "Designs scalable backend systems by analysing capacity, APIs, storage, caching, queues, consistency, and failure modes. Use for system design interviews or real architecture proposals. Do not use when the task is local code edits or algorithm practice.",
       "source": "original",
       "license": "MIT",
-      "sha256": "3ddb5ee43da0f52cd7abfc35adc281f7774cfd8d36488b5ef601ac1e5898f1ca",
+      "sha256": "44e383ad3b8b20bdf70b14f12b9807bed1a1bed1a125d8d450f08d9a80343deb",
       "domain": "architecture",
       "path": "skills/architecture/system-design"
     },
@@ -238,7 +238,7 @@
       "description": "Turns a vague feature request into testable product and technical specifications with scope, acceptance criteria, risks, and open questions. Use before implementing a non-trivial change. Do not use when the task is post-spec implementation task sequencing or direct feature coding.",
       "source": "original",
       "license": "MIT",
-      "sha256": "246cfe6016105114223f1d1fe5f92274b9c9d786ce1bae741ae0d0df53a13f10",
+      "sha256": "a3b2f3220958624014dc9abb8628f1482d1d50ff410a8e52a3ea1baaeda0b142",
       "domain": "vibe-coding",
       "path": "skills/vibe-coding/spec-driven-planning"
     },
@@ -248,7 +248,7 @@
       "description": "Breaks approved backend work into small, dependency-aware implementation tasks with test gates and checkpoints. Use after requirements are understood and before multi-step implementation. Do not use when the task is initial requirements discovery or direct implementation of a small task.",
       "source": "original",
       "license": "MIT",
-      "sha256": "203ff04c6fd140b254ecd6f0fc83cb3ce5ad3901205f3ac66a230ab9a90d1a3b",
+      "sha256": "346d11a37c4c9a40c4ba14edd46f9a73b3afd2e40d524f128c40a9eda2830997",
       "domain": "vibe-coding",
       "path": "skills/vibe-coding/task-breakdown"
     },
@@ -258,7 +258,7 @@
       "description": "Uses AI-assisted coding without sacrificing correctness: explore, plan, implement incrementally, test, review, and verify every change. Use for AI-driven feature development. Do not use when the task is unsafe autonomous changes or specialist multi-agent delegation.",
       "source": "original",
       "license": "MIT",
-      "sha256": "eb58b88de903c2db27d8b929342734033627cdddfa591c5eb392538b03b6b4f3",
+      "sha256": "478959f764ed81b57469883e1f959b95f8040552b52f7d218d6d9f6cf896396c",
       "domain": "vibe-coding",
       "path": "skills/vibe-coding/vibe-coding"
     },
@@ -268,7 +268,7 @@
       "description": "Applies test-driven development using a focused red-green-refactor loop for Java and Spring backend features. Use when implementing business rules, bug fixes, or behaviour changes. Do not use when the task is test-environment architecture or DSA problem solving.",
       "source": "original",
       "license": "MIT",
-      "sha256": "55ff436dcbe998586883f0a588065eae283a10739962f094cfe42d7b81877c46",
+      "sha256": "8f5c47291f2b15ca60f45208b4fc5d29e63bc996bfb0995f0b79a6894e761f45",
       "domain": "qa",
       "path": "skills/qa/tdd"
     },
@@ -278,7 +278,7 @@
       "description": "Finds root causes of backend defects through reproducible evidence, hypothesis testing, logs, traces, and minimal fixes. Use when a bug, regression, flaky test, or production incident occurs. Do not use when the task is greenfield architecture planning or pre-release readiness auditing.",
       "source": "original",
       "license": "MIT",
-      "sha256": "d21ff3d1afea5435e39fa20e72490bd7dacc662dad39f8fef46da160d6583c48",
+      "sha256": "8a89cc7d1f47dc005268e6a92573f3bb4ff17809e64db4810e82673f84513809",
       "domain": "shared",
       "path": "skills/shared/debugging-root-cause"
     },
@@ -288,7 +288,7 @@
       "description": "Reviews backend code changes for correctness, security, data integrity, performance, maintainability, and test quality. Use before merging or releasing changes. Do not use when the task is feature implementation or specialist API security assessment.",
       "source": "original",
       "license": "MIT",
-      "sha256": "7baaeb160bbd36710dece8d4ec9f96e1c57b7eb69f8833c15cb85f8890877008",
+      "sha256": "257039c2dbbc8940c6b8572871d3f69e98a91f0b5c2206e55c7ad346b93b140d",
       "domain": "shared",
       "path": "skills/shared/code-review"
     },
@@ -298,7 +298,7 @@
       "description": "Optimizes coding-agent context with progressive disclosure, repository maps, relevant file selection, task state, and source-grounded instructions. Use when agent sessions are slow, confused, repetitive, or context-heavy. Do not use when the task is multi-agent delegation strategy or feature ticket breakdown.",
       "source": "original",
       "license": "MIT",
-      "sha256": "14abc5accb623b4e4d9c3f51b6b1b86d5adf88c892d964cf2f22b0e98fd17367",
+      "sha256": "463c2e811d3037aef4c200d72954b9791254dbde00696eaff11a638909adc7ed",
       "domain": "ai-engineering",
       "path": "skills/ai-engineering/agent-context-engineering"
     },
@@ -308,7 +308,7 @@
       "description": "Reduces LLM token consumption and latency through prompt caching, context selection, compact outputs, model routing, and measurement. Use when optimizing AI coding or product-agent cost without degrading quality. Do not use when the task is database query tuning or JVM performance investigations.",
       "source": "original",
       "license": "MIT",
-      "sha256": "80745bdd06ffc94153937e01ce3df442fdb33258e32a7e7dee72ae25af8f2709",
+      "sha256": "ed44d97e04d59d6be10dc63aeac39b7bc75e0acefbe34f011d4e186d5edaf488",
       "domain": "ai-engineering",
       "path": "skills/ai-engineering/ai-token-optimization"
     },
@@ -318,7 +318,7 @@
       "description": "Plans reliable multi-agent workflows with task decomposition, bounded delegation, tool permissions, state handoff, and verification. Use when a coding task benefits from independent subagents or repeated agent workflows. Do not use when the task is single-agent edits or ordinary task checklists.",
       "source": "original",
       "license": "MIT",
-      "sha256": "15ca6dd8d31eeabea2129a53ca22c7ca1300ca2341fdac7a9e8f4764473d7c17",
+      "sha256": "bd9b83a94d964a57cfba69065e6c5edeb373e32c4a7e6151bc3fa1835cb8e80c",
       "domain": "ai-engineering",
       "path": "skills/ai-engineering/ai-agent-orchestration"
     },
@@ -328,7 +328,7 @@
       "description": "Verifies technical decisions against current official documentation and version-specific release notes. Use when APIs, framework versions, security guidance, or cloud behaviour may have changed. Do not use when the task is general product planning or tasks with no external/version-sensitive claims.",
       "source": "original",
       "license": "MIT",
-      "sha256": "441bc687b9fada0933b87e0c37355422bb78e80684ecea31e5f8871e6d7f4b90",
+      "sha256": "8b65668a0612c92ba4e2fd2be77fffb85b25c5249c003912449c32a9f4d91646",
       "domain": "shared",
       "path": "skills/shared/docs-source-verification"
     },
@@ -338,7 +338,7 @@
       "description": "Configures Spring Security filter chains, request authorization, method security, JWT resource servers, session and CSRF protections. Use when implementing or reviewing Spring application security. Do not use when the task is social login provider integration or tenant data-isolation modelling.",
       "source": "original",
       "license": "MIT",
-      "sha256": "d917edf69e81488516cdc3480ebc70fb9ebc0d9b8494fe5a6f13148f7bf84259",
+      "sha256": "1cffd7352cdca82231f22297af433b9ae3ff6578c5b4808ef8a0b68dd1d81a16",
       "domain": "security",
       "path": "skills/security/spring-security-engineering"
     },
@@ -348,7 +348,7 @@
       "description": "Creates safe, versioned MySQL schema migrations with Flyway or Liquibase, rollback planning, expand-contract deployment, and data backfills. Use when changing schemas or deploying database changes. Do not use when the task is initial schema modelling or SQL execution-plan tuning.",
       "source": "original",
       "license": "MIT",
-      "sha256": "80a18e71533faa96471e8be4bb2d13570d48ea65b6f8b5c7e1f330c666ea0d62",
+      "sha256": "f02c03a492071494a6f617bcbe2784fc91f3150df2725bb89554cb14488cdd9b",
       "domain": "database",
       "path": "skills/database/database-migrations"
     },
@@ -358,7 +358,7 @@
       "description": "Deploys and operates Java backend workloads on Kubernetes with probes, resources, rollout strategy, secrets, autoscaling and network controls. Use when creating or reviewing Kubernetes manifests. Do not use when the task is container image build instructions or CI workflow authoring.",
       "source": "original",
       "license": "MIT",
-      "sha256": "81529458a408aca2371a7561d5bb2e683d0afddf7214a14f126e4d230caff3da",
+      "sha256": "bd60e5ed2c875504a83962060e0a1b4ce2382bd1b5c2bb4d11d866107a826579",
       "domain": "devops",
       "path": "skills/devops/kubernetes-operations"
     },
@@ -368,7 +368,7 @@
       "description": "Defines and validates OpenAPI contracts for backend REST APIs, including schemas, security schemes, error responses and compatibility. Use when publishing or evolving APIs. Do not use when the task is database schema design or API vulnerability assessment.",
       "source": "original",
       "license": "MIT",
-      "sha256": "ccd0805abce35396597e6e24c8b41fc1ceed89c3874cf9ae3b8400cafd65a850",
+      "sha256": "9e88016ee7250d46feed0734292e48fa470caee3f3aa930dd575e2f2a46b7ab3",
       "domain": "backend",
       "path": "skills/backend/api-contracts-openapi"
     },
@@ -378,7 +378,7 @@
       "description": "Profiles Java backend CPU, memory, GC, threads, database access and latency using reproducible load and measurement. Use when investigating slow or resource-heavy services. Do not use when the task is isolated SQL query tuning or LLM token-cost optimization.",
       "source": "original",
       "license": "MIT",
-      "sha256": "2c7a3d8c1ffaae4b841f6cfacdb5c7972caf507337cc2a147e645be63d707ba3",
+      "sha256": "0e33fcb883c82a1ba01ed779e26809d5d9bfbd316d7509e1ce3fbef49eebc5f8",
       "domain": "backend",
       "path": "skills/backend/backend-performance-profiling"
     },
@@ -388,7 +388,7 @@
       "description": "Implements secure SaaS file and media uploads, object storage access, validation, signed URLs, tenant isolation, and lifecycle controls. Use for CMS assets, documents, exports, or user uploads. Do not use when the task is relational data modelling or CMS workflow design without file handling.",
       "source": "original",
       "license": "MIT",
-      "sha256": "3a2ca2433d070dfbd240a0955f36d79fc769b0b0b201b61651a137ab61baee66",
+      "sha256": "ab979eb080e03d634518adf290ee3dc6daa5c8daa303fc662e568981060facba",
       "domain": "security",
       "path": "skills/security/file-storage-security"
     },
@@ -398,7 +398,7 @@
       "description": "Designs reliable scheduled and background jobs in Spring with locking, retries, idempotency, time zones, job state and observability. Use for scheduled integrations, CMS publishing, billing runs, cleanup, or async processing. Do not use when the task is event-stream architecture or ordinary synchronous request handling.",
       "source": "original",
       "license": "MIT",
-      "sha256": "44b37869f2260faa56f5f0d727ad1ebf775b412bfd52c487cfff5476d7f1320d",
+      "sha256": "5aec714cc59b746a4bc081ea6a9dbd11d82226de3bfb2114dff8ffd21dfb2492",
       "domain": "backend",
       "path": "skills/backend/background-jobs-scheduling"
     },
@@ -408,7 +408,7 @@
       "description": "Designs secure API rate limits and per-tenant SaaS quotas using Redis atomic counters, token buckets, burst handling, and fair usage controls. Use for public APIs, multi-tenant backends, and paid plans. Do not use when the task is authentication flows or tenant data-isolation architecture.",
       "source": "original",
       "license": "MIT",
-      "sha256": "9113c3288f36c409599ffe2890b0043e766ee913b4fd4e158ef121b4c1b8db04",
+      "sha256": "c6295e573a818b764b473f9cda717db2d934bb3e9e4e3670f10e53457e6b4679",
       "domain": "backend",
       "path": "skills/backend/rate-limiting-quotas"
     },
@@ -418,7 +418,7 @@
       "description": "Models SaaS plans, subscriptions, trials, billing state, entitlements, feature limits, and webhook-driven lifecycle changes. Use when implementing subscription-based SaaS access control. Do not use when the task is authentication implementation or rate limits unrelated to plans.",
       "source": "original",
       "license": "MIT",
-      "sha256": "f71bd1d72869d10f599471322b7a91a28854d6ed16cd8fe554be7a56bf0fe7ba",
+      "sha256": "4a0fc035908f777441e4c1f40a0c7e004a0ea268151c1903fd926196ad0ee09a",
       "domain": "backend",
       "path": "skills/backend/subscription-entitlements"
     },
@@ -588,7 +588,7 @@
       "description": "Builds semantic web markup, native controls, document structure and responsive media. Use when implementing or reviewing HTML elements, landmarks or document semantics. Do not use when the primary task is CSS layout or interactive accessibility remediation.",
       "source": "original",
       "license": "MIT",
-      "sha256": "2419063e1152a2d1dfae26d651f6eaef3484f42ad4c06b3c12364320e6f0dd1d",
+      "sha256": "574579493d17923078e1efaea216632be255dab1b716bfe7f000a66d2384c311",
       "domain": "frontend",
       "path": "skills/frontend/html-engineering"
     },
@@ -598,7 +598,7 @@
       "description": "Implements and diagnoses CSS layout, cascade, responsive sizing and browser styling. Use when repairing overflow, alignment, stacking, media queries or responsive layouts. Do not use when the issue is Tailwind configuration or product visual design.",
       "source": "original",
       "license": "MIT",
-      "sha256": "29704fa5cd2917c46012fe1f0821722dae012dbc2f29a398f8c1264cbfc53cf1",
+      "sha256": "2af8ade2b5a5174d8a45e536e10fca66c00d4bce3a394d27e10499527c3dd4a0",
       "domain": "frontend",
       "path": "skills/frontend/css-engineering"
     },
@@ -608,7 +608,7 @@
       "description": "Implements browser JavaScript modules, events, asynchronous control flow and safe data transformations. Use when fixing language-level behavior, promise sequencing or browser event handling. Do not use when the main concern is TypeScript types or React hook lifecycle.",
       "source": "original",
       "license": "MIT",
-      "sha256": "d2589c601949dc88713e59e46f411df6aea600bbe33e9ebe0d1157d8da77559e",
+      "sha256": "bb4e47b296398bcd6f7365fe79e2c518c8a78e60dec6ac5492791d5de3d5c3d7",
       "domain": "frontend",
       "path": "skills/frontend/javascript-engineering"
     },
@@ -618,7 +618,7 @@
       "description": "Models frontend contracts with TypeScript inference, narrowing, generics and strict compiler settings. Use when creating types, correcting compiler diagnostics or validating type boundaries. Do not use when the primary task is runtime network behavior or build configuration.",
       "source": "original",
       "license": "MIT",
-      "sha256": "bb02ad9b4268bd82f6227fea42ad88d33c9e2352bc9d9ae73fcb81236116837c",
+      "sha256": "67ae8373105e75153c05d73b7467b83dd68691d3dc213057f7dd2aac60b619ed",
       "domain": "frontend",
       "path": "skills/frontend/typescript-engineering"
     },
@@ -628,7 +628,7 @@
       "description": "Builds React component composition, props, rendering state and interaction flows. Use when implementing or refactoring React components or their local data flow. Do not use when the task chiefly concerns effect lifecycles, shared stores or rendering infrastructure.",
       "source": "original",
       "license": "MIT",
-      "sha256": "a3f826496cba14d86c956307e558b1b1655bcc7ce2045eed3d8fb638cb87c926",
+      "sha256": "71bfaac83d8aaf666a5d2c4968e37c13483054fb8fe92d17cbb75f08ce4ca68c",
       "domain": "frontend",
       "path": "skills/frontend/react-engineering"
     },
@@ -638,7 +638,7 @@
       "description": "Implements custom hooks and diagnoses dependencies, stale closures, subscriptions and cleanup. Use when React hook behavior, effect synchronization or reusable stateful logic is the main concern. Do not use when building component markup or designing a server-state cache.",
       "source": "original",
       "license": "MIT",
-      "sha256": "70c427e354840c5474c4099505bd753989586ccd5d1d939e14e6fd9a0a784313",
+      "sha256": "ee389cd8f036fb1e3d4515582ec889e2e89baace9d30e130365c5e958f5530c8",
       "domain": "frontend",
       "path": "skills/frontend/react-hooks"
     },
@@ -648,7 +648,7 @@
       "description": "Designs local, shared and URL-owned client state with React Context, reducers, Redux Toolkit or Zustand. Use when choosing state ownership, store boundaries or persistence for interactive UI state. Do not use when the source of truth is a remote query cache or authentication provider.",
       "source": "original",
       "license": "MIT",
-      "sha256": "c82b29d554457233408f77ecc48e56d393375fedf59270e426a631918515910e",
+      "sha256": "434656addf98dc9cbb0d30a4beb604846765e7dc0d41362e68c12081f389c363",
       "domain": "frontend",
       "path": "skills/frontend/frontend-state-management"
     },
@@ -658,7 +658,7 @@
       "description": "Implements Next.js route structure, layouts, navigation, route handlers and error boundaries. Use when adding or repairing Next.js App Router or Pages Router application structure. Do not use when rendering or cache strategy is the central decision.",
       "source": "original",
       "license": "MIT",
-      "sha256": "9b88b38a5a07469e1bb3587edc05cb29d0e7de9060cd23f006849853ccb7c9f4",
+      "sha256": "38ac01a1a0260362e82fdef573c4f6756b2008fbb92720831144d9625161864f",
       "domain": "frontend",
       "path": "skills/frontend/nextjs-engineering"
     },
@@ -668,7 +668,7 @@
       "description": "Chooses client rendering, server rendering, prerendering, streaming, hydration and cache boundaries. Use when deciding how pages render or diagnosing hydration and revalidation behavior. Do not use when the task primarily concerns route topology or HTTP client transport.",
       "source": "original",
       "license": "MIT",
-      "sha256": "f1d1c64c75a694fe729debb92e7afb34440da791957b82589cd27f63179a5fff",
+      "sha256": "e3c0a0fc5946eae421f1f08ccab61a659a815e55f9a6007290135a32558dfa79",
       "domain": "frontend",
       "path": "skills/frontend/frontend-rendering"
     },
@@ -678,7 +678,7 @@
       "description": "Implements Tailwind utilities, theme tokens, responsive variants and class generation. Use when styling with Tailwind or diagnosing its generated CSS, theme or version migration. Do not use when raw CSS layout or overall visual design is the primary concern.",
       "source": "original",
       "license": "MIT",
-      "sha256": "b9d994a69fb1c341dadf4066721223ca503ada484c665de532029afc1dcda899",
+      "sha256": "ac17b86e96c7527ac493f51e9f03b38f68ce957e7be090cb45369c3eea521ff1",
       "domain": "frontend",
       "path": "skills/frontend/tailwindcss-engineering"
     },
@@ -688,7 +688,7 @@
       "description": "Designs frontend feature boundaries, dependency direction, public interfaces and scalable application structure. Use when planning or refactoring modules across multiple UI features. Do not use when fixing one component or designing backend services.",
       "source": "original",
       "license": "MIT",
-      "sha256": "c30754607091e33c02689de195e761de388c16399affddd6d4500afdc498b7c4",
+      "sha256": "890ec791f4b1e150c85e03a49ef8436ea0fe14dc3412b18e4def3e0a70299d1f",
       "domain": "frontend",
       "path": "skills/frontend/frontend-architecture"
     },
@@ -698,7 +698,7 @@
       "description": "Configures frontend bundlers, build scripts, browser targets, environment modes and assets. Use when repairing Vite or framework build output, dependency resolution or production configuration. Do not use when diagnosing measured browser runtime performance or deployment infrastructure.",
       "source": "original",
       "license": "MIT",
-      "sha256": "24f865922c9d98a433cc1b35acd8eba34952a9e0536e7bb1ed47df412c8ce65e",
+      "sha256": "a08a955bfa0c38446468390e43a6a2b3103fdb38f3c3614eb7af0aa1dd142aa4",
       "domain": "frontend",
       "path": "skills/frontend/frontend-build-tooling"
     },
@@ -708,7 +708,7 @@
       "description": "Implements typed browser HTTP clients, response mapping, cancellation, error handling and backend contract consumption. Use when wiring a frontend to REST endpoints or fixing transport-level failures. Do not use when designing backend endpoints or remote-data cache policy.",
       "source": "original",
       "license": "MIT",
-      "sha256": "a0f5ac33181ffbc9b6152b59f7d9836c8dfcdc747b8d604e985693ae28a65702",
+      "sha256": "3b72881a671df711ffbc279527fd79a1b40d3288d1bca54d3044317bb00f5824",
       "domain": "frontend",
       "path": "skills/frontend/frontend-api-integration"
     },
@@ -718,7 +718,7 @@
       "description": "Manages asynchronous server state, query keys, freshness, invalidation and mutation reconciliation using the existing cache library. Use when implementing TanStack Query or equivalent remote-state behavior. Do not use when implementing low-level HTTP transport or local UI store state.",
       "source": "original",
       "license": "MIT",
-      "sha256": "f0a799558e8e773a0d28f107ee5bb5e990a0738c394fe2d35ed71ac3c783a983",
+      "sha256": "6f8db0f2d9768d12eff5ad734e54fcd6ee789dd668578a1fabbccf716044b45a",
       "domain": "frontend",
       "path": "skills/frontend/frontend-data-fetching"
     },
@@ -728,7 +728,7 @@
       "description": "Implements accessible forms, field arrays, validation, submission, server-error mapping and unsaved drafts. Use when designing or fixing frontend form interactions and validation states. Do not use when implementing backend validation rules or generic network transport.",
       "source": "original",
       "license": "MIT",
-      "sha256": "066c14af1f2c47d2b86b1bdf296c950afd59d4f1161f30f7012a89125f77aa62",
+      "sha256": "a49ce653df6d16724961628fc01c3199c50de6ef9cd1e7e8978ac8ddafcd7e7c",
       "domain": "frontend",
       "path": "skills/frontend/frontend-forms"
     },
@@ -738,7 +738,7 @@
       "description": "Integrates browser sign-in, logout, session expiry, permission-aware navigation and authenticated user experience. Use when implementing frontend identity flows or tenant switching against an existing auth service. Do not use when designing identity protocols or backend authorization enforcement.",
       "source": "original",
       "license": "MIT",
-      "sha256": "e417d3abca56fcb8ab83e72c12b57dbf290301341db0e7c57e0291a1c3368881",
+      "sha256": "cfcc4e2c4c055a50855f1472b64207955bc91eb2745c534c3bc447b9622fc474",
       "domain": "frontend",
       "path": "skills/frontend/frontend-authentication"
     },
@@ -748,7 +748,7 @@
       "description": "Reviews browser trust boundaries, DOM injection, client-visible secrets, storage, content security and cross-origin interactions. Use when implementing or remediating frontend browser security controls. Do not use when the primary task is the backend threat model or login UX.",
       "source": "original",
       "license": "MIT",
-      "sha256": "d333039e716bcbdc843c1845535b6d093804ccf3601f1e1a00bf3aca996623ae",
+      "sha256": "0524bd036ada600d0b36e64e4d7432264928b81071778e3a282c4db20072e398",
       "domain": "frontend",
       "path": "skills/frontend/frontend-security"
     },
@@ -758,7 +758,7 @@
       "description": "Implements and audits accessible interaction, semantics, focus, contrast and WCAG criteria. Use when repairing keyboard or assistive technology barriers or reviewing conformance. Do not use when the main task is visual design or basic markup unrelated to accessibility.",
       "source": "original",
       "license": "MIT",
-      "sha256": "156f13a028d6ee220809fafa15d3992eec8665d8693e86bf0f9862d914a58c40",
+      "sha256": "df9e0a504abb3291861bbc428af489280a292a011aa1a100008fa00a740a2308",
       "domain": "frontend",
       "path": "skills/frontend/web-accessibility"
     },
@@ -768,7 +768,7 @@
       "description": "Designs purposeful interfaces from user tasks, content hierarchy, visual composition and interaction requirements. Use when creating or revising product UI or a responsive visual direction. Do not use when the main goal is correcting layout mechanics or building reusable token infrastructure.",
       "source": "original",
       "license": "MIT",
-      "sha256": "5d2687711042c2be2494c6ec4843b9e5e1e3dc06b47cddc7f4e6a04d58e03560",
+      "sha256": "5423ffc9f88a0d5553149de81026437f3e2a394cc83f9aaa0618882a73e9e142",
       "domain": "frontend",
       "path": "skills/frontend/frontend-design"
     },
@@ -778,7 +778,7 @@
       "description": "Creates design tokens, component contracts, variants, documentation and consistency checks for reusable UI. Use when establishing or extending a shared design system across screens. Do not use when designing one product page or fixing a single layout.",
       "source": "original",
       "license": "MIT",
-      "sha256": "e927923ffb27adf964895766c54447c86f12be0023155839804522d66dc35fc1",
+      "sha256": "901ca027061daea9ed7d9bb251b77a473b25e1d8397988709e06ad13767e200d",
       "domain": "frontend",
       "path": "skills/frontend/design-system-engineering"
     },
@@ -788,7 +788,7 @@
       "description": "Measures and optimizes browser loading, interaction latency, rendering and resource budgets. Use when profiling frontend performance or addressing Core Web Vitals and bundle regressions. Do not use when the task is backend execution profiling or configuring a build without measured performance issues.",
       "source": "original",
       "license": "MIT",
-      "sha256": "58799acd6de339b62638846c98b7d56215423bd6b18e09f4cb7044ddab870a68",
+      "sha256": "1ac236f1556a7438a4f71dcb8b2358b35d521b2688c43d2adaa345a05f1ae97e",
       "domain": "frontend",
       "path": "skills/frontend/frontend-performance"
     },
@@ -798,7 +798,7 @@
       "description": "Implements accessible data tables and grids with filtering, sorting, pagination, selection and virtualization. Use when building or optimizing complex data-heavy frontend table interactions. Do not use when designing database queries or general cache behavior.",
       "source": "original",
       "license": "MIT",
-      "sha256": "e4b21a796068e745ba799a7b6a94560edaf0022f5823d2a5a1f0dbe1f91660ca",
+      "sha256": "8c2b1690dba21fbd3f918ab5b1e3a035c48723145551c795039e2301315ff2f3",
       "domain": "frontend",
       "path": "skills/frontend/enterprise-data-tables"
     },
@@ -808,7 +808,7 @@
       "description": "Implements discoverability metadata, crawlable rendering, canonical URLs, indexing controls and valid structured data. Use when improving search engine visibility for public frontend pages. Do not use when the task is private dashboard rendering or general runtime optimization.",
       "source": "original",
       "license": "MIT",
-      "sha256": "326b3cd925611e8fae30724bd8cbdf27c5c6c9268f5d2b7feb57c32fb4e34c47",
+      "sha256": "5327daeb604e644bfc37f73b7895042ed7c7b986ab8e8028e7496a6c6cee79c6",
       "domain": "frontend",
       "path": "skills/frontend/frontend-seo"
     },
@@ -818,7 +818,7 @@
       "description": "Implements locale-aware messages, formatting, pluralization, direction and timezone behavior. Use when introducing translations or fixing multilingual and regional frontend presentation. Do not use when the primary task is backend monetary calculation or isolated CSS layout.",
       "source": "original",
       "license": "MIT",
-      "sha256": "9eab52ab5c87c0fab12bd356692d751e68111626241fb84a4b16c3e156033cc4",
+      "sha256": "5a61596bcea5674655c88c2507cbb5279ee492ce44be7d3a64dfa8418fc8cef6",
       "domain": "frontend",
       "path": "skills/frontend/frontend-internationalization"
     },
@@ -828,7 +828,7 @@
       "description": "Implements file selection, uploads, progress, cancellation, previews and download UX. Use when building browser file workflows or diagnosing their lifecycle and feedback. Do not use when designing backend object storage or server-side file scanning.",
       "source": "original",
       "license": "MIT",
-      "sha256": "3f3e46811791f069a7dff88a3ea2a7949bcd58e379ad199fe01b39f796069105",
+      "sha256": "04e37de25bc58653ff38f552e15f89a6e013c93e7f80f9e24480fc331097dfcd",
       "domain": "frontend",
       "path": "skills/frontend/frontend-file-handling"
     },
@@ -838,7 +838,7 @@
       "description": "Implements browser WebSocket, server-sent events and streaming interactions with lifecycle, reconnect and reconciliation. Use when wiring live frontend updates or handling disconnection, duplicates or stale events. Do not use when designing backend event infrastructure or agent orchestration.",
       "source": "original",
       "license": "MIT",
-      "sha256": "fbf8676152565319afe7e0bc7f44fafe8e2d841f6b2e48477ead277b2eee82da",
+      "sha256": "7ec482a1227c1e79e37f20c068ceb2da7c2effc9115585c6b437fac661a81671",
       "domain": "frontend",
       "path": "skills/frontend/frontend-realtime"
     },
@@ -848,7 +848,7 @@
       "description": "Plans risk-based QA scope, test levels, coverage, responsibilities and release evidence. Use when defining a project or feature test strategy and acceptance gates. Do not use when the main task is designing individual test cases or configuring CI jobs.",
       "source": "original",
       "license": "MIT",
-      "sha256": "e81dc1c3829f9e25a66da404ca4d49c630c645f2cdf8b0fa37012b94c2e8376d",
+      "sha256": "d5595ae92cb60aef85026209c34705534d3d3891f8e225ddc6b7cf4ce3f50901",
       "domain": "qa",
       "path": "skills/qa/qa-test-strategy"
     },
@@ -858,7 +858,7 @@
       "description": "Derives traceable test cases using equivalence partitions, boundary analysis, decision tables and state transitions. Use when translating requirements into test inputs, expected results and coverage. Do not use when planning whole-release strategy or exploring undocumented behavior.",
       "source": "original",
       "license": "MIT",
-      "sha256": "54a485f8f8196019bae15b1fc5db78489e73acf02c2b9621355a20a438e4f4ef",
+      "sha256": "566f6b81141e2bc127b6a5d5cc59def6bd7d3739ed32bcbdc544f48a45db6db0",
       "domain": "qa",
       "path": "skills/qa/test-case-design"
     },
@@ -868,7 +868,7 @@
       "description": "Runs time-boxed investigation charters to discover behavior, defects and unknown risks. Use when testing evolving features, ambiguous requirements or areas with weak scripted coverage. Do not use when deriving a predefined set of deterministic cases or triaging a known defect.",
       "source": "original",
       "license": "MIT",
-      "sha256": "eee7b1e47df70b71043ecc391f45f3fdc83c3824ef049330bcc3a56dbd776804",
+      "sha256": "d9365355f8b21d0ee95a7881f15848fdf65c6f69cdd1f270f0334e32bbf7e583",
       "domain": "qa",
       "path": "skills/qa/exploratory-testing"
     },
@@ -878,7 +878,7 @@
       "description": "Reproduces, reports and prioritizes software defects with evidence, impact and verification criteria. Use when investigating reported failures for QA disposition or writing actionable bug reports. Do not use when the primary goal is implementing a root-cause fix or planning a regression suite.",
       "source": "original",
       "license": "MIT",
-      "sha256": "fe68ce8b7383b0c75b61ca964f292fcf4921f72f4e76039e8d8a70bdfaa7373e",
+      "sha256": "d02af403f0da02b3d12f965529684a29b816b4a641cc6acbd9a6dee7c59f1f13",
       "domain": "qa",
       "path": "skills/qa/defect-triage"
     },
@@ -888,7 +888,7 @@
       "description": "Selects and maintains smoke, sanity and regression suites based on change impact and prior failures. Use when deciding what to retest after a change or release. Do not use when choosing repository-wide CI workflow mechanics or diagnosing a flaky individual test.",
       "source": "original",
       "license": "MIT",
-      "sha256": "5f6520c3c4a03ed80248a6fe51770b89ba6e72dad8549b77bae5863330662c23",
+      "sha256": "2a51c6e91a4fcc38db12a9908843fcb907e4ea9aee972f1b6fe55e4913b8ff20",
       "domain": "qa",
       "path": "skills/qa/regression-testing"
     },
@@ -898,7 +898,7 @@
       "description": "Designs synthetic, isolated and reproducible test datasets, factories, seeding and cleanup. Use when tests require realistic inputs, role fixtures or data lifecycle control. Do not use when validating database constraints or provisioning the whole test environment.",
       "source": "original",
       "license": "MIT",
-      "sha256": "185273c15139f8348d446d5be85846b5806d17c09161b79b784f589ec6920de0",
+      "sha256": "66ac00978ade93c9e0137788dc1274b72a3664ef9093d2501fe2e3ddbfd7a11e",
       "domain": "qa",
       "path": "skills/qa/test-data-management"
     },
@@ -908,7 +908,7 @@
       "description": "Plans and maintains reproducible QA environments, versioned dependencies, configuration, health checks and teardown. Use when provisioning or diagnosing a dedicated test environment. Do not use when the main task is fixture generation or setting up Java integration test slices.",
       "source": "original",
       "license": "MIT",
-      "sha256": "9aa2f4d5571a88877572d6db3d845b8c1a049dc537c50f83dc4f3e7f03a298bf",
+      "sha256": "46c4cdb5b8a04ba751926e4a3f76982e5e432e5f7dc88b8580dffd0649e28192",
       "domain": "qa",
       "path": "skills/qa/test-environment-management"
     },
@@ -918,7 +918,7 @@
       "description": "Defines business acceptance scenarios and supports UAT with observable outcomes and traceability. Use when converting user stories into acceptance tests or validating business sign-off. Do not use when the main task is low-level edge-case generation or browser runner configuration.",
       "source": "original",
       "license": "MIT",
-      "sha256": "7684c0e0178b739cbf370b6a1e84bbacbd1e17cbfa1bf6f2725e4b0c8328942d",
+      "sha256": "7156bbcd2feab37e81bae2fcd60bbcfebebf94d6c152c22ae5d7ce76caf569a7",
       "domain": "qa",
       "path": "skills/qa/acceptance-testing"
     },
@@ -928,7 +928,7 @@
       "description": "Designs maintainable automation layers, runner boundaries, fixtures, shared helpers and test execution conventions. Use when creating or refactoring a cross-feature automated test framework. Do not use when writing a single framework-specific test or defining CI gate policy.",
       "source": "original",
       "license": "MIT",
-      "sha256": "c62e2d80b91f10ba204a1b545437a6e9b5bf5512bcf5a6241e8e2f2d2606600c",
+      "sha256": "14cd92e0b314d652e3ed468ba959cba92884ec8b43cba15795b450a0a44f5e44",
       "domain": "qa",
       "path": "skills/qa/test-automation-architecture"
     },
@@ -938,7 +938,7 @@
       "description": "Implements resilient Playwright browser tests, fixtures, locators, assertions and diagnostics. Use when writing or debugging Playwright-specific test code and configuration. Do not use when choosing business workflow coverage or a different browser framework.",
       "source": "original",
       "license": "MIT",
-      "sha256": "dc631807da7de0f2917f41e9b68e0609fc903f2dc4dbcdc02d50de531983a1ea",
+      "sha256": "5163d74fcc2bc072e1b637dc5a0bd8c5e1c844462931bda6bd21394c525719d1",
       "domain": "qa",
       "path": "skills/qa/playwright-testing"
     },
@@ -948,7 +948,7 @@
       "description": "Implements Cypress end-to-end and component tests with isolated state, retryable assertions and network controls. Use when writing or debugging tests in an existing Cypress project. Do not use when using Playwright or defining cross-layer workflow coverage.",
       "source": "original",
       "license": "MIT",
-      "sha256": "bc57e76395273927404d83fa5f7c479114475b4adcb4064c93f89b7ca501c35a",
+      "sha256": "bf0d3612847aa39ab2494752bc8b31dad7f7d953322984b02dca4998a80e5994",
       "domain": "qa",
       "path": "skills/qa/cypress-testing"
     },
@@ -958,7 +958,7 @@
       "description": "Tests JavaScript and React component behavior with the existing unit or component runner, including Vitest and Testing Library. Use when verifying a UI component or hook in isolation. Do not use when the main task is implementing the component or testing a complete browser journey.",
       "source": "original",
       "license": "MIT",
-      "sha256": "8b447a154e48bc085c71cc23f7d2dbc7dd0fcde48eea9981c0a723ccacc8e434",
+      "sha256": "e524a13ea95323fbaae0efea36921b8f8ad032e2ce9f78f0d40148e217b0c820",
       "domain": "qa",
       "path": "skills/qa/frontend-component-testing"
     },
@@ -968,7 +968,7 @@
       "description": "Designs and verifies complete business journeys across UI, APIs, persistence and asynchronous effects. Use when proving a critical workflow integrates correctly across application layers. Do not use when writing isolated runner-specific tests or validating individual API contracts.",
       "source": "original",
       "license": "MIT",
-      "sha256": "df0341c1db8da5396eb4618fef32792bd45d4c0cc735ec6812a1b7d5fa50ee6f",
+      "sha256": "e3cd6e46ff7324c991a328f62259098f128913faa07896f7f279c990e979f7a5",
       "domain": "qa",
       "path": "skills/qa/end-to-end-testing"
     },
@@ -978,7 +978,7 @@
       "description": "Creates controlled screenshot baselines, visual comparisons and review procedures for unintended UI changes. Use when detecting visual regressions in representative rendered states. Do not use when creating a new visual design or asserting general business behavior.",
       "source": "original",
       "license": "MIT",
-      "sha256": "5740b228ce854de21b48ae971baa50d02ad73ea0276094e379cc637e7d246e16",
+      "sha256": "b4cb79cc92a60420d6849cbb623059b58da0b40905a9cb1951484ad42eb5a839",
       "domain": "qa",
       "path": "skills/qa/visual-regression-testing"
     },
@@ -988,7 +988,7 @@
       "description": "Plans and executes browser, viewport and device compatibility checks for real user journeys. Use when verifying behavior across supported browser engines or web device configurations. Do not use when comparing screenshot baselines or fixing one known CSS bug.",
       "source": "original",
       "license": "MIT",
-      "sha256": "cf83da5b04ac7111969ba7dde1bee3498f233b98619e925a3dd4b60150fd77e4",
+      "sha256": "92589b57e62565e7a7d32486e319e9069a09f67fcf34a24aea89ec501f2042b7",
       "domain": "qa",
       "path": "skills/qa/cross-browser-testing"
     },
@@ -998,7 +998,7 @@
       "description": "Diagnoses intermittent test failures, nondeterminism, state leakage and unreliable retry behavior. Use when investigating flaky tests or stabilizing an existing suite. Do not use when selecting regression scope or repairing a confirmed product defect.",
       "source": "original",
       "license": "MIT",
-      "sha256": "8a228f913dd14ce19b71e705d59682ae68ee4d2c0fb91cae87d22adcd799f88d",
+      "sha256": "9a53fcf3dd03b841e8ddeb5b18bc15db0cd1061cdb471aa93b88a40d5316c1fd",
       "domain": "qa",
       "path": "skills/qa/test-suite-reliability"
     },
@@ -1008,7 +1008,7 @@
       "description": "Verifies REST or HTTP endpoint functionality, schema, validation, errors and observable effects using existing API testing tools. Use when testing API behavior with Postman, REST Assured or an equivalent runner. Do not use when designing endpoint contracts or conducting a security assessment.",
       "source": "original",
       "license": "MIT",
-      "sha256": "961b6698db6e25ae3644e68d855df88a34c649b295d23ae1f201efa06d4ffe2b",
+      "sha256": "287072fe277e6a9f0f278da737088782d1ba39f008fe9eb96c92aaa0b39a059e",
       "domain": "qa",
       "path": "skills/qa/api-functional-testing"
     },
@@ -1018,7 +1018,7 @@
       "description": "Verifies consumer-provider compatibility using executable interaction contracts and version-aware provider verification. Use when testing service compatibility or gating independent deployments with Pact or equivalent tools. Do not use when testing endpoint functionality broadly or defining a new API specification alone.",
       "source": "original",
       "license": "MIT",
-      "sha256": "6c2bde36466f2a40bac09c9c37cbe230c2adb3b7744e9a4ca23948382adba9c3",
+      "sha256": "45e72d5be6860f18891959311b284c245bff62a72ecd187e9eba48666a84e751",
       "domain": "qa",
       "path": "skills/qa/contract-testing"
     },
@@ -1028,7 +1028,7 @@
       "description": "Creates controlled HTTP or service substitutes to test external dependencies, error responses, delays and unavailable integrations. Use when isolating an unavailable, expensive or side-effecting dependency in QA. Do not use when verifying real provider compatibility or production network resilience.",
       "source": "original",
       "license": "MIT",
-      "sha256": "975e075466306c09ab2cac0504d4665503c156d1953cd68b57f0df3542a947de",
+      "sha256": "8e4b7c3694bd550d6d369832342873920490e3e5ca39632ea608c24e31026e35",
       "domain": "qa",
       "path": "skills/qa/service-virtualization"
     },
@@ -1038,7 +1038,7 @@
       "description": "Verifies persisted invariants, constraints, transaction outcomes, migration data integrity and reconciliation using realistic databases. Use when validating durable data correctness and negative persistence scenarios. Do not use when designing database schemas or configuring Java test harness infrastructure.",
       "source": "original",
       "license": "MIT",
-      "sha256": "0c8ef641919c3f3534de648b345763ca1401393767de200f802951fb93689105",
+      "sha256": "b1c27309ad3b48c8b9cecf44922ac6c8756293b9cc5f9c8f4df58b88eb754599",
       "domain": "qa",
       "path": "skills/qa/database-integrity-testing"
     },
@@ -1048,7 +1048,7 @@
       "description": "Verifies cross-tenant and role boundaries across application data, caches, files, background work and UI. Use when testing multi-tenant isolation as an end-to-end QA requirement. Do not use when designing multi-tenant architecture or performing a broad API threat review.",
       "source": "original",
       "license": "MIT",
-      "sha256": "87e1fa13a9a9a5bebc7c1f3a3c8ac9e15daf4580241c2a2a3d708442a4a829be",
+      "sha256": "cf67424e3f03499763c62ec2bfb4e5364b3f5df415cfc52fde70f4f3e5a5bf6e",
       "domain": "qa",
       "path": "skills/qa/saas-tenant-isolation-testing"
     },
@@ -1058,7 +1058,7 @@
       "description": "Designs and runs bounded load, stress, spike and soak tests using k6, JMeter or equivalent tools. Use when verifying system throughput, latency and reliability under an agreed workload. Do not use when profiling a single application's internals or injecting infrastructure faults.",
       "source": "original",
       "license": "MIT",
-      "sha256": "f282c80fe88bf6c882c1bfb3a998553a91ffa848d419dd5a1235578660fd511d",
+      "sha256": "d9dfb812287c3decbd2644c23cfad043137bbe0014c7ace5da98055a3b53c841",
       "domain": "qa",
       "path": "skills/qa/performance-load-testing"
     },
@@ -1068,7 +1068,7 @@
       "description": "Turns confirmed security fixes and explicit policies into scoped, repeatable negative and positive regression tests. Use when proving a known security weakness stays fixed in authorized test environments. Do not use when conducting open-ended penetration testing or designing security controls.",
       "source": "original",
       "license": "MIT",
-      "sha256": "d492cb0dd9240e70355c24a6ea9749486fa9cfd037778b410e6ef53f81d444c5",
+      "sha256": "33b8f569e17e4870cf3b54ca71df744ca222fdea941d778cc1c7de7c9fb0e2e8",
       "domain": "qa",
       "path": "skills/qa/security-regression-testing"
     },
@@ -1078,7 +1078,7 @@
       "description": "Designs and executes accessibility regression checks using automated scanning and manual assistive-technology scenarios. Use when validating accessibility of rendered product journeys with test evidence. Do not use when implementing accessibility fixes or choosing visual design.",
       "source": "original",
       "license": "MIT",
-      "sha256": "dae67839d5de8e71b2c550b69b88217718821896541f36c12d507ee8b9810e01",
+      "sha256": "852e528074d0f276fb2bb9cde57aa017c87ef017a5d82cd114fea01c73696815",
       "domain": "qa",
       "path": "skills/qa/accessibility-testing"
     },
@@ -1088,7 +1088,7 @@
       "description": "Designs generated-input tests for invariants, state models and edge cases with reproducible counterexamples. Use when example tests miss broad input combinations or domain invariants need verification. Do not use when the primary task is systematic hand-designed cases or mutation score improvement.",
       "source": "original",
       "license": "MIT",
-      "sha256": "ef7b33164c177fe3a2dc7af94e31f78300f6065dd4f08921a42a3276ae7bc8a1",
+      "sha256": "2d745d629c24bbb2f33b58eb53d7c1f05fdf4cafbddc18c61399b07bdcbfe8f4",
       "domain": "qa",
       "path": "skills/qa/property-based-testing"
     },
@@ -1098,7 +1098,7 @@
       "description": "Measures assertion effectiveness by running tests against controlled code mutations using PIT, Stryker or equivalent tooling. Use when investigating surviving mutants or strengthening weak tests. Do not use when generating input invariants or interpreting line coverage alone.",
       "source": "original",
       "license": "MIT",
-      "sha256": "4dd8ed249db0a443230fff52d1779e18c3cb676c0913a43ed893467428dc6c26",
+      "sha256": "31d5a14751ed1601ef78222dbf29a31760d9d82d25678da69fa2c0df0675d365",
       "domain": "qa",
       "path": "skills/qa/mutation-testing"
     },
@@ -1108,7 +1108,7 @@
       "description": "Designs risk-based test stages, pass and fail thresholds, reports and test evidence for continuous integration. Use when specifying required automated QA checks for pull requests, nightly runs or releases. Do not use when building general CI infrastructure or selecting individual regression test cases.",
       "source": "original",
       "license": "MIT",
-      "sha256": "4610f7e8b0ed3e726ec8b25d4850b450ab364a7df76c74f681a9b08bf3e5f214",
+      "sha256": "417f274c6827ba84fd88f37ba58707b3d2214b05ed747ee0989e4bfeb8499192",
       "domain": "qa",
       "path": "skills/qa/ci-test-quality-gates"
     },
@@ -1118,7 +1118,7 @@
       "description": "Uses generative AI to draft, review and improve software test cases, scripts, data and defect analysis with independent verification. Use when applying AI to the QA lifecycle of an existing application. Do not use when evaluating an agent's tool trajectory or measuring RAG retrieval and grounding.",
       "source": "original",
       "license": "MIT",
-      "sha256": "d66e5c53f8ee636f64d7f09bea0b85ef3394b0339d48d95cb252e3cc5430b9ed",
+      "sha256": "aa5d9d925611e7f4099f0d47dc17fc65bb960edd6dcd71b22423e3ca5474db17",
       "domain": "qa",
       "path": "skills/qa/ai-assisted-testing"
     },
@@ -2728,7 +2728,7 @@
       "description": "Implements Node.js server runtimes, package setup, streams, asynchronous I/O and shutdown. Use when creating or debugging Node.js backend services or command-line runtime behavior. Do not use when the main task is Express middleware or browser JavaScript.",
       "source": "original",
       "license": "MIT",
-      "sha256": "a29be1e2abb47124089973ab0072b85c094e5ee6527ee3781bb1253f66ec295a",
+      "sha256": "fef3a3475fc932b387b334a9d5966fd7cfc72e8c1f3091e0d6009af8dc08df28",
       "domain": "backend",
       "path": "skills/backend/nodejs-engineering"
     },
@@ -2738,7 +2738,7 @@
       "description": "Implements Express.js API routing, middleware, request validation, error handling and secure proxy behavior. Use when adding or debugging Express HTTP handlers. Do not use when the task is generic Node process management or FastAPI endpoints.",
       "source": "original",
       "license": "MIT",
-      "sha256": "77fbd75f72c6b72589eb4db3f97a800f72e2803de9cfa7ec03933612444db23d",
+      "sha256": "3d4c3d6cdd82c6e8185672dd2d93f43a5998071e4a07180ca3e84affab879999",
       "domain": "backend",
       "path": "skills/backend/expressjs-engineering"
     },
@@ -2748,7 +2748,7 @@
       "description": "Implements Python packages, typed application code, virtual environments, asynchronous tasks and maintainable testing. Use when building Python backend modules or scripts. Do not use when the task is FastAPI route wiring or LangChain orchestration.",
       "source": "original",
       "license": "MIT",
-      "sha256": "a55d48522af21d4bd7e587c88256c810c040be6db04a10fb4470dca519ba8de7",
+      "sha256": "e4334881615c5d8d3e32efde6bf42a8d2b495d4d9219ffc60a947fef562b03de",
       "domain": "backend",
       "path": "skills/backend/python-engineering"
     },
@@ -2758,7 +2758,7 @@
       "description": "Implements FastAPI routes, Pydantic boundaries, dependency injection, ASGI lifespan and asynchronous persistence. Use when adding or reviewing FastAPI endpoints. Do not use when the main task is Python language code or identity provider administration.",
       "source": "original",
       "license": "MIT",
-      "sha256": "d2747ceeaf8c9f425a9a42cdb9c51cca705a5fefc908a1c49230fee7d9b04904",
+      "sha256": "c480ab3bd44680b4cdc205ac07746359fb803c83fc6ea3eae7a238a94355178a",
       "domain": "backend",
       "path": "skills/backend/fastapi-engineering"
     },
@@ -2768,7 +2768,7 @@
       "description": "Implements RabbitMQ AMQP topology, queue delivery, publisher confirms, bounded consumers and retry policies. Use when configuring RabbitMQ or Spring AMQP. Do not use when designing broker-neutral event contracts or Kafka partition processing.",
       "source": "original",
       "license": "MIT",
-      "sha256": "e19278e7c28fac71b3c837dc8f4638c77efa6ff85be8ad6e52d8556c16d7b884",
+      "sha256": "4f4dc919f090747ffae38cfb5bfa15ef88f3223e502894228679b2cebbc46f80",
       "domain": "backend",
       "path": "skills/backend/rabbitmq-engineering"
     },
@@ -2778,7 +2778,7 @@
       "description": "Implements Apache Kafka topic, producer and consumer reliability, offsets, partitions and rebalancing. Use when configuring Kafka clients or Spring Kafka message transport. Do not use when processing event-time windows or RabbitMQ queues.",
       "source": "original",
       "license": "MIT",
-      "sha256": "93c2ffa32afbf0bd0f7f420e8d1660cac13e692c3832ccb69456f4c0c37febe6",
+      "sha256": "1079137cf76ccee17bc9a0af3790ee85ab1a9fac645efd1641a84b664ecf648d",
       "domain": "backend",
       "path": "skills/backend/kafka-engineering"
     },
@@ -2788,7 +2788,7 @@
       "description": "Implements LangChain model adapters, prompt composition, tool schemas, structured outputs and retrieval pipelines. Use when implementing LangChain library integrations. Do not use when the primary task is LangGraph state persistence or provider-neutral RAG design.",
       "source": "original",
       "license": "MIT",
-      "sha256": "5aa9876aa748c1e6e9b5fccc306c86abebad7509aa5cdef199f44b1a9d3a9dd5",
+      "sha256": "2d30cb938d502e72b76219d9313f717e5350e28f6b8689341db805870cad39d1",
       "domain": "ai-engineering",
       "path": "skills/ai-engineering/langchain-engineering"
     },
@@ -2798,7 +2798,7 @@
       "description": "Implements LangGraph typed state graphs, routing, persistence, interrupts and durable execution. Use when building LangGraph workflows and checkpoint recovery. Do not use when the task is LangChain model adapter integration or generic agent security review.",
       "source": "original",
       "license": "MIT",
-      "sha256": "625b1b8f2ddf0eed60bd5e29b8789c087deceb0606f3cf1e8b8e515f0bfe61eb",
+      "sha256": "8c5009052d88529f3f588465aab223d9c2c1aab22a5a5b961cc9f41eb2a3190a",
       "domain": "ai-engineering",
       "path": "skills/ai-engineering/langgraph-engineering"
     },
@@ -2808,7 +2808,7 @@
       "description": "Configures Keycloak realms, OIDC clients, roles, groups, service accounts and secure identity federation. Use when integrating Keycloak with SaaS applications. Do not use when designing provider-neutral OAuth or application authorization policy alone.",
       "source": "original",
       "license": "MIT",
-      "sha256": "dc8f48270e02e6f77cbf2eec0cdf6cd4767f73bdd26815db84d8f63994366e42",
+      "sha256": "6312de140e734174fa0fea7e816a235740b808b66be68fe45244d1dbdab7ad1a",
       "domain": "security",
       "path": "skills/security/keycloak-engineering"
     },
@@ -2818,7 +2818,7 @@
       "description": "Implements Redis Streams consumer groups, pending entry recovery, acknowledgement and retention. Use when implementing Redis XADD, XREADGROUP or XAUTOCLAIM workflows. Do not use when configuring Redis caches or Kafka event-time streams.",
       "source": "original",
       "license": "MIT",
-      "sha256": "e66983c81e5e617b906a3d62a4ac580c4c3329f2cf9e369ae0848ccd8dac2336",
+      "sha256": "a119977404d0eb055e753101700fe74e1da4003e16bf7e9206696d42f57a35dc",
       "domain": "database",
       "path": "skills/database/redis-streams-engineering"
     },
@@ -2828,7 +2828,7 @@
       "description": "Implements S3-compatible object storage clients, private buckets, multipart transfers, lifecycle and tenant-scoped object operations. Use when integrating S3 or MinIO object storage. Do not use when the primary task is upload threat modeling or relational persistence.",
       "source": "original",
       "license": "MIT",
-      "sha256": "740abd9cbee3b4c78a9ec085f0e2e9bb458756d26ca68ddeb9d99ad45b9b5f4b",
+      "sha256": "479c8cbb52e087ee2fe0f2fe453fdeda24dcdb8e58eb0d18d36be104bbb73085",
       "domain": "backend",
       "path": "skills/backend/object-storage-engineering"
     },
@@ -2838,7 +2838,7 @@
       "description": "Applies Git version control workflows, branches, staging, commits, conflict resolution and safe rollback. Use when managing Git changes or recovering a mistaken commit. Do not use when the primary task is parallel worktree isolation or GitHub CI configuration.",
       "source": "original",
       "license": "MIT",
-      "sha256": "bfce0db20578764b83e664cda68f3dfb97bcdb398d2247837840871088f2a575",
+      "sha256": "52f4223044d6629548e6d080c51730bb42b5f942c39428438c2a7783a38e3629",
       "domain": "vibe-coding",
       "path": "skills/vibe-coding/git-version-control"
     }

@@ -6,7 +6,7 @@ description: Designs asynchronous backend workflows with event contracts, outbox
 # Event Driven Backend
 
 ## Activation
-Define delivery and ordering guarantees explicitly; do not assume exactly-once processing.
+Define delivery and ordering guarantees explicitly; do not assume exactly-once processing. Hand off broker-specific configuration to rabbitmq-engineering, kafka-engineering or redis-streams-engineering only when the selected broker requires it.
 
 Positive example: “Design an outbox-based event flow with idempotent consumers, retries, ordering, and dead letters.”
 
@@ -26,7 +26,7 @@ Positive example: “Design an outbox-based event flow with idempotent consumers
 9. Test duplicate, delayed, reordered, malformed, and poison events as well as broker outage.
 
 ## Success criteria (measurable)
-Pass this skill only when every applicable item below is evidenced by a code change, test result, measured value, or an explicit documented decision.
+Require evidence for each applicable criterion: code change, test result, measurement, or documented decision.
 - [ ] Event schema is versioned and documented.
 - [ ] Outbox covers required dual-write cases.
 - [ ] Consumer idempotency is durable.
@@ -38,10 +38,9 @@ Pass this skill only when every applicable item below is evidenced by a code cha
 Do not publish before the database transaction commits unless the design handles inconsistency. Do not silently discard poison messages. Do not use a queue as an authorization boundary.
 
 ## Context budget
-- Load this skill only after its activation conditions match; do not preload sibling skills.
-- Inspect only the files, tests, configuration, and version-specific references needed for this task.
-- Keep this skill body under 1,200 estimated tokens (roughly 600 words); move deep examples to separate resources and open them only when needed.
-- Keep retrieved logs and documentation excerpts bounded; summarize evidence instead of pasting entire files.
+- Load on activation match; do not preload siblings.
+- Read relevant files, tests, configuration and version-specific references; bound logs/excerpts and summarize evidence.
+- Keep body under 1,200 estimated tokens (~600 words); defer deep examples to resources opened only when needed.
 
 ## References
 - https://microservices.io/patterns/data/transactional-outbox.html

@@ -26,7 +26,7 @@ Positive example: “Design a multi-tenant CMS page builder with content types, 
 9. Define APIs for schema evolution, versioned content, localization, scheduled publishing, and delivery caching. Document cache invalidation after publish/unpublish.
 
 ## Success criteria (measurable)
-Pass this skill only when every applicable item below is evidenced by a code change, test result, measured value, or an explicit documented decision.
+Require evidence for each applicable criterion: code change, test result, measurement, or documented decision.
 - [ ] Content type/schema changes are versioned.
 - [ ] Drafts are not accidentally public.
 - [ ] Publish transitions are authorized and audited.
@@ -38,10 +38,9 @@ Pass this skill only when every applicable item below is evidenced by a code cha
 Do not execute arbitrary user-provided code or templates. Do not treat hidden UI controls as authorization. Avoid a generic EAV model without query/index strategy. Keep CMS schema migrations and content revision migrations distinct.
 
 ## Context budget
-- Load this skill only after its activation conditions match; do not preload sibling skills.
-- Inspect only the files, tests, configuration, and version-specific references needed for this task.
-- Keep this skill body under 1,200 estimated tokens (roughly 600 words); move deep examples to separate resources and open them only when needed.
-- Keep retrieved logs and documentation excerpts bounded; summarize evidence instead of pasting entire files.
+- Load on activation match; do not preload siblings.
+- Read relevant files, tests, configuration and version-specific references; bound logs/excerpts and summarize evidence.
+- Keep body under 1,200 estimated tokens (~600 words); defer deep examples to resources opened only when needed.
 
 ## References
 - https://www.rfc-editor.org/rfc/rfc9110

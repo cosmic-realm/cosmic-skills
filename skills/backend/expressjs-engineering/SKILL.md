@@ -31,7 +31,7 @@ Positive example: "Correct Express proxy trust and rate limits".
 Never trust arbitrary forwarded headers or use unrestricted credentialed CORS; do not return stack traces or tokens. Confirm scope, environment and authorization before testing or changing state. Report blocked or unexecuted checks explicitly.
 
 ## Context budget
-Load this skill only when the technology trigger matches. Read only relevant project files and version-specific documentation. Prefer a handoff to a sibling skill over duplicating generic architecture or security guidance.
+Load on technology match; read relevant files and version-specific docs. Hand off generic architecture/security to relevant siblings rather than duplicate guidance.
 
 ## References
 - https://expressjs.com/en/advanced/best-practice-security.html

@@ -26,7 +26,7 @@ Positive example: “Prepare Kubernetes Deployment, Service, probes, resource re
 9. Verify rollout, autoscaling, events, logs, metrics, disruption behaviour, and rollback in a staging environment.
 
 ## Success criteria (measurable)
-Pass this skill only when every applicable item below is evidenced by a code change, test result, measured value, or an explicit documented decision.
+Require evidence for each applicable criterion: code change, test result, measurement, or documented decision.
 - [ ] Probes reflect startup/readiness/liveness correctly.
 - [ ] Pods run least-privileged.
 - [ ] Resource requests/limits are measured and set.
@@ -38,10 +38,9 @@ Pass this skill only when every applicable item below is evidenced by a code cha
 Do not put credentials in ConfigMaps or plain committed manifests. Do not use `latest` image tags for controlled releases. Do not expose privileged containers or host namespaces without explicit security justification.
 
 ## Context budget
-- Load this skill only after its activation conditions match; do not preload sibling skills.
-- Inspect only the files, tests, configuration, and version-specific references needed for this task.
-- Keep this skill body under 1,200 estimated tokens (roughly 600 words); move deep examples to separate resources and open them only when needed.
-- Keep retrieved logs and documentation excerpts bounded; summarize evidence instead of pasting entire files.
+- Load on activation match; do not preload siblings.
+- Read relevant files, tests, configuration and version-specific references; bound logs/excerpts and summarize evidence.
+- Keep body under 1,200 estimated tokens (~600 words); defer deep examples to resources opened only when needed.
 
 ## References
 - https://kubernetes.io/docs/concepts/workloads/controllers/deployment/

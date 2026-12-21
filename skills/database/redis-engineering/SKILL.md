@@ -6,7 +6,7 @@ description: Uses Redis data structures, TTLs, eviction, atomic operations, secu
 # Redis Engineering
 
 ## Activation
-Confirm whether Redis is a cache, source of truth, queue, or coordination service before selecting patterns.
+Confirm whether Redis is a cache, source of truth, queue, or coordination service. Hand off consumer-group delivery to redis-streams-engineering and cluster failover to redis-cluster-operations.
 
 Positive example: “Choose Redis data structures, TTLs, eviction, and atomic operations for a cache and rate-limit counter.”
 
@@ -26,7 +26,7 @@ Positive example: “Choose Redis data structures, TTLs, eviction, and atomic op
 9. Test outage behaviour: fallback, bounded retries, circuit breaker, and safe degradation.
 
 ## Success criteria (measurable)
-Pass this skill only when every applicable item below is evidenced by a code change, test result, measured value, or an explicit documented decision.
+Require evidence for each applicable criterion: code change, test result, measurement, or documented decision.
 - [ ] Redis role and durability assumptions documented.
 - [ ] TTL and invalidation are explicit.
 - [ ] Cache keys include appropriate tenant/user/locale/version dimensions.
@@ -38,10 +38,9 @@ Pass this skill only when every applicable item below is evidenced by a code cha
 Do not cache authorization decisions longer than their revocation model allows. Do not use distributed locks without expiry/fencing considerations. Do not retry Redis indefinitely during an outage.
 
 ## Context budget
-- Load this skill only after its activation conditions match; do not preload sibling skills.
-- Inspect only the files, tests, configuration, and version-specific references needed for this task.
-- Keep this skill body under 1,200 estimated tokens (roughly 600 words); move deep examples to separate resources and open them only when needed.
-- Keep retrieved logs and documentation excerpts bounded; summarize evidence instead of pasting entire files.
+- Load on activation match; do not preload siblings.
+- Read relevant files, tests, configuration and version-specific references; bound logs/excerpts and summarize evidence.
+- Keep body under 1,200 estimated tokens (~600 words); defer deep examples to resources opened only when needed.
 
 ## References
 - https://redis.io/docs/latest/develop/data-types/

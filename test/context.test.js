@@ -15,7 +15,7 @@ function ok(r){assert.equal(r.status,0,r.stderr);return r.stdout;}
 test('context registry is reproducible and exactly covers canonical checksums',()=>{
  assert.deepEqual(buildRegistry(),registry);assert.equal(validateRegistry(registry).skills.length,284);
  assert.equal(sum(registry.skills,'metadata').estimatedTokens,13887);
- assert.equal(sum(registry.skills,'document').estimatedTokens,126170);
+ assert.equal(sum(registry.skills,'document').estimatedTokens,123324);
  assert.equal(registry.skills.every(r=>r.sections.Guardrails&&r.sections['Context budget']),true);
 });
 test('text measurement distinguishes UTF-8 bytes, code points, and estimate',()=>{

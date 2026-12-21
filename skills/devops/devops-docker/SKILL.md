@@ -28,22 +28,21 @@ Positive example: “Create a secure multi-stage Dockerfile for a Spring Boot ap
 - For Node.js and Python services, use lockfile-driven multi-stage builds, keep development dependencies and compilers out of runtime, and verify non-root shutdown. In Compose declare dependency health checks, local-only bindings where needed and named volumes; application retry still handles runtime outages.
 
 ## Success criteria (measurable)
-Pass this skill only when every applicable item below is evidenced by a code change, test result, measured value, or an explicit documented decision.
+Require evidence for each applicable criterion: code change, test result, measurement, or documented decision.
 - [ ] Runtime image contains only required artifacts.
 - [ ] Process runs non-root.
 - [ ] No secrets in image layers.
 - [ ] Base images and dependencies have an update strategy.
-- [ ] Health and shutdown behaviour are valid.
+- [ ] Health and shutdown behaviour are valid; Compose dependency outage and restart are tested when used.
 - [ ] Image is scanned and tested.
 
 ## Guardrails
 Do not use `latest` as a reproducibility strategy. Do not mount the Docker socket into application containers. Do not bake environment-specific configuration or secrets into images.
 
 ## Context budget
-- Load this skill only after its activation conditions match; do not preload sibling skills.
-- Inspect only the files, tests, configuration, and version-specific references needed for this task.
-- Keep this skill body under 1,200 estimated tokens (roughly 600 words); move deep examples to separate resources and open them only when needed.
-- Keep retrieved logs and documentation excerpts bounded; summarize evidence instead of pasting entire files.
+- Load on activation match; do not preload siblings.
+- Read relevant files, tests, configuration and version-specific references; bound logs/excerpts and summarize evidence.
+- Keep body under 1,200 estimated tokens (~600 words); defer deep examples to resources opened only when needed.
 
 ## References
 - https://docs.docker.com/build/building/multi-stage/

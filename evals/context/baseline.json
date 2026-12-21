@@ -110,12 +110,12 @@
       "baselineHits": 0,
       "candidateHits": 0,
       "profileHits": 0,
-      "forbiddenCandidates": 56,
+      "forbiddenCandidates": 0,
       "completeRequired": 0,
       "baselineComplete": 0,
       "requiredCases": 0,
-      "candidateMetadata": 136628,
-      "ambiguous": 251
+      "candidateMetadata": 136528,
+      "ambiguous": 246
     },
     "held-out:adversarial": {
       "cases": 10,

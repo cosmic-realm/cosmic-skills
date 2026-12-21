@@ -26,7 +26,7 @@ Positive example: “A recent deployment caused intermittent 500s; reproduce the
 9. Report root cause, evidence, fix, verification, and residual uncertainty.
 
 ## Success criteria (measurable)
-Pass this skill only when every applicable item below is evidenced by a code change, test result, measured value, or an explicit documented decision.
+Require evidence for each applicable criterion: code change, test result, measurement, or documented decision.
 - [ ] Reproduction or bounded evidence exists.
 - [ ] Hypotheses were tested, not assumed.
 - [ ] Fix addresses cause, not symptom only.
@@ -38,10 +38,9 @@ Pass this skill only when every applicable item below is evidenced by a code cha
 Do not randomly change multiple components at once. Do not suppress exceptions, add broad retries, or increase timeouts without diagnosis. Do not delete a failing test to make CI green.
 
 ## Context budget
-- Load this skill only after its activation conditions match; do not preload sibling skills.
-- Inspect only the files, tests, configuration, and version-specific references needed for this task.
-- Keep this skill body under 1,200 estimated tokens (roughly 600 words); move deep examples to separate resources and open them only when needed.
-- Keep retrieved logs and documentation excerpts bounded; summarize evidence instead of pasting entire files.
+- Load on activation match; do not preload siblings.
+- Read relevant files, tests, configuration and version-specific references; bound logs/excerpts and summarize evidence.
+- Keep body under 1,200 estimated tokens (~600 words); defer deep examples to resources opened only when needed.
 
 ## References
 - https://sre.google/sre-book/effective-troubleshooting/

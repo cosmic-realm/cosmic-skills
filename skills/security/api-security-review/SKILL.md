@@ -26,7 +26,7 @@ Positive example: “Review public API endpoints for BOLA, excessive data exposu
 9. Record finding, endpoint, preconditions, impact, reproduction, fix, regression test, and residual risk.
 
 ## Success criteria (measurable)
-Pass this skill only when every applicable item below is evidenced by a code change, test result, measured value, or an explicit documented decision.
+Require evidence for each applicable criterion: code change, test result, measurement, or documented decision.
 - [ ] Every endpoint has documented access policy.
 - [ ] Cross-user and cross-tenant tests fail safely.
 - [ ] Admin endpoints have independent authorization.
@@ -38,10 +38,9 @@ Pass this skill only when every applicable item below is evidenced by a code cha
 Do not mark an endpoint secure because it requires login. Do not test only happy paths. Do not run intrusive tests against production without explicit authorization and scope.
 
 ## Context budget
-- Load this skill only after its activation conditions match; do not preload sibling skills.
-- Inspect only the files, tests, configuration, and version-specific references needed for this task.
-- Keep this skill body under 1,200 estimated tokens (roughly 600 words); move deep examples to separate resources and open them only when needed.
-- Keep retrieved logs and documentation excerpts bounded; summarize evidence instead of pasting entire files.
+- Load on activation match; do not preload siblings.
+- Read relevant files, tests, configuration and version-specific references; bound logs/excerpts and summarize evidence.
+- Keep body under 1,200 estimated tokens (~600 words); defer deep examples to resources opened only when needed.
 
 ## References
 - https://owasp.org/API-Security/

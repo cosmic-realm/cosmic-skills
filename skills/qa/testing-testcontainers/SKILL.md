@@ -28,10 +28,10 @@ Positive example: “Add integration tests using Testcontainers for MySQL and Re
 - Use JUnit lifecycle/parameterized tests and Mockito for narrow unit isolation; assert interactions only where observable behavior requires them. Do not mock away transaction, serialization or database behavior that needs a Spring slice or Testcontainers integration test.
 
 ## Success criteria (measurable)
-Pass this skill only when every applicable item below is evidenced by a code change, test result, measured value, or an explicit documented decision.
+Require evidence for each applicable criterion: code change, test result, measurement, or documented decision.
 - [ ] Tests fail before implementation for the intended reason (when using TDD).
 - [ ] No test depends on local developer services.
-- [ ] Database/cache integration uses matching containers.
+- [ ] Database/cache integration uses matching containers; result identifies executed unit and real-dependency tests.
 - [ ] Security negative paths are covered.
 - [ ] Tests clean up resources and avoid shared mutable state.
 - [ ] CI runs the same core verification as local development.
@@ -40,10 +40,9 @@ Pass this skill only when every applicable item below is evidenced by a code cha
 Do not mock away the database behaviour under test. Do not assert private implementation details unnecessarily. Do not use random ports or timings in ways that create flaky race conditions.
 
 ## Context budget
-- Load this skill only after its activation conditions match; do not preload sibling skills.
-- Inspect only the files, tests, configuration, and version-specific references needed for this task.
-- Keep this skill body under 1,200 estimated tokens (roughly 600 words); move deep examples to separate resources and open them only when needed.
-- Keep retrieved logs and documentation excerpts bounded; summarize evidence instead of pasting entire files.
+- Load on activation match; do not preload siblings.
+- Read relevant files, tests, configuration and version-specific references; bound logs/excerpts and summarize evidence.
+- Keep body under 1,200 estimated tokens (~600 words); defer deep examples to resources opened only when needed.
 
 ## References
 - https://java.testcontainers.org/
