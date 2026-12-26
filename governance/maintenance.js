@@ -49,6 +49,7 @@ function packagePolicy(pkg,base=root){
  assert.equal(pkg.bin?.['cosmic-skills'],'bin/install.js','unexpected binary entry');
  for(const k of ['dependencies','optionalDependencies','peerDependencies'])assert.equal(Object.keys(pkg[k]||{}).length,0,'runtime dependency added');
  const scripts=pkg.scripts||{};
+ assert.equal(scripts.test,require('../scripts/run-tests').SUITE_COMMAND,'unexpected test runner command');
  assert.ok(scripts&&typeof scripts==='object'&&!Array.isArray(scripts),'invalid package scripts');
  for(const [name,cmd] of Object.entries(scripts)){
   assert.ok(!forbiddenHooks.includes(name),'forbidden lifecycle command set: '+name);

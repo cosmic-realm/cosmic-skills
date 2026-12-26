@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "baseCommit": "71b5b77edb5fa96683671288de2d2bcec82f770b",
+  "files": {
+    "governance/foundation-migration.js": {
+      "from": "9d4ca35b898852071e71f1da3fadf47fbf42d9d7bbf7246fed0da81a912d4a50",
+      "to": "124784c88d5d59c23d9beb45c6747dca19b1d8840c719c823a13ab886e0cf1f2"
+    },
+    "governance/maintenance.js": {
+      "from": "e4f549257e22482b6c87dbca60ad09565a8325b107e6941a3f304e55113c4e76",
+      "to": "1c66ecc03aa01ad9d40b06453df6b32a80863e4f990980613c22ae0705ba24dd"
+    },
+    "package.json": {
+      "from": "ae12e9208ec283241e9b5eaff93f68954a111b4b22cde59f4a68bc99f5e082e5",
+      "to": "937535545460753ba147f154198f336d160c9f0c0c65bf105346e8b27ce2fd9b"
+    }
+  }
+}
