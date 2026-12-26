@@ -420,7 +420,7 @@
   },
   "scripts": {
     "verify": "node scripts/verify.js",
-    "test": "node scripts/verify.js && node --test test",
+    "test": "node scripts/verify.js && node scripts/run-tests.js",
     "package:smoke": "node scripts/package-smoke.js",
     "context:audit": "node context/cli.js audit",
     "context:plan": "node context/cli.js plan",
